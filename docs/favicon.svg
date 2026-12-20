@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Ren Hydrodynamics</title>
+  <rect width="64" height="64" rx="15" fill="#102d3a"/>
+  <path fill="#88ebcc" d="M55 14C40 14 18 16 10 25C4 32 11 38 21 34C32 30 46 21 56 16Q58 14 55 14Z"/>
+  <path d="M10 47C26 32 36 55 54 38" stroke="#f3fffb" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>
