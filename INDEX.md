@@ -1,0 +1,138 @@
+# Alert Archive Index
+
+Newest first. Email files contain the exact sent text; report files contain the full source material behind the emails.
+
+## Research morning brief emails
+
+- [Morning brief — Sunday 20 December 2026](emails/research-morning-brief/2026/12/2026-12-20.md)
+- [Morning brief — Saturday 19 December 2026](emails/research-morning-brief/2026/12/2026-12-19.md)
+- [Morning brief — Friday 18 December 2026](emails/research-morning-brief/2026/12/2026-12-18.md)
+- [Morning brief — Thursday 17 December 2026](emails/research-morning-brief/2026/12/2026-12-17.md)
+- [Morning brief — Wednesday 16 December 2026](emails/research-morning-brief/2026/12/2026-12-16.md)
+- [Morning brief — Tuesday 15 December 2026](emails/research-morning-brief/2026/12/2026-12-15.md)
+- [Morning brief — Monday 14 December 2026](emails/research-morning-brief/2026/12/2026-12-14.md)
+- [Morning brief — Sunday 13 December 2026](emails/research-morning-brief/2026/12/2026-12-13.md)
+- [Morning brief — Saturday 12 December 2026](emails/research-morning-brief/2026/12/2026-12-12.md)
+- [Morning brief — Friday 11 December 2026](emails/research-morning-brief/2026/12/2026-12-11.md)
+- [Morning brief — Thursday 10 December 2026](emails/research-morning-brief/2026/12/2026-12-10.md)
+
+## Career Intelligence daily emails
+
+- [Career Intelligence Brief — Academia & Industry — Sunday 20 December 2026](emails/career-daily/2026/12/2026-12-20.md)
+- [Career Intelligence Brief — Academia & Industry — Saturday 19 December 2026](emails/career-daily/2026/12/2026-12-19.md)
+- [Career Intelligence Brief — Academia & Industry — Friday 18 December 2026](emails/career-daily/2026/12/2026-12-18.md)
+- [Career Intelligence Brief — Academia & Industry — Thursday 17 December 2026](emails/career-daily/2026/12/2026-12-17.md)
+- [Career Intelligence Brief — Academia & Industry — Wednesday 16 December 2026](emails/career-daily/2026/12/2026-12-16.md)
+- [Career Intelligence Brief — Academia & Industry — Tuesday 15 December 2026](emails/career-daily/2026/12/2026-12-15.md)
+- [Career Intelligence Brief — Academia & Industry — Monday 14 December 2026](emails/career-daily/2026/12/2026-12-14.md)
+- [Career Intelligence Brief — Academia & Industry — Sunday 13 December 2026](emails/career-daily/2026/12/2026-12-13.md)
+
+## Weekly Career Intelligence Review emails
+
+- [Weekly Career Intelligence Review — Sunday 20 December 2026](emails/career-weekly/2026/12/2026-12-20.md)
+- [Weekly Career Intelligence Review — Sunday 13 December 2026](emails/career-weekly/2026/12/2026-12-13.md)
+
+## Monthly Graduation Readiness Assessment emails
+
+- None archived yet.
+
+## Career Intelligence full daily reports
+
+- [Career Intelligence Brief — Academia & Industry — 20 December 2026](reports/career-daily/2026/12/2026-12-20.md)
+- [Career Intelligence Brief — Academia & Industry — 19 December 2026](reports/career-daily/2026/12/2026-12-19.md)
+- [Career Intelligence Brief — Academia & Industry — 18 December 2026](reports/career-daily/2026/12/2026-12-18.md)
+- [Career Intelligence Brief — Academia & Industry — 17 December 2026](reports/career-daily/2026/12/2026-12-17.md)
+- [Career Intelligence Brief — Academia & Industry — 16 December 2026](reports/career-daily/2026/12/2026-12-16.md)
+- [Career Intelligence Brief — Academia & Industry — 15 December 2026](reports/career-daily/2026/12/2026-12-15.md)
+- [Career Intelligence Brief — Academia & Industry — 14 December 2026](reports/career-daily/2026/12/2026-12-14.md)
+- [Career Intelligence Brief — Academia & Industry — 13 December 2026](reports/career-daily/2026/12/2026-12-13.md)
+
+## Career Intelligence weekly review copies
+
+- [2026-12-20](reports/career-weekly/2026/12/2026-12-20.md)
+- [2026-12-13](reports/career-weekly/2026/12/2026-12-13.md)
+
+## Monthly readiness assessment copies
+
+- None archived yet.
+
+## Full research reports
+
+### 2026-12-20
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-20/report-1-opportunities.md)
+- [Report 2 — Research Intelligence — 20 December 2026](reports/research/2026/12/2026-12-20/report-2-research-intelligence.md)
+- [report-3-scientific-events](reports/research/2026/12/2026-12-20/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 20 December 2026](reports/research/2026/12/2026-12-20/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 20 December 2026](reports/research/2026/12/2026-12-20/report-6-funding-and-research-directions.md)
+
+### 2026-12-19
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-19/report-1-opportunities.md)
+- [Report 2 — Research Intelligence — 19 December 2026](reports/research/2026/12/2026-12-19/report-2-research-intelligence.md)
+- [Report 3 — Scientific Events — 19 December 2026](reports/research/2026/12/2026-12-19/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 19 December 2026](reports/research/2026/12/2026-12-19/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 19 December 2026](reports/research/2026/12/2026-12-19/report-6-funding-and-research-directions.md)
+
+### 2026-12-18
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-18/report-1-opportunities.md)
+- [Report 2 — Research Intelligence — 18 December 2026](reports/research/2026/12/2026-12-18/report-2-research-intelligence.md)
+- [Report 3 — Scientific Events — 18 December 2026](reports/research/2026/12/2026-12-18/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 18 December 2026](reports/research/2026/12/2026-12-18/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 18 December 2026](reports/research/2026/12/2026-12-18/report-6-funding-and-research-directions.md)
+
+### 2026-12-17
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-17/report-1-opportunities.md)
+- [Report 2 — Research Intelligence — 17 December 2026](reports/research/2026/12/2026-12-17/report-2-research-intelligence.md)
+- [Report 3 — Scientific Events — 17 December 2026](reports/research/2026/12/2026-12-17/report-3-scientific-events.md)
+- [**Report 5 — Hydrofoil Research News** — 17 December 2026](reports/research/2026/12/2026-12-17/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 17 December 2026](reports/research/2026/12/2026-12-17/report-6-funding-and-research-directions.md)
+
+### 2026-12-16
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-16/report-1-opportunities.md)
+- [Report 2 — Research Intelligence — 16 December 2026](reports/research/2026/12/2026-12-16/report-2-research-intelligence.md)
+- [**Report 3 — Scientific Events** — 16 December 2026](reports/research/2026/12/2026-12-16/report-3-scientific-events.md)
+- [**Report 5 — Hydrofoil Research News** — 16 December 2026](reports/research/2026/12/2026-12-16/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 16 December 2026](reports/research/2026/12/2026-12-16/report-6-funding-and-research-directions.md)
+
+### 2026-12-15
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-15/report-1-opportunities.md)
+- [Report 2 — Research Intelligence — 15 December 2026](reports/research/2026/12/2026-12-15/report-2-research-intelligence.md)
+- [**Report 3 — Scientific Events** — 15 December 2026](reports/research/2026/12/2026-12-15/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 15 December 2026](reports/research/2026/12/2026-12-15/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 15 December 2026](reports/research/2026/12/2026-12-15/report-6-funding-and-research-directions.md)
+
+### 2026-12-14
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-14/report-1-opportunities.md)
+- [**Report 2 — Research Intelligence** — 14 December 2026](reports/research/2026/12/2026-12-14/report-2-research-intelligence.md)
+- [**Report 3 — Scientific Events** — 14 December 2026](reports/research/2026/12/2026-12-14/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 14 December 2026](reports/research/2026/12/2026-12-14/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 14 December 2026](reports/research/2026/12/2026-12-14/report-6-funding-and-research-directions.md)
+
+### 2026-12-13
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-13/report-1-opportunities.md)
+- [**Report 2 — Research Intelligence** — 13 December 2026](reports/research/2026/12/2026-12-13/report-2-research-intelligence.md)
+- [**Report 3 — Scientific Events** — Sunday, 13 December 2026](reports/research/2026/12/2026-12-13/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 13 December 2026](reports/research/2026/12/2026-12-13/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 13 December 2026](reports/research/2026/12/2026-12-13/report-6-funding-and-research-directions.md)
+
+### 2026-12-12
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-12/report-1-opportunities.md)
+- [**Report 2 — Research Intelligence** — 12 December 2026](reports/research/2026/12/2026-12-12/report-2-research-intelligence.md)
+- [**Report 3 — Scientific Events** — Saturday, 12 December 2026](reports/research/2026/12/2026-12-12/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 12 December 2026](reports/research/2026/12/2026-12-12/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 12 December 2026](reports/research/2026/12/2026-12-12/report-6-funding-and-research-directions.md)
+
+### 2026-12-11
+
+- [Report 1 — Academic and Professional Opportunities](reports/research/2026/12/2026-12-11/report-1-opportunities.md)
+- [**Report 2 — Research Intelligence**](reports/research/2026/12/2026-12-11/report-2-research-intelligence.md)
+- [**Report 3 — Scientific Events** — Friday, 11 December 2026](reports/research/2026/12/2026-12-11/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 11 December 2026](reports/research/2026/12/2026-12-11/report-5-hydrofoil-research-news.md)
