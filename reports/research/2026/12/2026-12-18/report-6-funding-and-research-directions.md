@@ -5,37 +5,37 @@
 
 ## 2. Signals (6)
 
-### 1. Enova (Norway) — NOK 1.35 billion for six hydrogen and ammonia vessels — Medium relevance
+### 1. Enova (Norway) — NOK 1.35 billion for six hydrogen and ammonia vessels — Tier 2
 - **Announced:** 18 December 2026. State enterprise Enova will provide NOK 1.35 billion (~$135 million) in grants for construction of six new hydrogen- and ammonia-powered vessels, split among three firms. Oslo-based Veer Norway receives NOK 600 million for two hydrogen-powered bulk carriers for minerals and dry cargo in Norwegian waters and northern Europe; the remaining awards cover container ships and gas tankers (full recipient detail behind paywall in the source checked). Context from Enova's 2026 transition reporting: it has previously supported 11 hydrogen and 13 ammonia vessels, and identifies fuel production/bunkering as the missing value chain.
 - **Focus area:** Shipbuilding and maritime technology (decarbonisation).
 - **Direction signalled:** Norway continues to fund vessel and fuel chain together despite high cancellation rates in earlier rounds — a deliberate long experiment to build exportable maritime technology, now at bulk-carrier scale rather than ferries alone.
 - **Link:** http://www.hydrogeninsight.com/transport/norway-backs-six-new-hydrogen-and-ammonia-vessels-with-135m-scheme/2-1-2091095
 
-### 2. Netherlands Enterprise Agency (RVO) — €29 million first tender for hydrogen/methanol seagoing vessels, €102.8 million programme — Medium relevance
+### 2. Netherlands Enterprise Agency (RVO) — €29 million first tender for hydrogen/methanol seagoing vessels, €102.8 million programme — Tier 2
 - **Open now:** Temporary subsidy scheme for early upscaling of the energy transition of seagoing vessels 2026–2030 (ministerial order 22 June 2026; state aid SA.120994 approved by the European Commission 27 July 2026). First competition budget €29 million; total allocation €102.8 million through 2029, expected to support about 25–30 ships. Grants up to €4 million per ship (falling to €3.5 million from 1 January 2028), 40% of eligible costs base rate, up to 70% combined with zero-emission and SME bonuses; minimum €500,000 eligible costs. Eligible: Netherlands-established shipowners, newbuild or retrofit, including offshore work, survey, towing and dredging vessels; optional energy-saving technologies capped at €400,000. Applications 6 October 2026 to **9 February 2027, 17:00**, scored as a tender.
 - **Focus area:** Shipbuilding and maritime technology (decarbonisation, offshore support vessels).
 - **Direction signalled:** The Dutch model pays for early commercial scaling, explicitly not preliminary research — and bundles energy-saving technology into fuel-conversion grants, which is where hydrodynamic efficiency work attaches to funded projects.
 - **Links:** https://ec.europa.eu/competition/state_aid/cases1/202635/SA_120994_61.pdf and https://i-grants.com/blogs/netherlands-green-shipping-grants-2027
 
-### 3. United States Department of Defense — proposed $11.72 billion "Elite 8" autonomous-systems package, including $1.2 billion for uncrewed surface vessels — Medium relevance
+### 3. United States Department of Defense — proposed $11.72 billion "Elite 8" autonomous-systems package, including $1.2 billion for uncrewed surface vessels — Tier 2
 - **Announced:** 15 December 2026 at Project Agincourt Industry Day (reported 17–18 December). The FY2027 proposal allocates $4.9 billion counter-unmanned, $1.5 billion long-range strike drones, $1.4 billion underwater drones, **$1.2 billion uncrewed surface vessels**, $1.0 billion short-range strike, $0.7 billion mid-range multi-mission, $0.66 billion uncrewed ground and $0.36 billion low-cost ISR, ahead of a planned Autonomous Warfare Command from 1 October 2027. This is a budget proposal requiring congressional approval, not approved expenditure, and sits alongside the stalled FY2027 NDAA reported here on 17 December.
 - **Focus area:** Shipbuilding and maritime technology (autonomy, high-speed craft).
 - **Direction signalled:** Maritime robotics ($2.6 billion across surface and underwater) is now a named procurement line at fleet scale; high-speed, efficient USV hulls — the category Canada's hydrofoil micro-USV (reported 12 December) sits in — have a large prospective buyer if Congress funds it.
 - **Link:** https://www.armyrecognition.com/news/army-news/2026/us-unveils-11-7-billion-elite-8-plan-to-expand-drone-procurement-across-air-sea-and-land
 
-### 4. The Crown Estate / Ørsted (UK) — 1.5 GW Morgan offshore wind site awarded on deferred-fee lease terms — Low relevance
+### 4. The Crown Estate / Ørsted (UK) — 1.5 GW Morgan offshore wind site awarded on deferred-fee lease terms — Tier 3
 - **Announced:** 17 December 2026. Ørsted won the auction for rights to a ten-year agreement for lease for the Morgan site in the Irish Sea (up to 1.5 GW; development consent August 2025, transmission consent September 2026, grid connection agreed). Once the project enters lease — ordinarily after final investment decision — Ørsted pays a site exclusivity fee of £8 million per year over 20 years (£160 million total); a subsequent seabed lease would run 60 years. The Crown Estate's new rising-clock model defers fees until consent and lease, replacing upfront option fees, explicitly to lower cost of finance. Subject to signing, Ørsted's UK development pipeline exceeds 5 GW.
 - **Focus area:** Marine renewables (offshore wind).
 - **Direction signalled:** After yesterday's tender-repricing signal, lease design itself is now a policy lever: the state absorbs early development risk to keep gigawatt-scale projects financeable.
 - **Link:** https://orsted.com/en/media/news/2026/12/orsted-wins-auction-for-morgan-offshore-wind-agree-1535787311
 
-### 5. ARENA (Australia) — A$1.05 billion Cleaner Fuels Program opened — Low relevance
+### 5. ARENA (Australia) — A$1.05 billion Cleaner Fuels Program opened — Tier 3
 - **Announced:** 16 December 2026. The Australian Renewable Energy Agency opened expressions of interest for the A$1.05 billion programme supporting advanced low-carbon liquid fuel projects to final investment decision and commercial production, prioritising sustainable aviation fuel and renewable diesel, with funding paid per unit of eligible fuel produced for up to 10 years. Two-stage competitive process: EOIs close **31 March 2027, 16:00 AEDT**, webinar 20 January 2027, full applications indicatively Q4 2027. It builds on a separate A$250 million stream in the Future Made in Australia Innovation Fund.
 - **Focus area:** Shipbuilding and maritime technology (alternative fuels, secondary region).
 - **Direction signalled:** Production-linked credits rather than capital grants are becoming the standard instrument for fuel supply — relevant to shipping only insofar as renewable diesel/methanol supply chains overlap, since aviation is the priority.
 - **Link:** https://arena.gov.au/news/1-billion-to-kickstart-cleaner-fuels-made-in-australia/
 
-### 6. Government of Canada / Royal Canadian Navy — CAD 17 million Desolation-class mine-countermeasures USV, options to CAD 67.3 million — Medium relevance
+### 6. Government of Canada / Royal Canadian Navy — CAD 17 million Desolation-class mine-countermeasures USV, options to CAD 67.3 million — Tier 2
 - **Announced:** Initial contract to Ottawa-based Dominion Dynamics announced 4 December 2026 under the Defence Drone Initiative Marketplace Supply Arrangement; Kongsberg selected 16–17 December to supply the HISAS2020 synthetic aperture sonar towed payload. The 12 m uncrewed surface vessel targets first mission-ready delivery within 11 months (~October–November 2027), with options for three additional systems bringing potential value to CAD 67.3 million, and potential deployment from Harry DeWolf-class Arctic and offshore patrol ships.
 - **Focus area:** Shipbuilding and maritime technology (autonomy).
 - **Direction signalled:** Canada is using rapid innovation procurement (11-month delivery versus multi-year traditional acquisition) for autonomous vessels — the same mechanism behind the Ocean Supercluster hydrofoil micro-USV, suggesting a durable fast-track route for novel hull forms.

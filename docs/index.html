@@ -20,18 +20,18 @@ const pages={'All entries':[], 'Jobs & fellowships':['Industry','Academia','Fell
 let items=[],page='All entries',limit=18,latest,profile={saved:{},watch:[]},active
 try{profile=JSON.parse(localStorage.getItem('ren-v1'))||profile}catch{}
 function persist(){try{localStorage.setItem('ren-v1',JSON.stringify(profile))}catch{alert('Storage unavailable. Changes last for this session only.')}}
-const relevanceLevels=['High','Medium','Low','Not rated']
-const relevanceBucket=r=>['Highest','High','Moderate-high','High-moderate','Tier 1','Tier 1/2'].includes(r)?'High':['Medium','General','Tier 2'].includes(r)?'Medium':r=='Not rated'?'Not rated':'Low'
+const relevanceLevels=['Tier 1','Tier 2','Tier 3']
 function relevanceOf(title,body){
-let m=body.match(/relevance(?: rating| tier)?\s*\**\s*:\s*\**\s*(Highest|High|Medium|Low|General)\b/i)||body.match(/research relevance\s*:\s*(moderate-high|high-moderate|low-moderate|high|moderate|low)\b/i)||title.match(/\b(Highest|High|Medium|Low|General) relevance\b/i)
-if(m){let v=m[1].toLowerCase();return v=='moderate'?'Medium':v[0].toUpperCase()+v.slice(1)}
-m=title.match(/\bTier ([123](?:\/[123])?)\b/i)
-return m?'Tier '+m[1]:'Not rated'}
+let m=body.match(/relevance\s*\**\s*:\s*\**\s*Tier ([123])\b/i)||title.match(/\bTier ([123])\b/i)
+if(m)return 'Tier '+m[1]
+m=body.match(/relevance(?: rating| tier)?\s*\**\s*:\s*\**\s*(Highest|High|Medium|Low|General)\b/i)||title.match(/\b(High|Medium|Low) relevance\b/i)
+if(m)return 'Tier '+({highest:1,high:1,medium:2,low:3,general:3})[m[1].toLowerCase()]
+return 'Not rated'}
 function add(type,title,body,doc,date){
 const full=title+'\n'+body,tags=Object.keys(topics).filter(k=>topics[k].test(full)),id=items.length
 let key=doc.path
 if(type!='Original')key+='|'+type+'|'+title
-items.push({type,title,body,doc,date,tags,id,key,relevance:type=='Original'?'Not rated':relevanceOf(title,body),relevanceBucket:relevanceBucket(type=='Original'?'Not rated':relevanceOf(title,body)),search:full.toLowerCase(),score:tags.reduce((n,k)=>n+(topics[k].test(title)?4:1),0)})
+items.push({type,title,body,doc,date,tags,id,key,relevance:type=='Original'?'Not rated':relevanceOf(title,body),search:full.toLowerCase(),score:tags.reduce((n,k)=>n+(topics[k].test(title)?4:1),0)})
 }
 function parse(d){
 add('Original',d.title,d.content,d,d.date)
@@ -69,7 +69,7 @@ go(page);route()
 }
 const group=p=>items.filter(x=>p=='Saved'?profile.saved[x.key]:p=='Following'?x.type!='Original'&&profile.watch.some(w=>w.toLowerCase().split(/\s+/).every(term=>x.search.includes(term))):p=='All entries'?x.type!='Original':pages[p].includes(x.type))
 function go(p,q=''){
-page=p;$('mobile').value=p;limit=18;$('query').value=q;$('topic').selectedIndex=0;$('period').selectedIndex=0;$('relevance').innerHTML=['All relevance',...relevanceLevels.filter(r=>group(p).some(x=>x.relevanceBucket==r))].map(r=>'<option>'+r+'</option>').join('');$('relevance').hidden=$('relevance').options.length<3
+page=p;$('mobile').value=p;limit=18;$('query').value=q;$('topic').selectedIndex=0;$('period').selectedIndex=0;$('relevance').innerHTML=['All relevance',...relevanceLevels.filter(r=>group(p).some(x=>x.relevance==r))].map(r=>'<option>'+r+'</option>').join('');$('relevance').hidden=$('relevance').options.length<3
 $('kind').innerHTML=['All types',...new Set(group(p).map(x=>x.type))].map(t=>'<option>'+t+'</option>').join('')
 $('kind').hidden=$('kind').options.length<3
 render();window.scrollTo(0,0)}
@@ -90,7 +90,7 @@ let q=$('query').value.toLowerCase().trim(),t=$('topic').value,k=$('kind').value
 
 $('intro').innerHTML=page=='Following'?'<p class=note>Follow names or phrases across all reports. Select a name to filter its mentions.</p><form class=tools id=watch><input id=term required placeholder="Employer, lab, researcher or topic"><button class=primary>Follow</button></form>'+profile.watch.map((w,i)=>'<button class=pill onclick="go(page,profile.watch['+i+'])">'+esc(w)+'</button><button aria-label="Remove follow" onclick="removeWatch('+i+')">×</button> ').join(''):msgs[page]?'<p class=note>'+msgs[page]+'</p>':''
 if($('watch'))$('watch').onsubmit=e=>{e.preventDefault();follow($('term').value)}
-let rows=group(page).filter(x=>(!$('kind').selectedIndex||x.type==k)&&(!$('relevance').selectedIndex||x.relevanceBucket==r)&&(!$('topic').selectedIndex||x.tags.includes(t))&&q.split(/\s+/).every(s=>x.search.includes(s)))
+let rows=group(page).filter(x=>(!$('kind').selectedIndex||x.type==k)&&(!$('relevance').selectedIndex||x.relevance==r)&&(!$('topic').selectedIndex||x.tags.includes(t))&&q.split(/\s+/).every(s=>x.search.includes(s)))
 let days=[0,1,7,30][$('period').selectedIndex]
 if(days)rows=rows.filter(x=>Date.parse(x.date)>Date.parse(latest)-days*86400000)
 rows.sort((a,b)=>b.date.localeCompare(a.date))
@@ -99,7 +99,7 @@ $('reset').hidden=!q&&!days&&!$('topic').selectedIndex&&!$('kind').selectedIndex
 $('quick').innerHTML=q&&page!='Following'&&page!='Original briefs'&&!profile.watch.some(w=>w.toLowerCase()==q)?'<button class=pill onclick="follow($(\'query\').value)">+ Follow this search</button>':''
 $('list').innerHTML=rows.slice(0,limit).map(x=>{
 let lines=x.body.split('\n'),snippet=lines.find(l=>/verified findings|recommended next action|compatibility|research focus|implication/i.test(l))||lines.find(l=>l.length>50&&!l.startsWith('#'))||''
-return '<div class=entry><button class=row onclick="openItem('+x.id+')"><span class=tag>'+x.type+'</span>　<small>'+x.date+'　'+x.tags.join(' · ')+(x.type=='Original'?'':'　Relevance: '+x.relevance)+'</small><h3>'+esc(x.title)+'</h3><p class=muted>'+esc(clean(snippet).replace(/^- /,'').slice(0,280))+'</p></button>'+(page=='Saved'?'<small>'+esc(profile.saved[x.key])+'</small>':'')+saveButton(x)+'</div>'}).join('')||'<p class=note>'+(page=='Saved'&&!group(page).length?'Select + Save on any entry to keep it here.':page=='Following'&&!profile.watch.length?'Add a name or topic above to see matching entries.':'No matches. Try a broader search or clear filters.')+'</p>'
+return '<div class=entry><button class=row onclick="openItem('+x.id+')"><span class=tag>'+x.type+'</span>　<small>'+x.date+'　'+x.tags.join(' · ')+(x.type=='Original'||x.relevance=='Not rated'?'':'　Relevance: '+x.relevance)+'</small><h3>'+esc(x.title)+'</h3><p class=muted>'+esc(clean(snippet).replace(/^- /,'').slice(0,280))+'</p></button>'+(page=='Saved'?'<small>'+esc(profile.saved[x.key])+'</small>':'')+saveButton(x)+'</div>'}).join('')||'<p class=note>'+(page=='Saved'&&!group(page).length?'Select + Save on any entry to keep it here.':page=='Following'&&!profile.watch.length?'Add a name or topic above to see matching entries.':'No matches. Try a broader search or clear filters.')+'</p>'
 $('pager').innerHTML=rows.length>limit?'<button id=more onclick="limit+=24;render()">Show more</button>':''}
 function linkify(s){
 return s.split(/(https?:\/\/[^\s<>"\]]+)/g).map((v,i)=>{if(i%2==0)return esc(v).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
@@ -108,7 +108,7 @@ return '<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(u
 function openItem(i){
 let x=items[i],orig=items.find(a=>a.type=='Original'&&a.doc==x.doc)
 $('actions').innerHTML=saveButton(x)+(profile.saved[x.key]?'<select aria-label="Progress" onchange="profile.saved[items['+i+'].key]=this.value;persist();render()">'+['Saved','Investigating','Contacted','Applied','Completed','Passed'].map(s=>'<option '+(s==profile.saved[x.key]?'selected':'')+'>'+s+'</option>').join('')+'</select>':'')+(orig&&orig!=x?'<button onclick="openItem('+orig.id+')">Full report</button>':'')+'<button onclick="$(\'detail\').close()">Close ×</button>'
-$('body').innerHTML='<span class=tag>'+x.type+' / '+x.date+(x.type=='Original'?'':' / Relevance: '+x.relevance)+'</span>'+(x.type=='Original'?'':'<h2>'+esc(x.title)+'</h2>')+x.body.split('\n').map(l=>/^#/.test(l)?'<h3>'+linkify(l.replace(/^#+ /,''))+'</h3>':'<p>'+linkify(l)+'</p>').join('')+'<form class=tools id=track><input id=phrase required placeholder="Name or phrase to follow"><button class=primary>Follow across reports</button></form>'
+$('body').innerHTML='<span class=tag>'+x.type+' / '+x.date+(x.type=='Original'||x.relevance=='Not rated'?'':' / Relevance: '+x.relevance)+'</span>'+(x.type=='Original'?'':'<h2>'+esc(x.title)+'</h2>')+x.body.split('\n').map(l=>/^#/.test(l)?'<h3>'+linkify(l.replace(/^#+ /,''))+'</h3>':'<p>'+linkify(l)+'</p>').join('')+'<form class=tools id=track><input id=phrase required placeholder="Name or phrase to follow"><button class=primary>Follow across reports</button></form>'
 $('track').onsubmit=e=>{e.preventDefault();$('detail').close();follow($('phrase').value)}
 $('detail').showModal();$('detail').scrollTop=0}
 function route(){let x=items.find(a=>a.type=='Original'&&encodeURIComponent(a.doc.path)==location.hash.slice(1));if(x)openItem(x.id)}

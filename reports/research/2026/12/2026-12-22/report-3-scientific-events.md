@@ -6,7 +6,7 @@ Five new events found today. The most actionable is the VKI Introduction to Comp
 
 - **Organising institution / location:** von Karman Institute for Fluid Dynamics (VKI), Sint-Genesius-Rode, Belgium, and online (hybrid)
 - **Official source URL:** https://ls.vki.ac.be/store/lsdetails/229/introduction-to-computational-fluid-dynamics-2027 (registration on the same page)
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Date and time:** 25–29 January 2027, daily sessions 09:00–17:00 local time (CET, UTC+1), i.e. 03:00–11:00 EST (America/New_York)
 - **Location and format:** Hybrid — on-site in Sint-Genesius-Rode (near Brussels) or online worldwide
 - **Speakers and topics:** Directed by Prof. Pierre Schrooyen (VKI). Pierre-Henri Maire (CEA) on Navier–Stokes equations, model hierarchy and finite-volume methods; Philippe Chatelain on high-performance computing for CFD; Olivier Coulaud (Cenaero) on mesh generation and adaptation; Gérard Degrez on stability and implicit time integration; Lilla Koloszar on open-source/commercial CFD packages; Florian Menter (Synopsys) on turbulence models
@@ -20,7 +20,7 @@ Five new events found today. The most actionable is the VKI Introduction to Comp
 
 - **Organising institution / location:** IMarEST & RINA North East Coast Joint Branch, Lecture Room STB 1.010, Stephenson Building, Newcastle University, Newcastle upon Tyne, UK
 - **Official source URL:** https://www.imarest.org/events/event-calendar/ultrasound-technology-for-shipborne-wave-measurements.html
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Date and time:** 21 January 2027, commencing 18:15 GMT (refreshments from 17:30), i.e. 13:15 EST (America/New_York); end time not stated
 - **Location and format:** In-person, Newcastle upon Tyne; no online option stated on the official page
 - **Speakers and topics:** Speaker not named on the official page checked. Real-time sea-level data from vessel-mounted ultrasound sensors on Newcastle University's 18 m RV The Princess Royal, validated against a Datawell WaveRider Mk III buoy; spectral shape, peak frequency and significant wave height; implications for added wave resistance and ship power–speed normalisation under ISO 15016
@@ -34,7 +34,7 @@ Five new events found today. The most actionable is the VKI Introduction to Comp
 
 - **Organising institution / location:** Decade Collaborative Centre for Coastal Resilience (DCC-CR) with CMCC Foundation, Deltares and Hereon; online webinar
 - **Official source URL:** https://www.cmcc.it/lectures_conferences/exploring-depth-dependent-coastal-transport-and-dispersion-through-lagrangian-observations-in-the-baltic-sea (registration via Zoom link on that page)
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Date and time:** 26 January 2027, 14:00 as listed — the official page says "CEST", which is unusual for January and may be an error for CET; that is 07:00 EST if CEST (UTC+2) or 08:00 EST (America/New_York) if CET (UTC+1). Verify the time zone on registration
 - **Location and format:** Online webinar
 - **Speakers and topics:** Hanna Winge, PhD researcher, Department of Meteorology, Stockholm University (CoastClim / Bolin Centre). Depth-resolved Lagrangian drifter observations in the Baltic Sea; wind forcing, vertical stratification and coastal topography effects on transport and dispersion
@@ -48,7 +48,7 @@ Five new events found today. The most actionable is the VKI Introduction to Comp
 
 - **Organising institution / location:** PIANC USA; online
 - **Official source URL:** https://pianc.us/pianc-usa-webinar-inspection-maintenance-repair-of-waterfront-facilities/ (registration link on that page)
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Date and time:** 27 January 2027, 14:00–15:00 EST (America/New_York), as listed
 - **Location and format:** Online webinar
 - **Speakers and topics:** Tom Spencer, Vice President, Moffatt & Nichol, on PIANC MarCom Working Group 233 guidance for marine terminal infrastructure: service-life modelling, drone-based visual and laser inspection, non-destructive testing and repair technologies
@@ -62,7 +62,7 @@ Five new events found today. The most actionable is the VKI Introduction to Comp
 
 - **Organising institution / location:** CECAM-AT (Austria); organisers include Christoph Dellago (University of Vienna), Carlo Massimo Casciola and Giovanni Ciccotti (Sapienza Università di Roma). Exact venue not stated on the official page checked
 - **Official source URL:** https://www.cecam.org/workshop-details/computer-simulation-across-the-scales-molecular-simulation-continuum-methods-and-machine-learning-1575
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Date and time:** School dates not stated on the official page checked (summer school; application timeline implies mid/late 2027)
 - **Location and format:** In-person summer school at CECAM-AT, Austria; format details not stated
 - **Speakers and topics:** Three pillars — molecular simulation, continuum methods (continuum mechanics of solids and fluids, coarse-graining, numerical methods; speakers include Petros Koumoutsakos, Spencer Sherwin, Patrick Warren) and machine learning (including Jörg Behler, Frank Noé-group methods via listed speakers)

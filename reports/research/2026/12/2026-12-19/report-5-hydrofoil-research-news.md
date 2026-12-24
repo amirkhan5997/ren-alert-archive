@@ -1,9 +1,9 @@
 # Report 5 — Hydrofoil Research News — 19 December 2026
 
-No new hydrofoil-ventilation paper was found for 18–19 December 2026; Candela's €25m raise, Vessev's VS-12 unveil and Norway's SEA MOVE project were already reported (the last in Report 2 today). Six new items follow, highest relevance first.
+No new hydrofoil-ventilation paper was found for 18–19 December 2026; Candela's €25m raise, Vessev's VS-12 unveil and Norway's SEA MOVE project were already reported (the last in Report 2 today). Six new items follow, Tier 1 first.
 
 ## 1. Update — Laziomar hydrofoil *Rigel*: crew member under investigation, deactivated onboard equipment cited, VDR recovered
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 18 December 2026 (update to the 16 December grounding and 17 December sinking reported previously)
 - **Organisations:** Laziomar; Italian Coast Guard (Gaeta and Ponza); Cassino prosecutor's office
 - **Summary:** Prosecutors have entered one crew member in the register of persons under investigation for possible negligent shipwreck, negligent personal injury and violation of navigation-safety regulations, following the first Coast Guard investigation documents. The prosecutor's office stated that a relevant factor was the deactivation of an item of onboard equipment which, if activated, could have prevented the collision with the Scoglio Rosso rock; the equipment was not identified in the statement. Coast Guard divers have recovered the voyage data recorder (VDR), now with prosecutors for technical analysis. Routine blood and toxicology screening of the crew was negative for alcohol and drugs; impact speed was reported at about 30 knots, and investigators are reconstructing track, speed, who was at the helm, safety certification and procedure compliance. Entry in the register is not a finding of guilt, and the cause remains undetermined.
@@ -14,7 +14,7 @@ No new hydrofoil-ventilation paper was found for 18–19 December 2026; Candela'
 - **Source type:** announcement (news reporting of prosecutor/Coast Guard statements)
 
 ## 2. America's Cup AC75 recon, 18 December: ETNZ light-air day at the edge of foiling
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 18 December 2026 (Recon Day 42)
 - **Organisation:** Emirates Team New Zealand (AC38 Joint Reconnaissance Programme)
 - **Summary:** In a light northerly on flat Auckland water, ETNZ spent the morning on manoeuvres at the very edge of foiling — tows to get flying, touch-and-go tacks, mostly foiling gybes, 22–24 knots downwind when the breeze allowed. As wind built to 6–8 then 8–10 knots in the afternoon, the crew sailed up onto the foils unaided and ran four pre-starts, each followed by a short upwind race, ending with manoeuvres, circles and reverse circles over more than four and a half hours, with Nathan Outteridge and Seb Menzies on the helm.
@@ -25,7 +25,7 @@ No new hydrofoil-ventilation paper was found for 18–19 December 2026; Candela'
 - **Source type:** announcement (recon programme reporting)
 
 ## 3. Suction-surface grooves break up cloud cavitation on a NACA 66 hydrofoil (LES)
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 2026 (9th International Conference on Pumps and Fans, ICPF2026; proceedings paper)
 - **Authors:** Yulong Wang, Jinling Lu, Rui Huang, Jian Dong
 - **Summary:** Large-eddy simulation with the Zwart–Gerber–Belamri cavitation model of groove structures of varying depth on the suction surface of a NACA 66 hydrofoil. Grooves had limited effect on time-averaged cavity volume but transformed large-scale periodic cloud-cavitation shedding into a multi-scale dispersed cavitation structure, by enhancing shear-layer instability and breaking up large vortical structures. Best overall performance at groove depth 0.010c: drag reduced by 7.14% and lift-to-drag ratio increased by 5.52% versus the ungrooved foil (authors' numerical results).
@@ -36,7 +36,7 @@ No new hydrofoil-ventilation paper was found for 18–19 December 2026; Candela'
 - **Source type:** peer-reviewed (conference proceedings)
 
 ## 4. Review of CFD methods for unsteady cavitating flows, applied to 2D hydrofoils
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 1 December 2026 (journal issue dated 31 December 2026)
 - **Authors:** Fangwen Hong, Huaiyu Cheng, Xiaotao Zhao, et al.
 - **Summary:** A review in *Engineering Applications of Computational Fluid Mechanics* 20(1), article 2698036, covering governing equations, cavitation models, turbulence modelling, volume-fraction/interface-capturing techniques, emerging Euler–Lagrangian multiscale frameworks, bubble-cluster and population-balance modelling, and molecular-dynamics-based phase-change simulation. Typical 2D hydrofoil unsteady-cavitation cases are used as application examples, emphasising persistent difficulty in predicting cavitation dynamics, vortex–cavitation interaction and hydrodynamic instabilities.
@@ -47,7 +47,7 @@ No new hydrofoil-ventilation paper was found for 18–19 December 2026; Candela'
 - **Source type:** peer-reviewed (review)
 
 ## 5. Finite-element prediction of impact damage in composite hydrofoil leading-edge structures
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Early online 21 October 2026; *Ocean Engineering* 369 (Part 3), article 129003 (not previously reported)
 - **Authors:** Scott L. J. Millen et al. (Queen's University Belfast; full author list as indexed on the university record)
 - **Summary:** A validated finite-element approach for low-velocity impact response and residual strength of composite marine structures of differing geometric complexity — flat laminates, hollow leading-edge sections and reinforced leading-edge sections. The model reproduces force–time and force–displacement behaviour, internal damage morphology and compression-after-impact (CAI) strength, including the reduction from 152 MPa pristine to about 138 MPa after 11 J impact and 107 MPa after 22.5 J, and captures delamination/fibre-damage extent seen in ultrasonic and X-ray CT scans, with smoother force responses and slightly extended contact durations as known deviations.
@@ -58,7 +58,7 @@ No new hydrofoil-ventilation paper was found for 18–19 December 2026; Candela'
 - **Source type:** peer-reviewed
 
 ## 6. Three-dimensional hydrofoil polar coefficients to improve BEM predictions for tidal rotors
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** November 2026; *Ocean Engineering* 369, article 128554 (not previously reported)
 - **Authors:** Federico Zilic de Arcos, Christopher R. Vogel (University of Oxford)
 - **Summary:** The paper provides three-dimensional hydrofoil polar coefficients intended to improve blade-element-momentum (BEM) predictions of wave and current loads on tidal rotors, addressing the error introduced when two-dimensional section data are used for finite-span blades in unsteady inflow. Quantitative findings were not retrieved from the indexed record, so no figures are claimed here.

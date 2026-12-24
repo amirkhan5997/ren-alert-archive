@@ -6,7 +6,7 @@ Five new events today. No 30/14/7/1-day deadline reminder falls due today, but n
 
 ### 1. Droplets 2027 — Aalto University, Department of Applied Physics
 - Official page: https://www.aalto.fi/en/department-of-applied-physics/themes-and-important-dates
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 30 June–2 July 2027 (Espoo local dates; no daily times published yet, so no ET conversion possible), with a pre-conference school on 29 June 2027
 - Location/format: Espoo, Finland — in-person (venue to be confirmed)
 - Topics: wetting, spreading and contact lines; droplet impact, splashing and dynamics; phase change; aerosols/sprays; confined droplets and microfluidics; complex fluids. Particular emphasis on interfacial phenomena.
@@ -18,7 +18,7 @@ Five new events today. No 30/14/7/1-day deadline reminder falls due today, but n
 
 ### 2. SimHydro 2027 — Société Hydrotechnique de France / IAHR / Université Côte d'Azur and partners
 - Official page: https://www.iahr.org/index/detail/2646 (submissions via simhydro.eu, linked from that page)
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date: 2–4 June 2027 (Sophia Antipolis local dates; no daily times published yet)
 - Location/format: Université Côte d'Azur, Sophia Antipolis, France — in-person
 - Theme: "Which models for water issues?" — AI for water, digital twins, extreme-event and spatial hydrology modelling, sensors-to-models/IoT, hydroclimatic challenges.
@@ -30,7 +30,7 @@ Five new events today. No 30/14/7/1-day deadline reminder falls due today, but n
 
 ### 3. AXIS 2027 — "engineering the future of energy"
 - Official call: https://axisconference.org/call-for-papers
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 20–22 April 2027, Aberdeen, Scotland (local dates; presenting-author registration deadline 19 March 2027, 23:59 UK time = 19:59 EDT)
 - Location/format: Aberdeen — in-person, with remote presentation only by exception (visa refusal, health, caring duties, travel disruption)
 - Relevant track: 02 Floating Wind & Marine Renewables, including 02.08 Offshore floating structures and ocean engineering and **02.09 Marine hydrodynamics, stability and seakeeping**; maritime work is explicitly welcome where the method transfers to energy.
@@ -42,7 +42,7 @@ Five new events today. No 30/14/7/1-day deadline reminder falls due today, but n
 
 ### 4. 11th IAHR Meeting of the Workgroup on Cavitation and Dynamic Problems in Hydraulic Machinery and Systems — IAHR / Hydro Alps Lab (HES-SO Valais-Wallis) / Hydropower Dynamics Engineering SA
 - Official page: https://www.iahr.org/index/detail/2617 (conference website and abstract submission linked from there)
-- Relevance: **Medium** (highest of today's finds for physics overlap)
+- Relevance: **Tier 2** (highest of today's finds for physics overlap)
 - Date: 28–30 September 2027 (Sion local dates; no daily times published yet)
 - Location/format: Sion, Switzerland — in-person
 - Topics: numerical simulation and experimental techniques for cavitating flows; cavitation dynamics on steady or moving surfaces; vortex cavitation; cavitation erosion; unsteady-flow computation, flow instability, and fluid–structure interaction in hydraulic machines.
@@ -54,7 +54,7 @@ Five new events today. No 30/14/7/1-day deadline reminder falls due today, but n
 
 ### 5. OCEANS 2027 Anchorage — IEEE Oceanic Engineering Society (OCEANS series, with MTS)
 - Official page: https://anchorage27.oceansconference.org/
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 13–16 September 2027, Anchorage, Alaska, USA (local dates; no programme times yet)
 - Location/format: Anchorage — in-person conference and exhibition (800+ technical papers advertised)
 - Speakers/topics: not yet announced; the site invites sign-up for announcements, deadlines, and updates.

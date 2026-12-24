@@ -5,7 +5,7 @@
 
 ### 1. PRFluids–DFD Breakthrough Award — American Physical Society / *Physical Review Fluids* / APS Division of Fluid Dynamics
 - Official page: https://www.aps.org/funding-recognition/award/physical-review-fluid-dynamics-breakthrough
-- Relevance: **High** (conditional — see eligibility)
+- Relevance: **Tier 1** (conditional — see eligibility)
 - Award value: **$1,000** prize, plus an invitation to deliver a Physical Review Journal Club talk and a featured profile
 - Application deadline: **31 December 2026** ⚠️ **within 30 days (17 days away)**
 - Eligibility: Open to all researchers **without restriction on career stage, institutional affiliation, nationality, or topic area within fluid dynamics** — so international-student status is no barrier. **However**, eligibility requires both (a) at least one presentation at a DFD meeting (regular oral or Interact; Gallery of Fluid Motion entries do not count) and (b) at least one paper published in *Physical Review Fluids* within the two years preceding the deadline, with each application tied to a single presentation–paper pair.
@@ -14,7 +14,7 @@
 
 ### 2. Stevens Excellence Doctoral Fellowship — Stevens Institute of Technology
 - Official page: https://www.stevens.edu/page-chapter/assistantships-fellowships
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Award value: Not stated on the public page
 - Application deadline: Not stated on the public page — students are directed to their academic program and the program's Stevens Commons page for criteria, deadlines, and nomination specifics
 - Eligibility: For Stevens doctoral students who have **achieved candidacy** and are actively working on dissertation research and writing; **nomination by the academic program** is required (no direct self-application). No citizenship restriction is stated on the public page. (Note: the Robert Crooks Stanley Graduate Fellowship listed on the same page does require U.S. citizenship and is therefore not reported.)

@@ -3,7 +3,7 @@
 No new ventilation-specific paper or announcement dated 12–13 December 2026 was found. Today's six items are previously unreported developments from late November–December 2026, ordered by relevance tier. (Report 2 today already covers the May 2026 *Ocean Engineering* fence-formation and T-foil-yaw papers, so they are not repeated here.)
 
 ## 1. Near a free surface, an undulating hydrofoil has an optimal submergence — and is pulled towards the surface
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** published online 3 November 2026, *Journal of Fluid Mechanics* 1046, A36
 - **Authors:** Tian-Yu Gao, Peng-Nan Sun, Kai-Jun Huang and Yuan-Sen Liu
 - **Summary:** Smoothed-particle-hydrodynamics simulations of a self-propelled undulating hydrofoil held at fixed submergence near a free surface, varying submergence depth and body-wave wavelength. Cruising speed falls monotonically as submergence decreases, but propulsive efficiency is non-monotonic, giving an optimal submergence depth for maximum efficiency. Efficiency falls monotonically with increasing wavelength, though at shallow submergence an optimal wavelength maximises cruising speed. Close to the surface the foil feels an attractive force towards it, so a negative angle of attack is needed to hold depth; wave generation intensifies at shallow depth and long wavelength, yet under mild wave-breaking the near-surface efficiency can still exceed deep-water operation.
@@ -14,7 +14,7 @@ No new ventilation-specific paper or announcement dated 12–13 December 2026 wa
 - **Source type:** peer-reviewed
 
 ## 2. Flapping-foil wake turbulence peaks at the free surface, measured by acoustic Doppler velocimetry
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** 8 December 2026, ASME IMECE-INDIA 2026 proceedings (V001T01A002)
 - **Authors / organisations:** ASME Digital Collection listing (authors not shown in the abstract record retrieved)
 - **Summary:** A 3D-printed flapping hydrofoil in a laboratory tank was characterised with acoustic Doppler velocimetry at 10 Hz over 20 minutes, at three depths. Vertical velocity fluctuations dominated: near the free surface peak-to-peak fluctuations reached about 0.55 m/s vertically versus 0.40 m/s streamwise and 0.18 m/s transverse, while near the bottom fluctuations fell by 35–45%. Turbulence intensity peaked near the surface (~170%), dipped at mid-depth (~80%) and rose again near the bottom (~120%); turbulent kinetic energy near the surface (~15 cm²/s²) was about 2.5 times the mid-depth value, with vertical fluctuations contributing 45–55% of the total.
@@ -25,7 +25,7 @@ No new ventilation-specific paper or announcement dated 12–13 December 2026 wa
 - **Source type:** preliminary (conference paper)
 
 ## 3. Operator-inference reduced-order model for two-phase free-surface flows, 100–10,000× faster in interpolation
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** submitted 7 December 2026 (arXiv:2612.10711)
 - **Authors:** Cyrille Allery, Carlos Núñez Fernández and Erwan Liberge
 - **Summary:** A non-intrusive reduced-order model based on operator inference for two-phase volume-of-fluid simulations of water waves. Because density and viscosity are affine in volume fraction, the governing equations are polynomial (at most cubic) in volume fraction and velocity, and the reduced model's linear/quadratic/cubic structure is derived directly from that; operators are inferred from projected snapshots by regularised least squares, solved in dual form because unknowns outnumber snapshots. Trained on olaFlow snapshots and assessed on a parametric 2D wave flume and a 3D wave tank with a pile, it gives small relative errors in wave-height interpolation with speed-ups of two to four orders of magnitude over the full-order model.
@@ -36,7 +36,7 @@ No new ventilation-specific paper or announcement dated 12–13 December 2026 wa
 - **Source type:** preprint
 
 ## 4. Bureau Veritas grants Approval in Principle for Vessev's VS-9 electric hydrofoil
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** December 2026
 - **Organisations:** Bureau Veritas (Australia & New Zealand); Vessev (Auckland)
 - **Summary:** Bureau Veritas has granted Approval in Principle (AiP) for the VS-9 after a formal Technical Qualification Assessment of its novel technologies, opening the way to deliver classed VS-9s for commercial operation worldwide starting in 2027. The 10-passenger vessel cruises at 25 knots with 40 nautical miles range at full load (50 at light load) in Hardtop configuration, with a flight-control system adjusting up to 100 times per second (company/classification-society figures). The first VS-9, *Kermadec*, has been in passenger service with Fullers360 on Auckland's Waitematā Harbour since January 2025 under Maritime New Zealand certification; orders are reported from Australia (Fly Derwent, Hobart), Europe (Finn Lough, Northern Ireland) and the United States (FlyTahoe).
@@ -47,7 +47,7 @@ No new ventilation-specific paper or announcement dated 12–13 December 2026 wa
 - **Source type:** announcement
 
 ## 5. Yamaha publishes a pair of hydrofoil drive-control patent applications
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** published 26 November 2026 (US 2026/0374423 A1 and US 2026/0374424 A1; filed May 2026)
 - **Organisation:** Yamaha Motor Co., Ltd.
 - **Summary:** Two related applications for hydrofoil drive control on a vessel with a left/right pair of hydrofoils whose angle of attack is adjusted by actuators. One uses steering-angle, attitude and speed sensing to command foil rotation; the other calculates hull heave from actual vessel speed, pitch angle, yaw angle and heading, then rotates each foil to achieve a target pitch consistent with that heave.
@@ -58,7 +58,7 @@ No new ventilation-specific paper or announcement dated 12–13 December 2026 wa
 - **Source type:** announcement (patent applications; not granted patents)
 
 ## 6. ARC Team USA's AC75 cracks its foredeck after a third nosedive in three days
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 11 December 2026, Pensacola, Florida
 - **Organisations:** ARC Team USA (America's Cup challenger, ex-American Magic AC75)
 - **Summary:** After a third nosedive in as many sailing days, the US challenger stopped sailing with a crack in the mid-section of the foredeck extending over the sheerline, with a visible deck ripple; damage appeared confined to the starboard side. The cause has not been disclosed and the incident was apparently not captured on video; a full analysis is planned into whether loads were underestimated. Earlier in the week (7 December) a mainsail-traveller release had forced a nosedive, and the team noted the boat pops onto its foils a couple of knots earlier than in 2024, attributed to lighter all-up weight on foils designed for a different displacement.

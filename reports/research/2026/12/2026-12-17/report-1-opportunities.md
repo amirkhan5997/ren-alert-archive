@@ -5,7 +5,7 @@
 
 ### 1. Paul F. Boulos Excellence in Computational Hydraulics/Hydrology Award — AEESP Foundation / AAEES
 - Official page: https://aeespfoundation.org/awards/excellence-computational-hydraulics/nomination
-- Relevance: **Low** (conditional — see eligibility)
+- Relevance: **Tier 3** (conditional — see eligibility)
 - Award value: **Not stated** on the official pages checked (the AEESP awards page confirms a plaque and cash prize for student awards, with a travel allotment in most cases, but gives no figure for this award)
 - Application deadline: **17 January 2027, 11:59 pm ET** — nomination period opened 15 October 2026 ⚠️ *within 30 days*
 - Eligibility: **Conditional** — both Master's and Ph.D. students are eligible and no citizenship restriction is stated on the official pages, but the advisor's letter must confirm the applicant has **completed all substantive requirements for the graduate degree sought** and holds a minimum GPA of 3.3/4, and the package needs a first-author publication or submitted manuscript (25-page limit) plus a second academic letter. This therefore suits only a late-stage candidate whose computational work can be framed as computational hydraulics.
@@ -14,7 +14,7 @@
 
 ### 2. Love of Learning Awards 2027 — Honor Society of Phi Kappa Phi
 - Official page: https://www.phikappaphi.org/about/news/2026/12/15/2027-phi-kappa-phi-awards-now-open
-- Relevance: **Low** (conditional — see eligibility)
+- Relevance: **Tier 3** (conditional — see eligibility)
 - Award value: **$1,000** each; 200 awards
 - Application deadline: **30 June 2027** (announced 15 December 2026 as part of the 2027 award programmes)
 - Eligibility: **Conditional on membership** — open only to active Phi Kappa Phi members, to fund post-baccalaureate studies and professional development, including doctoral dissertations and travel related to studies. No citizenship restriction is stated in the official announcement. If he is not already a member, this is not accessible, as membership is by invitation through a chapter.

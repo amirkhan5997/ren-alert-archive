@@ -4,7 +4,7 @@ Five new events found today. The nearest deadline is urgent: **IMarEST Scottish 
 
 ## 1. IMarEST Scottish Symposium 2027 — Offshore Wind: Floating, Hybrid and Next-Generation Marine Solutions — IMarEST Scottish Branch
 - Official pages: [Event page](https://www.imarest.org/events/scottish-symposium-2027.html) · [Call for presentations](https://www.imarest.org/events/scottish-symposium-2027/call-for-presentations.html) · [Ticket prices](https://www.imarest.org/events/scottish-symposium-2027/ticket-prices.html)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date and time: 10–11 March 2027, 08:00–19:00 GMT (03:00–14:00 EST)
 - Location and format: City of Glasgow College, Glasgow, UK, in person (no hybrid option stated on the pages checked)
 - Speakers/topics: invited speeches, abstract-based presentations and panels on floating/hybrid offshore wind, larger deeper-water projects, vessels, ports, infrastructure and standardisation; named speakers not verified on the pages checked
@@ -16,7 +16,7 @@ Five new events found today. The nearest deadline is urgent: **IMarEST Scottish 
 
 ## 2. FEniCS 2027 — FEniCS Project / BAM
 - Official page: [FEniCS 2027](https://fenicsproject.org/fenics-2027/) (registration link to be posted in early 2027)
-- Relevance: **Low** (Medium only if your CFD uses FEniCS/Firedrake-style finite-element tooling)
+- Relevance: **Tier 3** (Medium only if your CFD uses FEniCS/Firedrake-style finite-element tooling)
 - Date: 30 June–2 July 2027 (local dates, Berlin; no session times published yet, so no Eastern Time conversion is possible)
 - Location and format: BAM, Unter den Eichen 87, Berlin, Germany, in person
 - Speakers/topics: single-track contributed talks, poster session, discussion/coding time; prizes for best PhD-candidate presentation, best poster and best visualisation
@@ -28,7 +28,7 @@ Five new events found today. The nearest deadline is urgent: **IMarEST Scottish 
 
 ## 3. WindEurope Technology Workshop 2027 — Resource Assessment & Analysis of Operating Wind Farms — WindEurope (with EAWE)
 - Official page: [Call for abstracts](https://windeurope.org/tech2027/call-for-abstracts/)
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date: 10–11 June 2027 (local dates, Vilnius; session times not published on the page checked)
 - Location and format: Vilnius, Lithuania, in person (venue details not verified on the call page)
 - Speakers/topics: resource assessment (including metocean modelling and floating-wind resource assessment), wakes/flow physics, and analysis of operating wind farms; selected abstracts may be offered peer-reviewed publication in IOP Journal of Physics: Conference Series via EAWE
@@ -40,7 +40,7 @@ Five new events found today. The nearest deadline is urgent: **IMarEST Scottish 
 
 ## 4. EFDC3 2027 — 3rd European Fluid Dynamics Conference — ETH Zurich Institute of Fluid Dynamics, under EUROMECH auspices
 - Official page: [ETH Zurich event page](https://exp.ethz.ch/events/EFDC3.html) (conference website efdc3.com is linked from there)
-- Relevance: **High**
+- Relevance: **Tier 1**
 - Date: 30 August–3 September 2027 (local dates, Zurich; no session times published yet)
 - Location and format: Kongresshaus, Zurich, Switzerland, in person
 - Speakers/topics: described by ETH Zurich as the major event for the European fluid dynamics community; conference chair Filippo Coletti. Programme, speakers and themes not yet published on the page checked
@@ -52,7 +52,7 @@ Five new events found today. The nearest deadline is urgent: **IMarEST Scottish 
 
 ## 5. CM3-Transport 2027 — 7th Conference on Advanced Computational Methods and Technologies for Sustainable Transport Systems — Jamk University of Applied Sciences / ECCOMAS thematic event
 - Official page: [Jamk event page](https://www.jamk.fi/en/event/cm3-transport-2027-7th-conference-on-advanced-computational-methods-and-technologies-for-sustainable) (registration and call open in early 2027)
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date and time: 28–30 September 2027, 08:30–16:00 local time, Jyväskylä (01:30–09:00 EDT on the opening/closing times)
 - Location and format: Rajakatu 35, Jyväskylä, Finland, in person, alongside the Tested by Jamk industry event on 29 September 2027
 - Speakers/topics: computational multi-physics/AI/digital twins for sustainable transport, explicitly including maritime transport and fluid dynamics; poster session included

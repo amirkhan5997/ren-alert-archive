@@ -1,9 +1,9 @@
 # Report 5 — Hydrofoil Research News — 22 December 2026
 
-No new surface-piercing hydrofoil ventilation paper was found for 21–22 December 2026; Candela's €25m raise, Vessev's VS-12 unveil, the *Rigel* investigation (no development beyond 18 December) and AC75 Day 42 were already reported, and Report 2 today covered the Hong et al. cavitation review and the surface-piercing-propeller canon. Eight new items follow, highest relevance first, including older work not previously reported.
+No new surface-piercing hydrofoil ventilation paper was found for 21–22 December 2026; Candela's €25m raise, Vessev's VS-12 unveil, the *Rigel* investigation (no development beyond 18 December) and AC75 Day 42 were already reported, and Report 2 today covered the Hong et al. cavitation review and the surface-piercing-propeller canon. Eight new items follow, Tier 1 first, including older work not previously reported.
 
 ## 1. Surface protrusion enables a persistent ventilated attached cavity over a curved wall (LES)
-- **Relevance tier:** Highest
+- **Relevance:** Tier 1
 - **Date:** 1 October 2026 (not previously reported); *Physics of Fluids* 38, 103302
 - **Authors:** Hao Xu, Zhikun Cai, Zhou Zhou, Jinxiong Duan, Tiezhi Sun, Guiyong Zhang (School of Naval Architecture and Ocean Engineering, Dalian University of Technology, China)
 - **Summary:** Large-eddy simulation coupled with the Schnerr–Sauer cavitation model in a simplified curved-wall configuration, validated against water-tunnel data (cavity morphology reproduced; mean wall-pressure relative errors about 2%–13%). Without a protrusion, near-wall gas only transiently attaches, convects downstream and sheds, failing to form a persistent attached cavity over the simulated interval. A protrusion creates a coupled low-pressure, low-velocity recirculating region that promotes sustained accumulation of the initial gas cluster and the ventilated gas. Ventilation-hole position matters strongly: attached-cavity volume rises from 2.10×10⁻² m³ at D = 0.3 m to a maximum 2.36×10⁻² m³ at D = 0.4 m (four times the protrusion height), then falls to 1.19×10⁻² m³ at D = 0.7 m. This is injected ventilation over a curved wall, not natural ventilation of a surface-piercing foil.
@@ -14,7 +14,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 21–22 Decemb
 - **Source type:** peer-reviewed
 
 ## 2. Strut effects on 3D hydrofoils near the free surface, cavitating and non-cavitating
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** Published online 14 January 2026 (not previously reported); *Progress in Computational Fluid Dynamics* 26(1), 1–19
 - **Authors:** Aliakbar Ghadimi, Hassan Ghassemi, Parviz Ghadimi, Alireza Pourmansour
 - **Summary:** RANS/VOF simulations (STAR-CCM+, Saur cavitation model) of NACA0012 (symmetric) and NACA6612 (asymmetric) three-dimensional hydrofoils near the free surface, with and without a connecting strut, across velocities, angles of attack and immersion ratios. Lift-to-drag ratio decreases with increasing angle of attack and immersion ratio for both sections; the asymmetric section consistently achieves the higher lift-to-drag ratio. Including the strut significantly enhances lift-to-drag ratio in both cavitating and non-cavitating conditions, with the asymmetric NACA6612 plus strut the best combination reported. No quantitative lift-to-drag values are given in the abstract.
@@ -25,7 +25,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 21–22 Decemb
 - **Source type:** peer-reviewed
 
 ## 3. T-shaped hydrofoil parametrics: free-surface effect significant shallower than 3.5 chords, strut interference advances cavitation inception
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** 27 November 2025 (not previously reported); *Journal of Hydrodynamics* 37, 859–875
 - **Authors:** Zhi-jian Xiao, Jian Huang, Yong-jiu Wang, Jie Wang, Shu-ting Cai, Jing-zhu Wang, Yi-wei Wang (Institute of Mechanics, Chinese Academy of Sciences, Beijing, China)
 - **Summary:** Towing tests plus large-eddy simulation of a T-foil (surface-piercing strut plus submerged foil), with good experiment–computation agreement reported. Lift and drag coefficients both increase with angle of attack; with Reynolds number, drag coefficient falls while lift coefficient stays relatively stable. Deeply submerged, free-surface deformation is mainly spray; the free-surface effect becomes significant at submergence shallower than 3.5 chord lengths, and as submergence decreases the wake free-surface depression strengthens while both lift and drag coefficients fall (governed by the foil and the strut respectively). Winglets redistribute tip vortices away from the foil, reducing tip-effect vorticity and spiral motion. Strut interference enhances both lift and drag of the submerged foil but may also lead to earlier cavitation inception, attributed to lateral spread of negative pressure from the strut separation region.
@@ -36,7 +36,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 21–22 Decemb
 - **Source type:** peer-reviewed
 
 ## 4. Mesh adaptation and dynamic positioning for efficient lifting-hydrofoil simulation (ISIS-CFD)
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** *Ocean Engineering* 315, 119751 (2025); HAL record last revised 9 February 2026 (not previously reported)
 - **Authors:** Jeroen Wackers, Alban Leroyer, Jules Richeux, Pierre Robin, Ganbo Deng, et al. (LHEEA, Centrale Nantes / CNRS, France)
 - **Summary:** Numerical methods to cut the cost of hydrofoil simulation in the ISIS-CFD solver: mesh adaptation to capture the free-surface flow, resolve near-foil flow details and maintain overset-mesh accuracy, starting from dedicated body-aligned meshes for boundary-layer precision; hydrofoil flexibility via a linear eigenmode-based reduced-order structural model; and equilibrium positions for rigid and flexible motion found by fixed-point iteration on approximate force models, eliminating costly time-accurate simulation for the equilibrium search. Test cases are reported to give accurate simulation of realistic hydrofoils at reasonable computational cost, with comparisons against non-adapted meshes, other solvers and experiments.
@@ -47,7 +47,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 21–22 Decemb
 - **Source type:** peer-reviewed (journal article; HAL manuscript)
 
 ## 5. Candela P-12 claims under scrutiny: 80% energy figure traces to a Candela-funded study; Stockholm *Nova* was withdrawn in August 2026 after steering fault
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 21 December 2026 (Voltage Check) and 22 December 2026 (LEMOB News); update to the already-reported €25m raise
 - **Organisations:** Candela Technology AB, Stockholm, Sweden; scrutiny by Voltage Check and LEMOB News
 - **Summary:** Two independent-looking checks of the claims around the already-reported raise. Voltage Check (21 December) confirms the €25m round, investors and orders, but finds the "up to 80% less energy" figure uncited in Candela's release and matching a 2022 KTH study that Candela paid for, with the "up to 50% lower" running-cost claim having no published baseline; it reads the 80% as a best case until an operator publishes in-service energy figures. LEMOB (22 December; disclosed as AI-assisted drafting with editorial review) reworks the Stockholm trial record: *Nova* made 741 trips in the 2024–2025 trial periods; the quoted 66% energy saving is per passenger-kilometre (0.24 vs 0.70 kWh) at distance-weighted load factors LEMOB calculates as about 77% for *Nova* versus 18% for the 200-passenger diesel comparators — per available seat-kilometre the same figures give about 0.19 vs 0.13 kWh, reversing the ranking. LEMOB also reports that in the archipelago fast-charging trial begun 22 June 2026, *Nova* was withdrawn on 9 August 2026 when one of its two motor units could no longer be steered properly, with 55 of 328 departures (about 17%) cancelled by then for mixed causes (steering fault, delayed charging facility, propeller damage after a light grounding, staff shortage), returning to service in early September after more robust components were fitted; Candela's December announcement does not mention the interruption. LEMOB further notes no public confirmation of delivery of NEOM's eight P-12s ordered in 2024, and a possible Boreal schedule revision (four vessels in 2027 in a later white paper versus two initially expected). These are the outlets' analyses of cited sources, not independently verified here.
@@ -58,7 +58,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 21–22 Decemb
 - **Source type:** announcement (press scrutiny of commercial claims; LEMOB analysis AI-assisted per its disclosure)
 
 ## 6. MobyFly life-cycle assessment: charging-electricity mix swings modelled operating emissions by up to a factor of 34
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Findings released 18 December 2026 (not previously reported)
 - **Organisations:** Marine Futures (London, UK), MobyFly (Port-Valais, Switzerland), Gurit, Northern Light Composites; MarineShift360 Impact Accelerator, supported by 11th Hour Racing
 - **Summary:** Marine Futures released its 2026 MarineShift360 Impact Accelerator findings. For MobyFly's 12-passenger MBFY-S (first production boat under construction), build plus 30 years of operation were modelled for three proposed services — short Swiss crossings, a longer Caribbean crossing and a Mediterranean hotel shuttle — varying speed, distance and time spent foiling. The generation mix of the charging electricity dominated: Switzerland's more-than-95% low-carbon electricity gave the busiest (Swiss) service the smallest modelled footprint, and applying one common electricity mix to all three reversed the ranking, putting the Swiss service highest. Across world electricity mixes, modelled operating emissions for the same service varied by up to a factor of 34. MobyFly separately claims its foils cut drag by 42% versus the same boat hull-borne and, on the Swiss grid, 96% lower life-cycle emissions than an equivalent diesel boat — company claims, not verified results. Applications for the 2027 accelerator close 31 December 2026.
@@ -69,7 +69,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 21–22 Decemb
 - **Source type:** announcement (industry life-cycle modelling; performance figures are company claims)
 
 ## 7. US patent: foil-to-wing transition control using downward foil lift during acceleration (US 12,822,724 B2)
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Record dated 9 December 2026 in the patent-claim index retrieved (not previously reported)
 - **Organisation/applicant:** not stated in the record retrieved
 - **Summary:** Claim 1 covers a craft with at least one hull, at least one wing, front and rear hydrofoils, and a processor executing instructions to: operate in a hydrofoil-borne mode accelerating with both foils at least partially submerged; during acceleration, position the front and rear foil control surfaces so each foil exerts a downward lift force; determine that at least one take-off condition is met while both foils remain partially submerged; then initiate transition to a wing-borne mode by repositioning both control surfaces to exert upward lift, after which the craft flies with neither foil submerged. Only the claim language was retrieved (via a patent-claim index quoting USPTO records); applicant, inventor and full specification were not retrieved, and no performance claims are made.
@@ -80,7 +80,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 21–22 Decemb
 - **Source type:** announcement (patent publication; claim text only)
 
 ## 8. FluidCraft: new open-source alpha CFD workbench with VOF free-surface solver
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Public repository created 14 December 2026; version 0.12 current as of 21 December 2026 (not previously reported)
 - **Organisation:** Assistance Systems AS (Thomas Bjørnson Larsen); AGPL-3.0-or-later
 - **Summary:** A new open-source CFD workbench written in Rust, developed by one engineer directing AI coding agents (work started 27 November 2026; explicitly alpha). Two solvers: finite-volume RANS (steady/transient, k–ω SST, Spalart–Allmaras, realizable k–ε, Wilcox k–ω, γ transition, VOF free surface, energy and buoyancy; DES/LES options; overset 6-DOF and compressible modes claimed) with automated meshing, and a GPU/CPU lattice Boltzmann solver. The project publishes its validation cases for rerunning, including misses: VOF is reported validated on a dam break and a wedge entry, with drop tests over-predicting peak force, scale-resolving dam-break status marked partial, and a KCS hull-resistance case still in progress. No hydrofoil or ventilation validation is claimed.

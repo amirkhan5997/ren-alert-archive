@@ -8,7 +8,7 @@ Three new opportunities today. The most valuable is an unconventional one: the R
 - **Organisation and location:** The Roothbert Fund, New York City, United States
 - **Official source URL:** https://www.roothbertfund.org/scholarships
 - **Publication or announcement date:** not stated; application portal open since 1 November 2026
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Award value:** typically $5,000 to $7,000 per year, renewable for subsequent years of the same degree programme; approximately 10–25 fellowships per year (per the application portal)
 - **Application deadline:** **1 February 2027, 11:59 p.m.** — completed applications including recommendation letters and transcripts; no late or incomplete applications accepted
 - **Eligibility:** Graduate study at an accredited institution based in the United States; applications from graduate students are preferred, as are candidates who reside in or attend schools in listed states including **New Jersey** — Stevens fits both preferences. The Fund seeks candidates "whose daily actions are guided by spiritual values" and was established to assist those in need of financial aid, so a spiritual-values framing and financial need are central to selection. **No citizenship or permanent-residency restriction is stated on the official page** — eligibility as an international PhD student is therefore open/unclear and should be confirmed with the Fund before investing in the application. Conditions: three autobiographical essays, three letters of recommendation, official transcript; shortlisted candidates must attend a March interview, typically in person in New York, Washington DC, Philadelphia or New Haven (travel not reimbursed); fellows must attend one Pendle Hill Weekend retreat each year on grant plus 7 hours of additional Fund programmes.
@@ -20,7 +20,7 @@ Three new opportunities today. The most valuable is an unconventional one: the R
 - **Organisation and location:** MDPI *Designs* journal (Switzerland)
 - **Official source URL:** https://www.mdpi.com/journal/designs/awards/4034 (announcement: https://www.mdpi.com/news/18018)
 - **Publication or announcement date:** not stated on the announcement page checked
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Award value:** CHF 800 and an electronic certificate; one winner
 - **Application deadline:** **31 December 2026 — within 30 days (10 days away)**; winner announced end of February 2027
 - **Eligibility:** PhD students or postdoctoral fellows planning to attend an international conference in 2027 covering engineering design disciplines and industrial applications (oral presentation or poster). No citizenship restriction stated. Requires conference information and the abstract to be submitted, CV and publication list, a justification letter (max. 800 words), and a supervisor/department-head recommendation confirming status.
@@ -32,7 +32,7 @@ Three new opportunities today. The most valuable is an unconventional one: the R
 - **Organisation and location:** MDPI *Systems* journal (Switzerland)
 - **Official source URL:** https://www.mdpi.com/journal/Systems/awards/4251 (call announced at https://www.mdpi.com/news/18890)
 - **Publication or announcement date:** not stated on the pages checked
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Award value:** CHF 500 and a certificate; one winner
 - **Application deadline:** 31 March 2027 (per the MDPI news announcement); winners announced by end of May 2027
 - **Eligibility:** PhD students or postdoctoral fellows planning to attend an international conference in 2027 in the field of systems (oral presentation or poster). No citizenship restriction stated. Requires conference information and abstract, CV and publication list, a justification letter (max. 800 words), and a supervisor/department-head recommendation confirming status.

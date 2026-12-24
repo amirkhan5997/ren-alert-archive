@@ -119,7 +119,7 @@ Rudderpropeller cavitation and underwater-noise research, Germany. https://www.s
 ### 5. Vessev — Tier 1
 Hydrofoil Systems team, Auckland; VS-9 in service, VS-12 in development. https://apply.workable.com/vessev
 
-### 6. Voith Turbo Marine — Tier 1/2
+### 6. Voith Turbo Marine — Tier 1
 Voith Schneider cycloidal oscillating-foil propulsion, Heidenheim. https://www.voith.com/corp-en/drives-transmissions/voith-schneider-propeller-vsp.html
 
 ### 7. DNV Maritime Advisory — Tier 2

@@ -5,7 +5,7 @@
 
 ## 2. Signals
 
-### 1. European Investment Bank / Fincantieri (Italy / EU) — €40 million loan for smart-ship digital transformation and Navis Sapiens AI platform — Low relevance
+### 1. European Investment Bank / Fincantieri (Italy / EU) — €40 million loan for smart-ship digital transformation and Navis Sapiens AI platform — Tier 3
 - **Organization and location:** European Investment Bank (EIB) and Fincantieri; investment programme across Lombardy, Lazio, Friuli-Venezia Giulia and Liguria, Italy, developed by Fincantieri NexTech.
 - **Announced:** 23 December 2026 (signed by EIB vice-president Gelsomina Vigliotti and Fincantieri chief executive Pierroberto Folgiero, per reporting of the EIB/Fincantieri announcement; the EIB press page itself was not located in search at time of writing).
 - **What was announced:** A €40 million EIB loan to develop digital technology for smart ships, including an artificial-intelligence platform for civilian and military vessels, as part of the EIB Group's expanding support for European security and defence. The money funds an investment programme due to finish by 2030, centred on the Fincantieri Digital Ecosystem linking onboard and shore systems, with Navis Sapiens — an open machine-learning/AI platform — as a main application. Per Fincantieri, the platform is intended to predict maintenance needs, manage energy use more efficiently and improve cyber security across a vessel's working life (company claims, not independently verified results).
@@ -15,7 +15,7 @@
 - **Recommended next action:** None; note as further evidence that digital-twin/energy-management framing attracts European shipbuilding finance.
 - **Link:** https://defence-industry.eu/eib-and-fincantieri-sign-e40-million-financing-deal-to-accelerate-digital-transformation-in-shipbuilding/
 
-### 2. VARD / NCT Offshore (Norway / Denmark) — contract above €300 million for two fibre-optic cable-laying vessels — Low relevance
+### 2. VARD / NCT Offshore (Norway / Denmark) — contract above €300 million for two fibre-optic cable-laying vessels — Tier 3
 - **Organization and location:** VARD, the Norwegian subsidiary of Italy's Fincantieri Group, and NCT Offshore, a Danish vessel owner and operator; first vessel delivered from Norway, second from Vard Vung Tau, Vietnam.
 - **Announced:** 22 December 2026 (Fincantieri press release).
 - **What was announced:** A contract for the design and construction of two fibre-optic cable-laying vessels, order value above €300 million, subject to financing and other typical terms and conditions. Both vessels use the VARD 9 05 design for submarine fibre-optic cable installation, repair, burial and subsea survey; each is 133 metres long with a 22.4-metre beam, DP2 dynamic positioning and endurance of at least 80 days. Deliveries are scheduled for Q2 2029 (Norway) and Q4 2029 (Vietnam). It is the third NCT Offshore–VARD collaboration, after the multipurpose support vessel Coco (2022) and cable layer Freja (2024).
@@ -25,7 +25,7 @@
 - **Recommended next action:** None.
 - **Link:** https://www.marinelog.com/offshore/vard-books-order-for-two-advanced-cable-layers/
 
-### 3. Government of Canada / Zodiac Hurricane Technologies (Canada) — CAD 65.9 million National Shipbuilding Strategy contract for mission and rescue boats — Low relevance
+### 3. Government of Canada / Zodiac Hurricane Technologies (Canada) — CAD 65.9 million National Shipbuilding Strategy contract for mission and rescue boats — Tier 3
 - **Organization and location:** Government of Canada (Public Services and Procurement Canada / National Defence) and Zodiac Hurricane Technologies Inc., Delta, British Columbia.
 - **Announced:** 17 December 2026 (official Canada.ca release; not covered in the 17–22 December editions).
 - **What was announced:** A $65.9-million contract (Canadian dollars, per the Canada.ca release) to build mission and rescue boats in Canada, maximising Canadian-sourced aluminium, for the future River-class destroyer fleet. The contract equips the first three River-class ships: three ship sets comprising nine mission boats and six rescue boats, plus spare boats, trailers, training and integrated product support. Each destroyer carries two mission boats and one rescue boat for personnel transfer, force protection, search and rescue and boarding operations. Canada plans 15 River-class ships in total.

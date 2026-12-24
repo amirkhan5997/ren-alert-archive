@@ -6,7 +6,7 @@ Five new events today. Two deadlines fall within days: the Bergen waves workshop
 
 ### 1. 8th Workshop on Waves and Wave-Coupled Processes (Bergen 2027) — University of Bergen / Norwegian Meteorological Institute
 - Official page: https://wavecoupling2027.eu/
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 12–15 April 2027, Bergen, Norway (local time CEST; no session times published yet, so no ET conversion available)
 - Location and format: in person, Grand Hotel Terminus, Bergen
 - Speakers/topics: keynotes include Yuzhu Pearl Li (wave breaking and turbulence modelling), Simen Ellingsen (wave–current interaction), Peter Janssen (air–sea interaction) and Al Osborne (nonlinear waves); themes include wave dynamics and breaking, wave–current interactions and extreme metocean conditions
@@ -18,7 +18,7 @@ Five new events today. Two deadlines fall within days: the Bergen waves workshop
 
 ### 2. Engineering Structures Academic Forum — "Coastal Resilience: Influence of Shape on Near-Coast Structures" — Engineering Structures Academic Forum
 - Registration page: https://forms.cloud.microsoft/pages/responsepage.aspx?id=NmUXPOav9UO5Zjb-q748GkLJzFJEdeJPhnGkySzl5nhUNjJKQTNBQjUyRk1QSlRTTTgzWko4WFdVWi4u
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date and time: Thursday, 17 December 2026, **10:00–11:00 EST** (15:00–16:00 GMT; 16:00–17:00 CET, as published)
 - Location and format: online (Zoom; link sent by calendar invitation after registration)
 - Speaker: Prof. Maria E. Moreyra Garlock, Princeton University — how structural geometry affects near-coast bridges, flood barriers and breakwaters under wave action, drawing on experimental and numerical studies
@@ -30,7 +30,7 @@ Five new events today. Two deadlines fall within days: the Bergen waves workshop
 
 ### 3. 2027 Winter School on Smoothed Particle Hydrodynamics (SPH) Numerical Methods — University of Parma / University of Manchester
 - Official page: https://www.hylab.unipr.it/en/2026/08/25/2027-winter-school-on-smoothed-particle-hydrodynamics-numerical-methods/
-- Relevance: **High**
+- Relevance: **Tier 1**
 - Date: 18–22 January 2027, Parma, Italy (local time CET; daily timetable not yet published, so no ET conversion available)
 - Location and format: in person only, Department of Engineering and Architecture, University of Parma; capped at 50 participants
 - Speakers/topics: Renato Vacondio (Parma), Benedict D. Rogers and Georgios Fourtakas (Manchester), Aaron English (Polytechnique Montréal); ~30 hours covering SPH theory, weakly compressible/incompressible formulations, fluid–structure interaction, multiphase flows, boundary conditions and HPC, plus a hands-on DualSPHysics day on 22 January and specialist seminars (speakers to be announced). Certificate of attendance; 5 ECTS with optional final examination
@@ -42,7 +42,7 @@ Five new events today. Two deadlines fall within days: the Bergen waves workshop
 
 ### 4. 7th preCICE Workshop 2027 — preCICE community / TU Delft
 - Official page: https://precice.org/community/workshops/2027/
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 1–5 March 2027, Delft, Netherlands (training course 1–2 March, main workshop 3–5 March; local times CET, sessions from 08:30/09:00, i.e. 02:30/03:00 EST)
 - Location and format: in person, TU Delft Aula, single track
 - Speakers/topics: user/developer talks, hands-on training (new modules on adapter best practices and coupling with isogeometric analysis), and programme talks directly relevant here, including a fluid–structure interaction framework for multiphase flow using OpenFOAM, G+Smo and preCICE applied to free-surface flows, and large-deformation FSI with preCICE
@@ -54,7 +54,7 @@ Five new events today. Two deadlines fall within days: the Bergen waves workshop
 
 ### 5. 11th International Symposium on Environmental Hydraulics (ISEH 2027) — University of Iowa / IAHR
 - Official page: https://iseh.conference.uiowa.edu/
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date: 1–3 June 2027, Iowa City, IA, USA (local time CDT; no session times published yet)
 - Location and format: in person, University of Iowa campus
 - Speakers/topics: experimental and computational methods for environmental fluid dynamics — flow, sediment transport and morphodynamics in rivers, coastal regions and reservoirs; speakers not yet announced on the page checked

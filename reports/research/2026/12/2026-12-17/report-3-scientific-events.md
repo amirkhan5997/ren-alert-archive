@@ -4,7 +4,7 @@ Three new events found today. The nearest new deadline is ICMFHT 2027 submission
 
 ## 1. ICMFHT 2027 — 12th International Conference on Multiphase Flow and Heat Transfer — International ASET / Avestia (part of the MHMT 2027 congress)
 - Official pages: [Important dates](https://icmfht.com/important-dates/) · [Author guidelines](https://icmfht.com/author-guidelines/)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 6–8 April 2027 (local dates, London; no session times published yet, so no Eastern Time conversion is possible)
 - Location and format: London, United Kingdom, hybrid — the official author guidelines state oral virtual presentations are limited to 10 minutes (15 minutes in person), and the organiser describes it as supporting in-person and virtual participation
 - Speakers/topics: topics include cavitation, bubble dynamics and interfacial phenomena; CFD and numerical modelling; gas–liquid multiphase flows; flow visualisation. Keynote speakers not verified on the pages checked
@@ -16,7 +16,7 @@ Three new events found today. The nearest new deadline is ICMFHT 2027 submission
 
 ## 2. Monte Verità Workshop 2027 — Collective Dynamics of Particles, Bubbles and Droplets — ETH Zurich / Congressi Stefano Franscini
 - Official page: [ETH Zurich event page](https://exp.ethz.ch/events/collective_dynamics_of_particles_bubbles_and_droplets.html) (registration via the form linked there)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 18–22 April 2027 (local dates, Ascona; no session times published yet)
 - Location and format: Monte Verità, Ascona, Switzerland, in person. **Registration is by invitation only** according to the official page
 - Speakers/topics: co-organised by Filippo Coletti (ETH Zurich) and Detlef Lohse (University of Twente); keynotes include Kerstin Avila, Luc Deike, Michelle DiBenedetto, Franziska Glassmeier, Eckart Meiburg and Emmanuel Villermaux. Focus: collective behaviour of particles, droplets and bubbles in carrier flows
@@ -28,7 +28,7 @@ Three new events found today. The nearest new deadline is ICMFHT 2027 submission
 
 ## 3. PARTICLES 2027 — X International Conference on Particle-based Methods — CIMNE / ECCOMAS / IACM
 - Official page: [Call for abstracts](https://particles2027.cimne.com/call_for_abstracts)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 18–20 October 2027 (local dates, Barcelona; no session times published yet)
 - Location and format: Barcelona, Spain, in person (no hybrid option stated on the page checked)
 - Speakers/topics: particle-based methods (SPH and related meshless/particle schemes) across computational mechanics, including invited sessions; plenary speakers not verified on the page checked

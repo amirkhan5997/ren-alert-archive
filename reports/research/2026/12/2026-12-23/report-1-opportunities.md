@@ -5,7 +5,7 @@ Five new opportunities verified against official organiser pages today. The most
 ### 1. Sustainability Travel Award 2027
 - **Organisation and location:** MDPI, journal *Sustainability* (Switzerland)
 - **Official source:** https://www.mdpi.com/journal/sustainability/awards/4021 (deadline confirmed on the official journal awards listing: https://www.mdpi.com/journal/sustainability/awards)
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Award value:** CHF 600 and a certificate; 5 winners
 - **Application deadline:** **31 December 2026 — within 30 days (8 days away)**; winners notified by 31 March 2027
 - **Eligibility:** Eligible as an international PhD student in the US — open to postdoctoral fellows or PhD students planning to attend an international conference in 2027 (oral presentation or poster); no citizenship or residency restriction stated. Requires conference information and the abstract to be submitted, CV and publication list, a justification letter (max. 800 words), and a supervisor/department-head recommendation letter confirming applicant status.
@@ -15,7 +15,7 @@ Five new opportunities verified against official organiser pages today. The most
 ### 2. AScI Visiting Doctoral Researcher Programme
 - **Organisation and location:** Aalto University Science Institute (AScI), School of Science, Aalto University, Espoo, Finland
 - **Official source:** https://www.aalto.fi/en/aalto-university-science-institute-asci
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Award value:** Travel and accommodation support for a visit of 1 week to 2 months; cash amount not stated
 - **Application deadline:** Continuous open call — deadlines at the end of each month except June and July; no single closing date stated
 - **Eligibility:** Open to doctoral researchers (PhD students) internationally; no nationality restriction stated. The key condition is that the application is made by the Aalto School of Science host researcher, so a willing host in a School of Science department (Applied Physics, Computer Science, Mathematics and Systems Analysis, Neuroscience and Biomedical Engineering, or Industrial Engineering and Management) is required — there is no marine/mechanical engineering host department in this scheme.
@@ -25,7 +25,7 @@ Five new opportunities verified against official organiser pages today. The most
 ### 3. Aerospace Travel Award 2027
 - **Organisation and location:** MDPI, journal *Aerospace* (Switzerland)
 - **Official source:** https://www.mdpi.com/journal/aerospace/awards/4252
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Award value:** CHF 500, a certificate, and a voucher waiving the article processing charge for one submission to *Aerospace* (subject to peer review, valid one year); 2 winners
 - **Application deadline:** The official page states the application process is open from July to January each year with winners announced by the end of March; the exact closing date is not stated on the award page — treat it as end-January 2027 and confirm in the application portal before relying on it
 - **Eligibility:** Eligible as an international PhD student in the US — open to postdoctoral fellows or PhD students planning to attend an international conference in 2027 (oral presentation or poster) in aerospace science, engineering and technology; no citizenship or residency restriction stated. Requires conference information and abstract, CV and publication list, justification letter (max. 800 words), and a supervisor recommendation letter.
@@ -35,7 +35,7 @@ Five new opportunities verified against official organiser pages today. The most
 ### 4. AScI International Summer Research Programme 2027
 - **Organisation and location:** Aalto University Science Institute (AScI), Aalto University, Otaniemi, Espoo / Helsinki, Finland
 - **Official source:** https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Award value:** Paid full-time research assistantship for 12 weeks (June–August 2027, flexible by group) at 2000+ EUR/month depending on years of study, plus a travel bonus of 800 EUR for those coming from outside Europe and help finding low-cost student housing
 - **Application deadline:** Applications 7–31 January 2027; strict deadline 31 January 2027, 23:59 (UTC+2). Research positions were published 14 December 2026
 - **Eligibility:** Open to bachelor's and master's students worldwide, and to doctoral students only in exceptional cases — so eligibility as a PhD student is conditional, not standard. No nationality restriction stated; remote employment is not possible. Competition is heavy (5,500 applications for 70 places in 2026).
@@ -45,7 +45,7 @@ Five new opportunities verified against official organiser pages today. The most
 ### 5. RAeS Young Persons' Medals and Awards 2027
 - **Organisation and location:** Royal Aeronautical Society (RAeS), United Kingdom
 - **Official source:** https://www.aerosociety.com/get-involved/young-persons-network/young-persons-medals-and-awards/
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Award value:** Not stated (recognition awards; the Herbert Le Sueur Award supports attending a UK or European conference with helicopter/fixed-wing safety content, and the Alan Marsh Award provides five hours of flying tuition)
 - **Application deadline:** Nominations for 2027 close 30 April 2027
 - **Eligibility:** You do not need to be a member to nominate or be nominated, and no citizenship restriction is stated; however, these are young-person awards (the NE Rowe Award categories are under 22 and 22–30), so the under-30 condition needs confirming against your age, and the scope is aerospace achievement. Nominations for the Young Persons Achievement, Alan Marsh and Herbert Le Sueur Awards go through the Society's Honours, Medals and Awards scheme.

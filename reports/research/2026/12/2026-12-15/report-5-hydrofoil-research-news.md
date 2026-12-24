@@ -1,9 +1,9 @@
 # Report 5 — Hydrofoil Research News — 15 December 2026
 
-No new hydrofoil-ventilation development was found for 14–15 December 2026; the Candela Mumbai deployment and Bureau Veritas approval for Vessev's VS-9 reported in earlier editions are not repeated, and Report 2's literature items today are not duplicated here. Eight other new items follow, highest relevance first.
+No new hydrofoil-ventilation development was found for 14–15 December 2026; the Candela Mumbai deployment and Bureau Veritas approval for Vessev's VS-9 reported in earlier editions are not repeated, and Report 2's literature items today are not duplicated here. Eight other new items follow, Tier 1 first.
 
 ## 1. NACA 0015 stays attached near the free surface where it separates deeper
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** Reported 6 November 2026 (undergraduate research symposium, first place)
 - **Authors / organisations:** Justin (surname not given in the post), supervised by Banafsheh Seyed-Aghazadeh, Fluid-Structure Interactions Lab, University of Massachusetts Dartmouth
 - **Summary:** Using hydrogen-bubble flow visualisation in a water tunnel, the project found that flow over a NACA 0015 hydrofoil stays attached close to the free surface in conditions where it separates at greater depths. A purpose-built mount holds the foil at constant depth across angles of attack. Particle image velocimetry is planned next, and the work is to continue into a master's thesis. It is supported by the UMass Dartmouth Office of Undergraduate Research and the NASA Massachusetts Space Grant Consortium.
@@ -14,7 +14,7 @@ No new hydrofoil-ventilation development was found for 14–15 December 2026; th
 - **Source type:** preliminary (symposium report via social post; no paper yet)
 
 ## 2. AC75 recon, 14 December: ETNZ foils in 5 knots; French struggle in Naples crossed swell
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 14 December 2026
 - **Organisations:** Emirates Team New Zealand (Auckland); La Roche-Posay Racing Team (Naples)
 - **Summary:** In Auckland, ETNZ foiled through tacks and gybes in around 5 knots, managed a self-take-off, and later practised pre-starts with tight two-board spins that recon reporting describes as unusually agile. In Naples, the French AC75 had a frustrating light-air session (3–11 knots) in a crossed, wind-against-swell sea state off Nisida and Posillipo — a condition the team, first to sail at the 2027 venue, had not previously met there — logging only 65 minutes of active sailing.
@@ -25,7 +25,7 @@ No new hydrofoil-ventilation development was found for 14–15 December 2026; th
 - **Source type:** announcement / reporting (recon programme)
 
 ## 3. Active hydrofoils cut vertical accelerations by an order of magnitude in simulation
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Ocean Engineering 359 (2026) 125968; issue dated 11 December 2026 (available online earlier in 2026)
 - **Authors / organisations:** Francesco Balestrieri, Mauro Bonfanti, Marnix van Schrojenstein Lantman, Paolo Casalone, Enrico Frickel, Stefano Mauro and Luigi Francesco Minerva; Politecnico di Torino with MARIN
 - **Summary:** A hybrid mid-/high-fidelity real-time simulation compared a planing rigid-hull inflatable boat with a hydrofoil-retrofitted version using sliding-mode control of foil flaps across irregular sea states. The controller held a stable "platforming" altitude, reducing vertical accelerations by an order of magnitude and extending the ISO 2631-1 safe operational envelope from under one hour to over four hours; in rougher seas the foiling configuration was 60–90% faster with 40–50% lower fuel consumption than the planing baseline.
@@ -36,7 +36,7 @@ No new hydrofoil-ventilation development was found for 14–15 December 2026; th
 - **Source type:** peer-reviewed
 
 ## 4. Navier shows first Quanta-D footage, claims 2,100 nautical miles at 20 knots
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** First footage released 23 November 2026 (update to the August 2026 military testing reported on 9 December)
 - **Organisations:** Navier (San Francisco Bay Area)
 - **Summary:** Navier released the first video of its unmanned 30-foot hybrid-electric Quanta-D foiling in San Francisco Bay, claiming over 2,100 nautical miles at 20 knots, over 3,000 nautical miles in a mixed mission profile, and 105 hours of continuous foilborne running. Its defence page states the range is calculated from measured efficiency at 20 knots before reserve, and cites benchmarking (23 September 2026, open ocean near San Francisco Bay) of 73% less vertical acceleration and 94% fewer slams than a 28-foot rigid inflatable boat foilborne at 24–26 knots in sea state 4. An unmanned Atlantic crossing of about 2,000 nautical miles is the next announced step.
@@ -47,7 +47,7 @@ No new hydrofoil-ventilation development was found for 14–15 December 2026; th
 - **Source type:** commercial claim / announcement
 
 ## 5. Surface slip can cut hydrofoil drag yet raise noise: a non-monotonic trade-off
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Published 17 November 2026
 - **Authors / organisations:** Manfu Zhu, Hongbo Huang, Nan Zhang, Weixi Huang, Liran Ma and Jianbin Luo
 - **Summary:** Large-eddy simulation with a Ffowcs Williams–Hawkings acoustic analogy applied slip lengths of 10–500 micrometres to a NACA 0012 hydrofoil at Reynolds number 3.6×10⁵ and zero angle of attack. Slip pushed the flow back towards a laminar state, reducing drag and noise, but could also trigger separation and strengthen trailing-edge bluntness effects, producing stronger tonal noise. Overall noise varied non-monotonically (decrease–increase–decrease–increase) as slip length grew.
@@ -58,7 +58,7 @@ No new hydrofoil-ventilation development was found for 14–15 December 2026; th
 - **Source type:** peer-reviewed (just accepted, open access)
 
 ## 6. MARIN's early-stage hydrofoil design tool learns unsteady lift and drag
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Applied Ocean Research 169 (2026) 105011; MARIN record dated 6 March 2026
 - **Authors / organisations:** Thomas P. Scholcz, Kirsten Odendaal, Giancarlo Marelli, Luigi Minerva, Olivier V. Schnitzeler and Frans van Walree; MARIN, within the FOIL Design Joint Industry Project
 - **Summary:** A recurrent neural network (multi-fidelity, combining RANS and vortex-lattice data) was trained on unsteady lift and drag from forced pitch and heave motions of a geometrically parameterised hydrofoil. Mean relative test error against high-fidelity RANS was 13.16% (lift) and 9.67% (drag) for pitching, and 1.78% and 5.78% for heaving. A web application wraps the surrogate for conceptual design and multi-objective optimisation.
@@ -69,7 +69,7 @@ No new hydrofoil-ventilation development was found for 14–15 December 2026; th
 - **Source type:** peer-reviewed
 
 ## 7. Foil-assisted trimaran: intermediate aspect ratio and asymmetric struts halve resistance in waves
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Ocean Engineering 362 (2026) 126460; published 11 June 2026
 - **Authors / organisations:** Maryam Khosravi Pirgheybi and Parviz Ghadimi; Amirkabir University of Technology
 - **Summary:** A 24-run orthogonal-array design-of-experiments CFD study (volume-of-fluid, k–ε) of a foil-assisted trimaran in regular head waves varied hydrofoil aspect ratio and asymmetric strut angles. Aspect ratio significantly affected mean drag; the optimum (aspect ratio 9.3, forward struts at −15°, aft at +15°) cut heave and pitch amplitudes by about 66% and 63% and total resistance by nearly 50% versus the bare hull, with a "pitch cancellation" effect at wavelength-to-ship-length ratio 1.0.
@@ -80,7 +80,7 @@ No new hydrofoil-ventilation development was found for 14–15 December 2026; th
 - **Source type:** peer-reviewed
 
 ## 8. Two July 2026 hydrofoil patents: retractable front foil and simple-configuration lift
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Both published 30 July 2026
 - **Organisations:** Applicants not named in the records retrieved (PCT/CN2026/071955 and PCT/JP2025/002102)
 - **Summary:** WO/2026/158070 describes a hydrofoil boat whose front foil assembly is swept back and provides the main lift when deployed, and rotates forward out of the water when stowed, with the strut pivots located between bow and centre of gravity. WO/2026/159837 aims at stable lift from hydrofoils of a simple configuration. Neither abstract mentions ventilation control.

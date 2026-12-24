@@ -4,7 +4,7 @@ Six new events today. The most urgent is item 1: its short-abstract deadline is 
 
 ## 1. MSF 2027 — 8th International Conference on Multi-scale Computational Methods for Solids and Fluids — ECCOMAS
 - Official page: [eccomasmsf2027.com](https://www.eccomasmsf2027.com)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 23–25 June 2027, Split, Croatia (local dates; session times not published, so no Eastern Time conversion is available yet)
 - Location and format: Split, Croatia; format not stated on the official homepage checked — treat as in person until confirmed
 - Speakers/topics: chairs Adnan Ibrahimbegovic, Mijo Nikolić, Emina Hadzalic and Ismar Imamović; multi-scale modelling and computation in solid and fluid mechanics
@@ -16,7 +16,7 @@ Six new events today. The most urgent is item 1: its short-abstract deadline is 
 
 ## 2. EGU General Assembly 2027 (EGU27) — European Geosciences Union
 - Official pages: [how to submit](https://www.egu27.eu/authors/how-to-submit.html) · [financial support and waivers](https://www.egu27.eu/attendance/financial_support_and_waivers.html)
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date: 4–9 April 2027, Vienna, Austria and online (local dates; session times not yet published)
 - Location and format: hybrid — Austria Center Vienna and virtual, with a choice of on-site or virtual presentation at submission
 - Speakers/topics: Earth, planetary and space sciences, including ocean sciences sessions (wave dynamics and extremes appear in some session descriptions); no hydrofoil or ventilation session verified
@@ -28,7 +28,7 @@ Six new events today. The most urgent is item 1: its short-abstract deadline is 
 
 ## 3. ISPIV 2027 — 17th International Symposium on Particle Image Velocimetry — ISPIV
 - Official page: [ispiv2027.sciencesconf.org](https://ispiv2027.sciencesconf.org)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 7–9 July 2027, Rouen, France (local dates; session times not published)
 - Location and format: Law School campus, Rouen; in person (no hybrid format verified)
 - Speakers/topics: latest developments and applications of particle image velocimetry; includes the ISPIV Ronald J. Adrian Award lecture
@@ -40,7 +40,7 @@ Six new events today. The most urgent is item 1: its short-abstract deadline is 
 
 ## 4. AJK-FED 2027 — 5th ASME–JSME–KSME Joint Fluids Engineering Conference — ASME / JSME / KSME Fluids Engineering Divisions
 - Official announcement: [ASME Fluids Engineering Division](https://www.linkedin.com/company/fluids-engineering-division-of-asme) (conference website and fees not verified from an official page)
-- Relevance: **High**
+- Relevance: **Tier 1**
 - Date: 4–8 July 2027, Seoul National University, Seoul, Korea (local dates; session times not published)
 - Location and format: Seoul, in person (no hybrid format verified)
 - Speakers/topics: tracks spanning AI for fluids, CFD, multiphase flows, complex fluids, measurement and instrumentation, and fluid-mechanics fundamentals, plus flow-visualisation competitions
@@ -52,7 +52,7 @@ Six new events today. The most urgent is item 1: its short-abstract deadline is 
 
 ## 5. EUROMECH Colloquium 680 — Experimental techniques for multiphase flows: recent advances and future challenges — EUROMECH / TU Delft
 - Official page: [euromech.org/colloquia/all-events/680](https://euromech.org/colloquia/all-events/680/)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 28 June–1 July 2027, Delft, Netherlands (local dates; session times not published)
 - Location and format: Delft, in person; EUROMECH colloquia are small, focused meetings
 - Speakers/topics: chaired by Willian Hogendoorn (TU Delft), Alexander Penn (TUHH) and Outi Supponen (ETH Zurich); imaging of multiphase flows, droplet formation/breakup/coalescence, bubble dynamics and particle-laden transport
@@ -64,7 +64,7 @@ Six new events today. The most urgent is item 1: its short-abstract deadline is 
 
 ## 6. IMECE 2027 — ASME International Mechanical Engineering Congress & Exposition — ASME
 - Official page: [event.asme.org/IMECE](https://event.asme.org/IMECE)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 31 October–4 November 2027, Orange County Convention Center, Orlando, Florida, USA (Eastern Time; session times not published)
 - Location and format: Orlando, in person
 - Speakers/topics: nearly 20 technical tracks across mechanical engineering, including fluids; aimed at academia, government and industry

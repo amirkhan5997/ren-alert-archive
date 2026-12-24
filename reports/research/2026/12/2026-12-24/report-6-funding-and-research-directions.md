@@ -5,7 +5,7 @@
 
 ## 2. Signals
 
-### 1. US Navy / ReconCraft (United States / Denmark) — $38.9 million Foreign Military Sales modification for two Combatant Craft Medium boats — Low relevance
+### 1. US Navy / ReconCraft (United States / Denmark) — $38.9 million Foreign Military Sales modification for two Combatant Craft Medium boats — Tier 3
 - **Organization and location:** US Department of War / US Navy (Portfolio Acquisition Executive Maritime, Washington, D.C.) and ReconCraft, Clackamas, Oregon; work 98.8% in Clackamas, Oregon and 1.2% in Denmark.
 - **Announced:** 23 December 2026 (official war.gov contract announcement; awarded 21 December 2026).
 - **What was announced:** A $38,872,898 firm-fixed-price modification to contract N0002427C2209 for two Combatant Craft Medium (CCM), associated equipment, training, and engineering and logistics support in support of Foreign Military Sales to Denmark. An option for one additional CCM would bring the cumulative contract value to $45,426,620. Foreign Military Sales funds of $25,280,730 are obligated at award; completion expected by December 2030. The contract was not competitively procured, under the international-agreement authority cited in the announcement. The variant and delivery schedule beyond the completion date are not stated.
@@ -15,7 +15,7 @@
 - **Recommended next action:** None.
 - **Link:** https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/
 
-### 2. DESAN Shipyard / East Coast Repair & Fabrication (Türkiye / United States) — MoU to jointly pursue US Navy frigate contract, first two hulls proposed in Türkiye — Low relevance
+### 2. DESAN Shipyard / East Coast Repair & Fabrication (Türkiye / United States) — MoU to jointly pursue US Navy frigate contract, first two hulls proposed in Türkiye — Tier 3
 - **Organization and location:** DESAN Shipyard (Tuzla, Türkiye) and East Coast Repair & Fabrication, LLC (ECR; yards in Newport News, Virginia and Jacksonville, Florida, with operations in San Diego, California).
 - **Announced:** 21 December 2026 (joint press release via Newsfile; reported by Naval News 23 December; not covered in the 20–23 December editions).
 - **What was announced:** A memorandum of understanding to jointly pursue a US Navy frigate contract — explicitly a proposed production arrangement, not a shipbuilding order or Navy selection. Under the proposal DESAN would build the first two frigates concurrently at its Turkish facilities, with the option to integrate critical systems in the United States, while the partners prepare a US shipyard for the third, fourth and any follow-on hulls; DESAN commits to investing in US shipyard capacity if awarded. The model draws on the 13 August 2026 US Presidential Memorandum "Rebuilding the United States Navy and America's Shipbuilding Industrial Base", under which foreign yards may build an initial two ships overseas before shifting construction to US facilities, subject to a national-security waiver, congressional notification and a 30-day waiting period. Frigate design, contract value, delivery schedule and investment size are not stated; everything is contingent on a Navy award, procurement requirements and government approvals.

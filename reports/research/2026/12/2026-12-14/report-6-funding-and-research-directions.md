@@ -5,42 +5,42 @@
 
 ## 2. Signals (6)
 
-### 1. Horizon Europe ZEWT — battery-electric operation (€20 million) and environmental impact (€14 million) topics open 15 December (EU) — Medium relevance
+### 1. Horizon Europe ZEWT — battery-electric operation (€20 million) and environmental impact (€14 million) topics open 15 December (EU) — Tier 2
 - **Opening:** 15 December 2026; single-stage deadline 14 April 2027, 17:00 Brussels time for both topics.
 - **What:** HORIZON-CL5-2027-03-D5-18, "Enhanced electric operation and battery durability" (Innovation Action, TRL 8 by project end): €20 million total, about €10 million per grant, two grants expected, for fully battery-electric ferries, short-sea, offshore and inland vessels — demonstrating at least 150 nautical miles' autonomy on electrical storage alone, peak propulsion beyond 5 MW, more high-power charging cycles and longer, safer battery life. HORIZON-CL5-2027-03-D5-17 (Research and Innovation Action, TRL 5): €14 million total, about €7 million per grant, two grants, to evaluate, forecast and mitigate waterborne transport's impact on marine ecosystems, especially from renewable low- and zero-carbon fuels and accidental spills.
 - **Focus area:** Shipbuilding and maritime decarbonisation; electric ferries (hydrofoil-adjacent).
 - **Direction signalled:** These sit alongside the previously reported ZEWT onboard-renewables (D5-14) and autonomous-vessel (D5-16) topics; together the 15 December opening is a coordinated push to make electric and autonomous operation demonstrable at full scale, with efficiency and range as hard metrics — the framing under which foil-borne efficiency gains are most legible to funders.
 - **Links:** https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18 and https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17
 
-### 2. Invest International (Netherlands) — €40 million commitment to Eurazeo Sustainable Maritime Infrastructure Fund II (Netherlands/Europe) — Medium relevance
+### 2. Invest International (Netherlands) — €40 million commitment to Eurazeo Sustainable Maritime Infrastructure Fund II (Netherlands/Europe) — Tier 2
 - **Announced:** 10 December 2026, The Hague. Invest International (shareholders: Dutch Ministry of Finance 51%, FMO 49%) committed €40 million to ESMI II, a specialist maritime debt fund expected to mobilise approximately €400 million; a side letter seeks at least 150% of the commitment (at least €60 million) invested in Dutch-linked maritime transactions.
 - **What:** Long-term debt financing for lower-emission vessels, vessel retrofits, offshore renewable-energy support assets and selected port infrastructure across Europe, aimed at the financing gap slowing fleet renewal, especially in short-sea shipping.
 - **Focus area:** Shipbuilding and maritime decarbonisation; offshore-renewables support vessels.
 - **Direction signalled:** A coastal state is using a debt fund, not grants, to pull private capital into fleet modernisation — vessel efficiency technologies increasingly need a financeable retrofit or newbuild case, and Dutch shipyards, owners and suppliers are explicitly positioned to capture the deal flow.
 - **Link:** https://www.portseurope.com/invest-international-invests-e40-million-to-strengthen-europes-sustainable-maritime-future/
 
-### 3. Great British Energy — £300 million Supply Chain Fund extended to December 2027 (UK) — Low relevance
+### 3. Great British Energy — £300 million Supply Chain Fund extended to December 2027 (UK) — Tier 3
 - **Announced:** Extension reported 11 December 2026; official fund page now shows applications open until 10 December 2027, 17:00 UK time (round 4 closed 10 December 2026; further rounds 30 April 2027, 31 August 2027 and 10 December 2027, subject to budget remaining).
 - **What:** Up to £300 million in capital grants for new or expanded UK manufacturing facilities for constrained offshore-wind and electricity-network components; eligible list widened to 33 critical components (10 offshore-wind families including mooring and anchoring, blades, jackets, monopiles and transition pieces, plus 23 network components). GBE expects the investment to mobilise more than £1 billion in public and private investment; grant drawdown runs to 31 March 2030.
 - **Focus area:** Marine renewables (offshore-wind supply chain, including floating-wind moorings).
 - **Direction signalled:** Extending the window by a year and widening eligibility signals that factory investment decisions are slower than hoped and the state is lengthening support rather than letting the fund lapse — manufacturing capacity remains the binding constraint on UK offshore wind.
 - **Link:** https://www.gbe.gov.uk/node/176
 
-### 4. Offshore Wind Growth Partnership — £2 million Manufacturing Facility Support Programme, round 3 (UK) — Low relevance
+### 4. Offshore Wind Growth Partnership — £2 million Manufacturing Facility Support Programme, round 3 (UK) — Tier 3
 - **Opened:** Announced 4 December 2026; applications close 5 February 2027 at 17:00. Backed by private-sector developer members of the Offshore Wind Industry Council.
 - **What:** Matched grants of up to £500,000 for pre-investment work (feasibility, engineering design, planning, business cases) to take new or expanded UK offshore-wind manufacturing facilities to final investment decision. Since 2024 the programme has awarded £2.6 million across ten projects; supported projects are expected to secure at least £5 million capital investment within two years.
 - **Focus area:** Marine renewables (offshore-wind manufacturing readiness).
 - **Direction signalled:** Industry itself is co-funding the step before capital grants — the GBE fund above pays for factories, this pays to make factory proposals investable. Together they show a maturing, staged supply-chain finance ladder.
 - **Link:** https://owgp.org.uk/insights/news/2-million-funding-call-opens-to-support-uk-offshore-wind-manufacturing
 
-### 5. UKRI/NERC — Arctic frontier ocean-autonomy calls (UK, with Norway) — Medium relevance
+### 5. UKRI/NERC — Arctic frontier ocean-autonomy calls (UK, with Norway) — Tier 2
 - **Open now:** Both close 2 February 2027, 16:00 UK time; 18-month projects starting by 1 May 2027, under UKRI's Ice-free Arctic Ocean programme.
 - **What:** "Arctic frontier: accelerating innovation in ocean autonomy" funds technological solutions for operating marine autonomous vehicles in remote, harsh environments — endurance, metrology, navigation without GPS, and advanced materials — with project full economic cost up to £250,000 (UKRI funds 80%), up to 10 awards anticipated, and a required route to TRL 9 within three years of project end; Norwegian project co-leads are the one funded overseas exception. Its companion, "Arctic frontier: shifts in science", funds a large-scale autonomous deployment (a swarm of at least seven platforms — uncrewed surface vehicles and gliders — for six to eight weeks from Ny-Ålesund, Svalbard), with project cost up to £780,000 and NERC-provided platforms.
 - **Focus area:** Maritime autonomy; surface-vehicle operation in harsh free-surface conditions.
 - **Direction signalled:** Autonomy money is shifting from vehicle concepts to operational reliability — endurance, energy minimisation and navigation — which is where surface-vehicle hydrodynamics and seakeeping become fundable engineering problems rather than background assumptions.
 - **Links:** https://www.ukri.org/opportunity/arctic-frontier-accelerating-innovation-in-ocean-autonomy/ and https://www.ukri.org/opportunity/arctic-frontier-shifts-in-science/
 
-### 6. NWO (Netherlands) — planned €7 million "drones at sea" KIC call (Netherlands) — Medium relevance
+### 6. NWO (Netherlands) — planned €7 million "drones at sea" KIC call (Netherlands) — Tier 2
 - **Announced:** 8 December 2026. One of four new thematic public-private calls in preparation under the Mission line of the NWO-KIC programme; calls expected to be published in the second quarter of 2027, with €7 million available per call.
 - **What:** The "drones at sea" theme addresses deploying autonomous drones to protect critical infrastructure in the North Sea and the Port of Rotterdam, funding fundamental and practice-oriented interdisciplinary research over the next five years on the challenges and risks of autonomous maritime operations. (The other three themes are cybersecure-by-design, critical materials in health and care, and inclusive healthcare systems.)
 - **Focus area:** Maritime autonomy; North Sea infrastructure protection.

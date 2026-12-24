@@ -1,9 +1,9 @@
 # Report 5 — Hydrofoil Research News — 24 December 2026
 
-No new surface-piercing hydrofoil ventilation paper was found for 23–24 December 2026. The 23–24 December Vessev VS-12 coverage repeats the 15 December unveil already reported, Candela's €25m raise was already reported, and the vapour-ventilated supercavitation paper covered in Report 2 today is not repeated here. Five new items follow, highest relevance first, including older work not previously reported.
+No new surface-piercing hydrofoil ventilation paper was found for 23–24 December 2026. The 23–24 December Vessev VS-12 coverage repeats the 15 December unveil already reported, Candela's €25m raise was already reported, and the vapour-ventilated supercavitation paper covered in Report 2 today is not repeated here. Five new items follow, Tier 1 first, including older work not previously reported.
 
 ## 1. Breakdown of light-core vortices: a centrifugal Richardson number and turbulent Froude number predict how much gas a ventilated vortex expels and recaptures
-- **Relevance tier:** Highest
+- **Relevance:** Tier 1
 - **Date:** 11 December 2026 (arXiv submission; not previously reported)
 - **Authors / organisation:** Tzu-Yao Huang, Artur K. Lidtke, Nicolas Valle and Gabriel D. Weymouth — TU Delft (Faculty of Mechanical Engineering) and MARIN, Wageningen, Netherlands
 - **Summary:** Linear stability analysis, large-eddy simulation and axially Favre-averaged energy budgets for a light-core q-vortex (Lamb–Oseen swirl plus Gaussian axial jet) at Re = 10⁴, density ratio 10⁻³–1 and swirl number −0.4 to 0, across 49 cases. The authors explicitly motivate the work by ventilated vortices trailing surface-piercing hydrofoils, cavitating tip vortices and ventilated vortices under breaking waves. Breakdown is governed by how strongly the low-pressure core confines the light phase, measured by a centrifugal Richardson number Ri = q²·At_m (with an added-mass Atwood number). At small Ri a "coil" interface instability dominates; at higher Ri a helical "ridge" mode just outside the interface dominates; where they compete, hairpin vortices form at wave crossings. The instabilities convert axial shear energy into turbulence that expels gas, and a turbulent Froude number Fr = √(E_shear/Ri) predicts the peak expelled fraction over three decades. After turbulence decays the core can recapture expelled gas, depending on Ri alone: at peak swirl of a quarter of the axial jet velocity the core expels under 1% of its gas and recaptures over 90% of that. Surface tension and gravity are neglected (justified by a large Bond number at cavity scale); the grid spacing acts as a numerical Hinze scale for bubble breakup.
@@ -14,7 +14,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 23–24 Decemb
 - **Source type:** preprint
 
 ## 2. Cavitating hydrofoils near the sea surface: approaching the free surface raises wave amplitude but shrinks the vapour cavity, and reduced submergence lowers both lift and drag
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** Journal of Applied Fluid Mechanics 19(2), 76–91, 2026; available online 6 December 2025 (not previously reported)
 - **Authors / organisation:** G. Taghinia and A. Esmaeili — Department of Mechanical Engineering, Ferdowsi University of Mashhad, Iran
 - **Summary:** Two-phase volume-of-fluid CFD with the Schnerr–Sauer cavitation model for a series of NACA hydrofoils in supercritical open-channel flow, varying thickness, camber, angle of attack and cavitation number. As the hydrofoil approaches the free surface, wave amplitude increases while cavitation bubble size decreases, which the authors attribute to elevated ambient pressure; reducing submergence depth decreases both lift and drag coefficients. Conversely, increased flow velocity and lower surface pressure promote vapour-cavity growth in low-pressure regions while suppressing free-surface wave height. Quantitative coefficient values by h/c and Froude number are in the full text, not in the abstract retrieved.
@@ -25,7 +25,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 23–24 Decemb
 - **Source type:** peer-reviewed
 
 ## 3. Two Y-3S hydrofoil airships back on sea trials in the Pearl River Estuary, 21–27 December — second trial window
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Navigational warning issued 21 December 2026; trials 21–27 December 2026 (update to the 7–13 December window previously reported)
 - **Organisation:** Operator not stated in the warning retrieved; controlled waters connecting Qianhai Bay and the Guiwan River, Pearl River Estuary, Shenzhen, China
 - **Summary:** Shenzhen navigational warning 142/26 reserves the same controlled water area used earlier in December for two Y-3S hydrofoil airships, on Tuesdays, Thursdays and Saturdays between 21 and 27 December, 09:15–12:00 and 13:00–16:00 (times as stated in the warning). This is a second, separate trial block a week after the 7–13 December sessions under warning 136/26, with the same two-craft, twice-daily pattern. No performance, foil-configuration or operator information is given in the warning, and the English analysis on the source site is machine-generated from the warning text, so only the dates, area and craft designation should be treated as firm.
@@ -36,7 +36,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 23–24 Decemb
 - **Source type:** announcement (navigational warning; machine-translated analysis)
 
 ## 4. Team Australia reveals Yandoo, its refitted ex-Te Rehutai AC75, bound for Naples with first sail planned for early March 2027
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 23 December 2026
 - **Organisation:** Team Australia (Royal Prince Edward Yacht Club; Winning family backing), refit with Emirates Team New Zealand at Albany, New Zealand; racing in Naples, Italy
 - **Summary:** Team Australia gave the first look at Yandoo, the AC75 it will race at the Louis Vuitton 38th America's Cup. The boat began life as Te Rehutai, which Emirates Team New Zealand sailed to victory in Auckland in 2021, and has been refitted under a design partnership between the two teams to bring it into class for AC38. It is now shipped to Naples, due to arrive in late January 2027, with its first sail under Australian colours planned for early March 2027; the 70-person team relocates to Naples early in 2027. Head of Performance and Design Glenn Ashby described it as a platform the team understands and can push from day one. No foil geometry, cant-system or appendage changes from the refit are disclosed in the release retrieved.
@@ -47,7 +47,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 23–24 Decemb
 - **Source type:** announcement (team release)
 
 ## 5. AC75 recon: Luna Rossa Day 34 in Cagliari — mistral up to 12 knots, start-training focus before the Christmas break
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 23 December 2026
 - **Organisation:** Luna Rossa (Italy), Cagliari; America's Cup Joint Reconnaissance Programme
 - **Summary:** Luna Rossa sailed its AC75 in a mistral of up to 12 knots on the last session before the Christmas break. Sailing coach Simone Salvà told the recon unit the coaches split work between chase boat and shore, and that the team is putting heavy time into starts after the manoeuvre counts seen in the preliminary regattas — some drills pure boat handling, others pre-starts on virtual marks — with two-boat sessions planned for next year to work on positioning against an opponent. Foiling time, manoeuvre counts and any foil incident were not stated in the summary retrieved; no ventilation event or damage was reported.

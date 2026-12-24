@@ -8,7 +8,7 @@ Six new items today, earliest deadline first, plus one material update to a prev
 - **Next action:** Prioritise the one-page MARINE abstract for this session ahead of the 15 January deadline cluster.
 
 ## 1. Active Flux Symposium and Roe Summer School 2027 — University of Michigan (MICDE / Aerospace Engineering)
-- **Relevance:** Medium
+- **Relevance:** Tier 2
 - **Links:** [Official symposium page and express-interest form](https://live-umor-micde.pantheonsite.io/active-flux-symposium/)
 - **Date:** Roe Summer School 13–15 May 2027; symposium 17–19 May 2027 (Ann Arbor local time, EDT = Eastern Time; session times not yet published).
 - **Location/format:** University of Michigan, Ann Arbor, Michigan, USA; in person (no online option stated).
@@ -20,7 +20,7 @@ Six new items today, earliest deadline first, plus one material update to a prev
 - **Next action:** Only pursue the award if you have active-flux/high-order-scheme results; otherwise register interest and watch for fees.
 
 ## 2. Warship 2027: Future-proofing a Navy — Royal Institution of Naval Architects (RINA)
-- **Relevance:** Low
+- **Relevance:** Tier 3
 - **Links:** [RINA events page](https://www.rina.org.uk/Events)
 - **Date:** 21–22 June 2027 (local time and session times not verified on the pages checked).
 - **Location/format:** Not verified on the RINA events page checked; format not stated there.
@@ -32,7 +32,7 @@ Six new items today, earliest deadline first, plus one material update to a prev
 - **Next action:** Skip unless a naval-application angle is strategically useful; MARINE/OMAE remain better fits.
 
 ## 3. 18th VKI PhD Symposium 2027 — von Karman Institute for Fluid Dynamics
-- **Relevance:** Medium
+- **Relevance:** Tier 2
 - **Links:** [Official VKI lecture-series/symposium page and registration](https://www.vki.ac.be/index.php?view=category&id=126)
 - **Date:** 2–5 March 2027 (Sint-Genesius-Rode local time, CET; session times not published on the page checked, so no ET conversion available — expect roughly a six-hour offset, i.e. morning CET sessions fall in the early morning EST).
 - **Location/format:** Hybrid in effect — **online free for the public**; on site (Waterloosesteenweg 72, 1640 Sint-Genesius-Rode, Belgium) by invitation only.
@@ -44,7 +44,7 @@ Six new items today, earliest deadline first, plus one material update to a prev
 - **Next action:** Register for free online access and dip into the CFD/ML sessions that fit your schedule.
 
 ## 4. IEEE Electric Ship Technologies Symposium (ESTS) 2027 — IEEE
-- **Relevance:** Low
+- **Relevance:** Tier 3
 - **Links:** [Official call for papers](https://attend.ieee.org/ests-2027/call-for-papers/); [symposium home page](https://attend.ieee.org/ests-2027/)
 - **Date:** Tutorials 3 August 2027 (free, registration required); main programme 4–6 August 2027 (local time/session times not yet published).
 - **Location/format:** Location not published on the pages checked; in-person format implied but not verified.
@@ -56,7 +56,7 @@ Six new items today, earliest deadline first, plus one material update to a prev
 - **Next action:** Skip unless you develop an electric-hydrofoil-vessel systems paper; the full-paper-first requirement makes it high effort for the fit.
 
 ## 5. MET 2027 — International Conference on Marine Engineering & Technology — University of Strathclyde and partners
-- **Relevance:** Medium
+- **Relevance:** Tier 2
 - **Links:** [Official conference site and call for papers](https://www.met2027.org/)
 - **Date:** 19–20 August 2027 (Glasgow local time, BST; session times not yet published).
 - **Location/format:** Glasgow, United Kingdom, venue to be confirmed; in person, peer-reviewed technical sessions.
@@ -68,7 +68,7 @@ Six new items today, earliest deadline first, plus one material update to a prev
 - **Next action:** Hold as a back-up; only submit if you want a UK marine-engineering audience after the January deadlines are settled.
 
 ## 6. IMDC 2027 — 16th International Marine Design Conference — MIT
-- **Relevance:** High
+- **Relevance:** Tier 1
 - **Links:** [MIT Best Student Paper Award page](https://sites.mit.edu/imdc/best-student-paper-award/); [SNAME conferences listing](https://sname.org/conferences-and-events)
 - **Date:** 20–24 June 2027 (Cambridge, Massachusetts local time, EDT = Eastern Time; session times not yet published).
 - **Location/format:** Massachusetts Institute of Technology, Cambridge, Massachusetts, USA; in person (no online option stated on the pages checked). Accessible from the New York/New Jersey area by rail.

@@ -7,7 +7,7 @@ Three new opportunities today, all European/international access or travel route
 
 ### 1. Open Call Marine and Freshwater Internships — AQUARIUS (Horizon Europe research infrastructure project)
 - Official page: https://aquarius-ri.eu/training-resources/training-opportunities/open-call-internships/
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Award value: No stipend stated. Ship time and research-infrastructure access are financed by AQUARIUS; travel and accommodation are only partially reimbursed, up to a limit the official page does not specify.
 - Application deadline: **1 February 2027** (open call running from 1 February 2024 to 1 February 2027)
 - Eligibility: **Eligible, with conditions.** The call is open to early-career scientists, technicians, PhD students, MSc students and postdocs working in marine and freshwater sciences; no nationality or residence restriction is stated on the official page. A signed supervisor recommendation on institutional letterhead is required, together with a CV and fellowship proposal. Note that interns do not conduct their own research — they join international scientific teams using AQUARIUS infrastructures, and shortlisting depends on host capacity becoming available.
@@ -16,7 +16,7 @@ Three new opportunities today, all European/international access or travel route
 
 ### 2. Rolling Transnational Access Call to Research Infrastructures 2026–2028 — Sustainable Blue Economy Partnership (SBEP)
 - Official page: https://bluepartnership.eu/funding-opportunity/sustainable-blue-economy-partnership-rolling-transnational-access-call-research
-- Relevance: **Medium** (conditional on finding a European lead partner)
+- Relevance: **Tier 2** (conditional on finding a European lead partner)
 - Award value: No cash funding. The Partnership covers only the cost of access to one or two of 60+ European marine research infrastructures (research vessels, fixed platforms and experimental stations, mobile platforms, analytical laboratories and test benches, HPC and virtual labs); all personnel, travel and other project costs must be self-funded and declared.
 - Application deadline: Next cut-off **22 February 2027, 11:00 CET** (rolling call to 29 February 2028, with later cut-offs on 21 June 2027, 20 October 2027 and 21 February 2028)
 - Eligibility: **Conditionally eligible as a partner only.** Proposals need at least two partners from two different countries, and the project leader (coordinating organisation) must be established in a Partnership country, so Stevens cannot lead. Partners may be established in any country, but third-country participation must be shown to be essential, and access for teams where most partners work outside the EU/Horizon Europe Associated Countries is capped at 20% of total access units. The RI provider's feasibility confirmation is mandatory before submission.
@@ -25,7 +25,7 @@ Three new opportunities today, all European/international access or travel route
 
 ### 3. Research Student Conference Fund — Institute of Physics (IOP)
 - Official page: https://www.iop.org/about/support-grants/research-student-conference-fund
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Award value: **Up to £300 in total during the PhD** (usually only part of the cost; paid as reimbursement after a post-event report is received)
 - Application deadline: Not stated on the official page — no deadline or application window is published there, so confirm timing with the IOP before relying on it for a specific meeting.
 - Eligibility: **Eligible, with membership conditions.** Applicants must be PhD students who are members of the IOP and of one or more IOP groups, and the event must relate to a group they belong to. No citizenship or residence restriction is stated on the official page.

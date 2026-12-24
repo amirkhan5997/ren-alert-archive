@@ -3,7 +3,7 @@
 Five new items today, earliest deadline first. Two previously reported abstract deadlines fall **today** (see Deadline reminders).
 
 ## 1. 4th ERCOFTAC Workshop on Machine Learning for Fluid Dynamics (ML4Fluids 2027) — ERCOFTAC
-- **Relevance:** Medium
+- **Relevance:** Tier 2
 - **Links:** [Workshop listing (scientific-committee member page)](https://www.mendezma.com/events.html); ERCOFTAC's own announcements are on its LinkedIn page (official registration link not verified on the pages checked).
 - **Date:** 7–9 April 2027 (Florence local time, CEST; session times not yet published, so no ET conversion available).
 - **Location/format:** Museo degli Innocenti, Florence, Italy; in person (no online option stated on pages checked).
@@ -15,7 +15,7 @@ Five new items today, earliest deadline first. Two previously reported abstract 
 - **Next action:** Decide this week whether an ML angle on your ventilation data is ready for a one-page abstract by 31 December.
 
 ## 2. Hands-on Machine Learning in Fluid Dynamics 2027 — von Karman Institute (ML4F group)
-- **Relevance:** Medium
+- **Relevance:** Tier 2
 - **Links:** [Official VKI course page and registration](https://www.vki.ac.be/index.php/component/content/article/1059-hands-on-machine-learning-in-fluid-dynamics-2027)
 - **Date/time:** 8–12 March 2027, lectures roughly 09:00–17:30 CET (Sint-Genesius-Rode local time) = **03:00–11:30 EST** each day.
 - **Location/format:** Hybrid — online or on site at Waterloosesteenweg 72, 1640 Sint-Genesius-Rode, Belgium (near Brussels).
@@ -27,7 +27,7 @@ Five new items today, earliest deadline first. Two previously reported abstract 
 - **Next action:** Only if ML methods are a near-term priority; register online before 8 January for the early-bird PhD rate, and confirm whether sessions are recorded.
 
 ## 3. ASME DRIVN 2027 — Global Transportation and Power Systems Summit — ASME
-- **Relevance:** Low
+- **Relevance:** Tier 3
 - **Links:** [Official ASME event page](https://event.asme.org/DRIVN)
 - **Date:** 27–29 September 2027 (industry tours 30 September), Detroit local time (EDT); session times not yet published.
 - **Location/format:** The Westin Southfield Detroit, Detroit, Michigan, USA; in person.
@@ -39,7 +39,7 @@ Five new items today, earliest deadline first. Two previously reported abstract 
 - **Next action:** Skip unless you want an ASME industry audience; the 7 May presentation-only route is the low-effort option.
 
 ## 4. ECCOMAS 9th Young Investigators Conference and PhD Olympiad (YIC 2027) — ECCOMAS / Politecnico di Torino / CIMNE
-- **Relevance:** Medium
+- **Relevance:** Tier 2
 - **Links:** [Official call for mini-symposia](https://yic2027.cimne.com/call_for_ms); [CIMNE conference page](https://cimne.com/yic-2027/)
 - **Date:** 8–10 September 2027 (Turin local time, CEST; session times not yet published).
 - **Location/format:** Politecnico di Torino, Turin, Italy; in person.
@@ -51,7 +51,7 @@ Five new items today, earliest deadline first. Two previously reported abstract 
 - **Next action:** If interested, draft a one-page mini-symposium proposal and identify one co-organiser before mid-January; otherwise watch for the regular abstract call.
 
 ## 5. ISFV22 — 22nd International Symposium on Flow Visualization — Universidad Carlos III de Madrid
-- **Relevance:** Medium
+- **Relevance:** Tier 2
 - **Links:** [Official symposium site](https://isfv22.uc3m.es)
 - **Date:** 11–15 July 2027 (Madrid local time, CEST; session times not yet published).
 - **Location/format:** Campus Madrid – Puerta de Toledo, Madrid, Spain; in person, with plenary lectures, technical and poster sessions, the "Masters of Flow Visualization" event and short courses.

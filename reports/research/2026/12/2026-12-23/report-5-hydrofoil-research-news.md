@@ -1,9 +1,9 @@
 # Report 5 — Hydrofoil Research News — 23 December 2026
 
-No new surface-piercing hydrofoil ventilation paper was found for 22–23 December 2026; Candela's €25m raise and the scrutiny of its claims, the *Rigel* investigation (no development beyond 18–19 December), and the SJTU ventilated-cavity closure paper (already in Report 2) were not repeated. Six new items follow, highest relevance first, including older work not previously reported.
+No new surface-piercing hydrofoil ventilation paper was found for 22–23 December 2026; Candela's €25m raise and the scrutiny of its claims, the *Rigel* investigation (no development beyond 18–19 December), and the SJTU ventilated-cavity closure paper (already in Report 2) were not repeated. Six new items follow, Tier 1 first, including older work not previously reported.
 
 ## 1. Scalesia claims ventilation reverses foil lift (+90 N to −140 N) and can passively regulate ride height
-- **Relevance tier:** Highest
+- **Relevance:** Tier 1
 - **Date:** 13 November 2026 (not previously reported); force values from an unpublished 2020 cavitation-tunnel report, per the author
 - **Organisation:** Scalesia AS (Lars Arne Bleie); location not stated in the post retrieved
 - **Summary:** Bleie reports that in Scalesia's first rig the foil drove itself downward until its air inlet submerged, then held that depth. A separate cavitation-tunnel test on a modified NACA 0024 section at 2° angle of attack reportedly measured roughly +90 N without ventilation and −140 N with ventilation — i.e. not merely lift loss but lift reversal. The proposed mechanism is a passive feedback loop: as the craft rises, the waterline-controlled inlet draws air in and the ventilated foil generates a downward force; when the inlet submerges, air supply stops and positive lift can recover, with no sensors, actuators or moving surfaces. Model tests and crewed sea trials are said to have continued, aimed at ride-height control for hydrofoil craft and depth control for near-surface UUVs. No speeds, Reynolds/Froude numbers, cavity extent, repeatability or uncertainty are given, and the tunnel report is unpublished.
@@ -14,7 +14,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 22–23 Decemb
 - **Source type:** preliminary (company claim based on unpublished test data; not peer-reviewed)
 
 ## 2. SP80 to resume outright sailing speed-record attempts in spring 2027 with new foil and rudder
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** 18 December 2026
 - **Organisation:** SP80 (Switzerland); attempts at Leucate and Port-La Nouvelle, France, March–June 2027
 - **Summary:** SP80 will return to the water in spring 2027 for another attempt on the outright world sailing speed record (65.45 knots, Paul Larsen, 2012). Its June 2025 attempts reached a 58.2-knot peak and 48.6 knots averaged over 500 m. A move to Walvis Bay, Namibia was dropped: a sandbank now limits water depth at the end of the run and would have needed a foil around 40% shorter, and the redesigned foil did not reach satisfactory performance in the available development time. The team has instead developed a new kite and a new foil and rudder set, aiming for more versatility in variable Tramontane wind, in a shorter, lighter campaign with first sailing planned for March 2027. SP80's foils are superventilating designs: the team treats deliberate, stable ventilation as the way past the roughly 50-knot cavitation limit of conventional sections.
@@ -25,7 +25,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 22–23 Decemb
 - **Source type:** announcement (team statement via sailing press)
 
 ## 3. REGENT year-end update: Squire orders, two launch partners, US Marine Corps contract extended to $20m
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 21 December 2026; update to previously reported Viceroy production move
 - **Organisation:** REGENT, North Kingstown, Rhode Island, USA
 - **Summary:** REGENT's 2026 review states the full-scale Viceroy seaglider first flew crewed on 2 September 2026 and has flown more than 10 further times across float, foil and fly modes, and that the autonomous Squire defence variant first flew in April 2026 and was demonstrated at the Silent Swarm and Maritime Big Play Pacific exercises. New commercial detail: the US Marine Corps Warfighting Lab added a $5 million Phase IV extension, taking that contract to $20 million (as reported in the release); Squire orders to an unnamed government customer were announced in November; The Twenty Five was named first US delivery/launch partner for Viceroy, and Versa Maritime (with Abu Dhabi's Strategic Development Fund) as UAE launch partner. Certification work with the US Coast Guard and Lloyd's Register and production preparation at the 255,000 sq ft Rhode Island facility (opened 30 September 2026, backed by the previously reported $240 million raise) continue, with first deliveries expected from late 2027. All performance and order claims are the company's.
@@ -36,7 +36,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 22–23 Decemb
 - **Source type:** announcement (company release; commercial claims)
 
 ## 4. AC75 recon: Luna Rossa Day 33 in Cagliari — about 130 minutes foiling, 40 tacks and 50+ gybes
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 22 December 2026
 - **Organisation:** Luna Rossa (Italy), Cagliari; America's Cup Joint Reconnaissance Programme
 - **Summary:** Luna Rossa sailed its AC75 in a light southerly seabreeze building from 5–7 to 8–11 knots, flat water giving way to chop and a small south-westerly swell. The crew sailed windward–leeward laps with around 40 tacks and more than 50 gybes, swapped the J1 for the J3 over lunch, sailed a long straight upwind run toward Sarroch, and finished with 21 full circles in both directions, totalling about 130 minutes of foiling. Peter Burling, Ruggero Tita and Marco Gradoni shared the helms. Design coordinator Horacio Carabelli told the recon unit the team tracks Emirates Team New Zealand's hours and the French/British work in Naples, using straight-line sailing to check settings and targets against design tools, with match racing demanding manoeuvres that are difficult to achieve. No foil incident, ventilation event or damage was reported.
@@ -47,7 +47,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 22–23 Decemb
 - **Source type:** announcement (official recon footage summary)
 
 ## 5. Thermodynamic effects suppress hydrofoil cavity volume, most strongly at low cavitation number (modal analysis)
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 1 June 2026 (not previously reported); *Ocean Engineering* 357, 125581
 - **Authors:** B. Xu, L. Zhang, W. Zhang, Y. Deng, X. Shen, D. Zhang and B. P. M. van Esch (Eindhoven University of Technology record)
 - **Summary:** Numerical study of cavitation around a NACA 0015 hydrofoil in fluoroketone (a thermosensitive fluid) at cavitation numbers σ = 0.7, 1.1 and 1.5, using proper orthogonal decomposition and Q-criterion analysis to quantify how thermodynamic effects modulate coherent structures and cavity dynamics. Thermodynamic effects significantly suppress cavity volume, with maximum suppression at the lowest cavitation number. Quantitative suppression percentages are not given in the record retrieved.
@@ -58,7 +58,7 @@ No new surface-piercing hydrofoil ventilation paper was found for 22–23 Decemb
 - **Source type:** peer-reviewed
 
 ## 6. Surface-motion control of a flapping hydrofoil: leading/trailing-edge actuation reaches 54–56% energy-harvesting efficiency in simulation
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 2026 posted content (exact date not stated in the record retrieved; not previously reported)
 - **Authors:** Weizhong Li, Zhenlu Guo and Yi Zhao
 - **Summary:** Implicit direct-forcing immersed-boundary lattice Boltzmann (IB-LBM) simulations of a flapping hydrofoil whose surface itself moves (leading-edge or trailing-edge surface motion) rather than only heaving/pitching as a rigid body. Leading-edge surface motion suppresses separation of the leading-edge vortex; energy-harvesting efficiency reaches 53.97% at dimensionless leading-edge motion length Ll = 0.8 and velocity Sv = 0.4. Trailing-edge surface motion does slightly better: 55.66% at Lt = 0.1 and Sv = 0.4. These are simulation efficiencies under the study's parameter definitions, not experimental results, and no free-surface or ventilation condition is reported.

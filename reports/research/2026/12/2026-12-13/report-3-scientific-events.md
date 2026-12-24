@@ -4,7 +4,7 @@ Six new events found today, ordered by earliest actionable deadline / relevance.
 
 ## 1. Summer School on Salt Intrusion in Estuaries — Universidad de Granada / Leibniz-Institut für Ostseeforschung Warnemünde / University of Maryland, supported by SCOR Working Group 172
 - Official page: https://scor-int.org/2026/12/03/summer-school-on-salt-intrusion-in-estuaries/ (further information linked from that page)
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date: 22 June–2 July 2027 (local dates in Granada; same calendar dates in Eastern Time, no daily times published)
 - Location and format: Granada, Spain; in-person summer school with lectures, hands-on sessions, short projects and a field trip
 - Speakers/topics: salinity dynamics from physical processes to observation, modelling and prediction; individual speakers not listed on the page checked
@@ -16,7 +16,7 @@ Six new events found today, ordered by earliest actionable deadline / relevance.
 
 ## 2. 20th SPHERIC World Conference — SPHERIC / FIFTY2 / CNR-INM / Sapienza Università di Roma
 - Official event site (privacy/event page verified): https://spheric20.fifty2.eu/privacy-policy/
-- Relevance: **High**
+- Relevance: **Tier 1**
 - Date: 1–4 February 2027 (training day 1 February; conference 2–4 February), Rome local dates; same calendar dates in Eastern Time, no daily times verified
 - Location and format: Sapienza University of Rome, Italy; in-person
 - Speakers/topics: advances in Smoothed Particle Hydrodynamics (SPH), fundamental research and real-world applications; speaker list not verified on the pages checked
@@ -28,7 +28,7 @@ Six new events found today, ordered by earliest actionable deadline / relevance.
 
 ## 3. Reducing Shipping's Energy Demand – Part 1: Hydrodynamics and Tech Solutions — IDA (Danish Society of Engineers)
 - Official/registration page: https://ida.dk/en/arrangementer-og-kurser/arrangementer/reducing-shippings-energy-demand-part-1-hydrodynamics-and-tech-solutions-online-369166
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date and time: **8 February 2027, 11:30–14:30 EST** (16:30–19:30 UTC; 17:30–20:30 CET in Denmark)
 - Location and format: online webinar (Zoom); a free IDA user profile is required to sign up
 - Speakers/topics: programme still being finalised; speakers not yet listed on the official page
@@ -40,7 +40,7 @@ Six new events found today, ordered by earliest actionable deadline / relevance.
 
 ## 4. Data-Driven Modelling for Fluid Dynamics (CISM Advanced Course) — CISM, International Centre for Mechanical Sciences
 - Official page: https://www.cism.it/event/data-driven-modelling-for-fluid-dynamics-8462
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 10–14 May 2027, Udine local dates (same calendar dates in Eastern Time; daily times not verified) — dates and hybrid format per the workshop listing; the official page text checked did not restate them
 - Location and format: Udine, Italy; hybrid (in-person and online) per the listing
 - Speakers/topics: physics-aware data-driven CFD — turbulence-model augmentation, reduced-order modelling, modal decomposition (POD/SPOD/DMD), data assimilation and digital twins, with hands-on tutorials using open-source tools; individual lecturers not verified on the page checked
@@ -52,7 +52,7 @@ Six new events found today, ordered by earliest actionable deadline / relevance.
 
 ## 5. Nonlinear Water Waves: Analysis, Computation, and Dynamics — Mittag-Leffler Institute
 - Official page: https://www.mittag-leffler.se/activities/nonlinear-water-waves-analysis-computation-and-dynamics-2/
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 12–16 July 2027 (local dates; same calendar dates in Eastern Time, no daily times published)
 - Location and format: not stated on the page checked — could not be verified; a recordings tab is present on the event page
 - Speakers/topics: formation and stability of coherent waves, nonlinear interactions across scales, wave breaking and singular behaviour; a participant list is published (including researchers from TU Delft, NTNU, University of Bergen, Princeton and University of Washington)
@@ -64,7 +64,7 @@ Six new events found today, ordered by earliest actionable deadline / relevance.
 
 ## 6. Smart Maritime Technologies Conference 2027 — DLR Institute of Maritime Technologies and Propulsion Systems
 - Official page: https://www.dlr.de/en/ms/latest/events/smart-maritime-technologies-conference
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 4–5 October 2027, Kiel local dates (same calendar dates in Eastern Time, no daily times published)
 - Location and format: Kiel, Germany; in-person (format details beyond this not stated)
 - Speakers/topics: smart maritime technologies; international scientific committee includes members from TU Delft, NTNU, KTH and NRC Canada; talk topics not yet listed

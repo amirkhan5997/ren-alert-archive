@@ -1,9 +1,9 @@
 # Report 5 — Hydrofoil Research News — 21 December 2026
 
-No new hydrofoil-ventilation paper was found for 20–21 December 2026; Candela's €25m raise, Vessev's VS-12 unveil and the *Rigel* investigation were already reported, with no further *Rigel* development beyond 18 December, and Report 2 today covered Godø et al. on zero-emission fast ferries. Six new items follow, highest relevance first.
+No new hydrofoil-ventilation paper was found for 20–21 December 2026; Candela's €25m raise, Vessev's VS-12 unveil and the *Rigel* investigation were already reported, with no further *Rigel* development beyond 18 December, and Report 2 today covered Godø et al. on zero-emission fast ferries. Six new items follow, Tier 1 first.
 
 ## 1. REEF3D 26.12 released: adaptive mesh refinement at the free surface, new multigrid solver and LAGOON post-processing
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** 16 December 2026 (announcement; not previously reported)
 - **Organisation:** REEF3D team, NTNU, Trondheim, Norway (announced by Hans Bihs)
 - **Summary:** The new master release of the open-source hydrodynamics framework adds REEFAMR, local grid refinement in all four models (REEF3D::CFD, NHFLOW, FNPF and SFLOW) around structures, at the free surface, in breaking zones or along the shoreline, with refined patches following the flow during the run and balanced across MPI ranks. REEFMG, the project's own multigrid solver for the pressure and Laplace equations, becomes the default; the team reports it solves the same systems significantly faster than the HYPRE solvers used before in its 3D tests, with a method paper in preparation. Results are now written by default in the format of LAGOON, a new open-source visualisation and post-processing tool for 3D views, animations and plots of free surfaces, flow fields and gauges. The release, LAGOON, an updated user guide and tutorials are on GitHub; DIVEMesh 26.12 is the matching mesher.
@@ -14,7 +14,7 @@ No new hydrofoil-ventilation paper was found for 20–21 December 2026; Candela'
 - **Source type:** announcement (open-source software release; performance claims as reported by the developers)
 
 ## 2. Inverse surface-mass-flux design for cavitation mitigation on hydrofoils: prescribe the pressure, infer the blowing/suction profile
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 3 September 2026 (not previously reported); *International Journal of Fluid Engineering* 4, 013501
 - **Authors:** Adam Cox, Mathieu Sellier, Wei Hua Ho
 - **Summary:** Instead of prescribing an injection/suction configuration and testing it parametrically, the authors invert the problem: a first CFD run identifies cavitation-prone regions, then an uplifted target pressure profile is applied as a boundary condition to infer the wall-normal surface-mass-flux (SMF) velocity profile required to keep surface pressure above the vapour-pressure threshold. Two-dimensional steady RANS (COMSOL, SST k–ω) at Reynolds numbers of roughly 8×10⁶ to 19×10⁶ on NACA 0012 and NACA 2408 foils (chord 0.75 m) over a range of speeds and angles of attack. Optimised SMF control significantly raises minimum pressure, enabling higher cavitation-free operating velocities while maintaining comparable lift in several cases; cavitation itself is not simulated — inception is inferred from pressure falling below vapour pressure, so results indicate cavitation tendency rather than cavity shape. Idealised control power for the final profiles is estimated.
@@ -25,7 +25,7 @@ No new hydrofoil-ventilation paper was found for 20–21 December 2026; Candela'
 - **Source type:** peer-reviewed
 
 ## 3. New US patent publication: sail-propelled foiling watercraft with three or more hydrofoils for roll, pitch and yaw control
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Published 17 December 2026 (US 2026/0403303 A1)
 - **Organisation/applicant:** not stated in the record retrieved
 - **Summary:** Claim 1 covers a watercraft with a vehicle payload bay, a sail connected to the payload bay for propelling the craft in foiling mode, and three or more hydrofoils connected to the payload bay configured to provide control of roll, pitch and yaw and to elevate the payload above the water surface when foiling. Only the claim language was retrieved (via a patent-claim index quoting USPTO records); the applicant, inventor and full specification were not retrieved here, and no performance claims are made.
@@ -36,7 +36,7 @@ No new hydrofoil-ventilation paper was found for 20–21 December 2026; Candela'
 - **Source type:** announcement (patent publication; claim text only)
 
 ## 4. Open dataset of 168 time-resolved CFD simulations of a two-degree-of-freedom aeroelastic NACA 0012 foil
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 18 December 2026 (dataset record; Zenodo, CC BY 4.0)
 - **Organisation:** not stated in the record retrieved
 - **Summary:** The record contains 168 two-dimensional CFD simulations of free oscillations of a rigid NACA 0012 airfoil with plunge and pitch degrees of freedom in incompressible flow (Re = 2.7×10⁴ to 6.7×10⁴, ANSYS Fluent, Spalart–Allmaras, two-way coupled motion), with linear, cubic-hardening or mechanical-freeplay torsional stiffness. The set spans 73 convergent, 71 divergent and 24 borderline responses. Each simulation includes raw solver outputs, processed time series, end-of-simulation solver files, the initial setup and the user-defined function implementing the structural model, plus predefined training/validation/test splits, a time-step and mesh sensitivity study, and Python scripts (PyFluent) for reading, preprocessing and re-running. Data are CC BY 4.0, code MIT; an accompanying data paper is submitted to *Data-Centric Engineering*.
@@ -47,7 +47,7 @@ No new hydrofoil-ventilation paper was found for 20–21 December 2026; Candela'
 - **Source type:** announcement (open dataset release)
 
 ## 5. Bio-inspired hydrofoil turbine design and CFD analysis for tidal, river and ocean currents
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** Available online 12 December 2026 (MTME 2026 proceedings, Topi, Pakistan)
 - **Authors:** Anas Ali, Intesar Alam, Mehwish Chishti, Marig Ansari, Moazzam Ali, Aftab Sibghatullah, Ali Turab Jafry (Ghulam Ishaq Khan Institute of Engineering Sciences and Technology, Topi, Pakistan)
 - **Summary:** An AI-generated blade geometry inspired by fish fins and manta-ray wings and a refined version (both 0.17 m chord) were compared in ANSYS CFX at inlet velocities chosen by Reynolds-number matching for tidal (8.2 m/s, Re≈1.4×10⁶), river (0.94 m/s) and ocean-current (10.6 m/s, Re≈1.8×10⁶) applications, at angles of attack of 0°, 6° and 10°, with lift-to-drag ratio as the performance metric and a mesh-independence study reported. The refined hydrofoil achieves the greater lift-to-drag ratio; wind-tunnel tests are described as preliminary qualitative validation. No quantitative lift-to-drag values are given in the abstract.
@@ -58,7 +58,7 @@ No new hydrofoil-ventilation paper was found for 20–21 December 2026; Candela'
 - **Source type:** peer-reviewed (conference proceedings; preliminary validation)
 
 ## 6. FOILPOLARS: multifidelity foil-polar generation software for hydrofoil and tidal-turbine sections
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** August 2026 (software release; not previously reported)
 - **Authors:** Rimple Sandhu, Andrew Glaws, Malik Hassanaly, Bumseok Lee, Ryan King
 - **Summary:** FOILPOLARS generates aerodynamic/hydrodynamic polar data across many candidate foil shapes without high-fidelity CFD for each: AeroSandbox supplies baseline section coordinates (UIUC database), G2Aero parameterises shapes on a Grassmannian manifold (Karcher mean plus principal-geodesic-analysis basis) and samples perturbed shapes that stay close to realistic foils, and XFoil (panel method) and NeuralFoil (neural-network surrogate) each solve the sampled shapes for lift, drag, moment and pressure across swept angle of attack, Reynolds number and critical amplification factor. Outputs are paired datasets indexed by shape PGA coefficients in a single xarray dataset, with convergence summaries and comparison plots; a command-line interface exposes each pipeline stage for design-optimisation and machine-learning workflows.

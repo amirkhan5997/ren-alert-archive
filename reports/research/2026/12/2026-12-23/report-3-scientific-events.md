@@ -6,7 +6,7 @@ Three new events found today. The most actionable is the TOOLS 4 AIRCRAFT DESIGN
 
 - **Organising institution / location:** Jointly initiated and organised by three Horizon Europe projects — eVTOLUTION, ROSAS and Sci-Fi-Turbo — announced by the von Karman Institute for Fluid Dynamics (VKI); Brussels, Belgium
 - **Official source URL:** https://www.linkedin.com/posts/vki-vonkarmaninstitute_callforabstracts-aircraftdesign-cfd-activity-7538920980925231104-7ToD (VKI announcement of the extended deadline; abstract submission link is given in that post — a standalone official event page with fees was not found in the sources checked)
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Date and time:** 25–26 February 2027, Brussels local time (CET, UTC+1); session times not stated, so no Eastern Time conversion is available beyond the calendar dates (America/New_York is 6 hours behind Brussels in February)
 - **Location and format:** In-person, Brussels; online option not stated
 - **Speakers and topics:** Speakers not stated in the announcement checked. Themes: multi-fidelity and AI-augmented simulation tools for efficient, quiet and novel aircraft design; advanced CFD, fluid–structure interaction, turbulence modelling, numerical and experimental research
@@ -20,7 +20,7 @@ Three new events found today. The most actionable is the TOOLS 4 AIRCRAFT DESIGN
 
 - **Organising institution / location:** EUROMECH; chair Stéphane Zaleski (Sorbonne Université, Institut d'Alembert, Paris), co-chairs Gerd Mutschke (HZDR Dresden), Pourya Forooghi (Aarhus University) and Shervin Bagheri (KTH Stockholm); Paris, France
 - **Official source URL:** https://euromech.org/colloquia/all-events/681/
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Date and time:** 12–14 April 2027, Paris local time (CEST, UTC+2); session times not stated on the official page checked (America/New_York is 6 hours behind Paris in April)
 - **Location and format:** In-person colloquium, Paris; online option not stated
 - **Speakers and topics:** Invited speakers not stated on the official page checked. Scope: fundamental fluid dynamics of gas bubble evolution and transport in electrochemical multiphase flows — interfacial phenomena at electrodes and gas–liquid interfaces from bubble nucleation to departure, wetting and coalescence, electric-field and surfactant effects, and related numerical and experimental techniques
@@ -34,7 +34,7 @@ Three new events found today. The most actionable is the TOOLS 4 AIRCRAFT DESIGN
 
 - **Organising institution / location:** Wessex Institute, hosted at Oslo Metropolitan University (OsloMet), Pilestredet 46, Oslo, Norway
 - **Official source URL:** https://www.wessex.ac.uk/conferences/2027/susi-2027
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Date and time:** 28–30 June 2027, Oslo local time (CEST, UTC+2); session times not stated on the official page checked (America/New_York is 6 hours behind Oslo in June)
 - **Location and format:** In-person, OsloMet, Oslo; online option not stated
 - **Speakers and topics:** Speakers not stated. Topics include fluid–structure interaction, multiphysics coupled problems, shock/blast wave dynamics and interaction with structures, experiments and numerical modelling, and dynamic response of composite structures; papers are double peer-reviewed and published in WIT Transactions on the Built Environment

@@ -5,7 +5,7 @@
 
 ### 1. AIAA Foundation Graduate Awards 2027 — American Institute of Aeronautics and Astronautics (AIAA) Foundation
 - Official page: https://aiaa.org/get-involved/university-students/undergraduate-scholarships-graduate-awards/
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Award value: **$10,000** each for the Orville and Wilbur Wright Graduate Award and the Neil Armstrong Graduate Award (other graduate awards $1,000–$3,500; applicants may apply for up to two awards, indicating primary and secondary preference)
 - Application deadline: **31 January 2027, 11:59 p.m. ET** (applications opened 15 October); recommendation letters due **13 February 2027, 11:59 p.m. ET**
 - Eligibility: **Eligible as an international student** — AIAA's official FAQ states a non-U.S. citizen pursuing a degree at a U.S.-accredited school may apply, provided other requirements are met. Applicants must be AIAA Student Members; applicants with no demonstrated academic interest in the award's subject area will not be considered. (The Dr. Hassan A. Hassan Graduate Award on the same page requires U.S. citizenship and NCSU enrolment, so it is not reported.)
@@ -14,7 +14,7 @@
 
 ### 2. Freeman Fellowship — American Society of Civil Engineers (ASCE)
 - Official page: https://www.asce.org/career-growth/awards-and-honors/fellowships/freeman-fellowship/
-- Relevance: **Medium** (conditional — see eligibility)
+- Relevance: **Tier 2** (conditional — see eligibility)
 - Award value: Determined annually from fund income; ASCE fellowships generally offer **$2,500 to $5,000** per recipient (up to three recipients annually)
 - Application deadline: **15 January 2027** ⚠️ **31 days away — prepare now**
 - Eligibility: Open to graduate students who will continue formal graduate education and are ASCE members of any grade in good standing; no citizenship restriction is stated on the official page. **Conditional:** the rules describe recipients as "graduate civil engineering students" in hydraulic engineering and the essay asks why the applicant chose to become a civil engineer, so fit depends on whether his programme/research can credibly be framed within civil/hydraulic engineering — worth confirming with ASCE before investing heavily.
@@ -23,7 +23,7 @@
 
 ### 3. J. Waldo Smith Hydraulic Fellowship — American Society of Civil Engineers (ASCE)
 - Official page: https://www.asce.org/career-growth/awards-and-honors/fellowships/j-waldo-smith-hydraulic-fellowship
-- Relevance: **Medium** (conditional — see eligibility)
+- Relevance: **Tier 2** (conditional — see eligibility)
 - Award value: Determined annually from fund income; ASCE fellowships generally offer **$2,500 to $5,000** per recipient (up to two recipients annually)
 - Application deadline: **15 January 2027** ⚠️ **31 days away — prepare now**
 - Eligibility: ASCE member in good standing at application and award (preference to Associate Members), continuing formal graduate education in civil engineering; no citizenship restriction is stated. **Conditional:** scope is restricted to **experimental hydraulics** as distinguished from purely theoretical hydraulics, so it fits only if his work includes a practical experimental component, and the civil-engineering framing caveat above also applies.
@@ -32,7 +32,7 @@
 
 ### 4. PADI Foundation Research Grants 2027 — PADI Foundation
 - Official page: https://www.padi.com/us/en/pros-blog/padi-foundation-grant-applications
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Award value: Proposals with budgets **up to US $15,000** considered; most funded proposals typically fall in the **US $5,000 to $10,000** range (overhead, salaries, dive training and standard diving equipment generally not funded)
 - Application deadline: **15 January 2027** ⚠️ **31 days away — prepare now**
 - Eligibility: **Eligible** — researchers, postdoctoral researchers, graduate students, medical professionals and scientists **worldwide** with projects related to aquatic environments, sport diving physics or diving physiology may apply; no citizenship restriction stated. Applications via the Common Grant Application platform.

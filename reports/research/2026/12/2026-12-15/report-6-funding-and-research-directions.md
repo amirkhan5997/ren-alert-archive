@@ -5,34 +5,34 @@
 
 ## 2. Signals (5)
 
-### 1. UK Department for Transport / Innovate UK — Clean Maritime Demonstration Competition round 7, £121 million (UK) — Medium relevance
+### 1. UK Department for Transport / Innovate UK — Clean Maritime Demonstration Competition round 7, £121 million (UK) — Tier 2
 - **Announced:** 7 December 2026; individual project announcements continued 14 December 2026.
 - **What:** £121 million for nearly 100 projects (17 deployment trials, 18 pre-deployment trials, 61 feasibility studies; 501 partners; £207.6 million total public-private investment), running February 2027 to January 2030, under the UK SHORE programme, which is providing a further £448 million from 2026. Named examples include a wind-powered tanker retrofit (GT Wings/James Fisher, £6.6 million grant towards a £10.3 million project targeting an 8.6% emissions cut), a hydrogen-electric crew-transfer vessel for offshore operations (ACUA Ocean, about £10 million), docked-ship carbon capture, and modular onboard carbon capture for ferries (FlexiCapture-PD, £2.47 million grant in a £3.57 million project).
 - **Focus area:** Shipbuilding and maritime decarbonisation; offshore-wind support vessels; vessel efficiency retrofits.
 - **Direction signalled:** A step-change in round size (round 6 was up to £30 million) shows UK maritime money moving from feasibility towards deployment trials on working vessels, with quantified emissions cuts as the success metric — the framing in which foil-borne efficiency would need to compete.
 - **Links:** https://www.gov.uk/government/news/121-million-to-drive-clean-shipping-and-revitalise-coastal-communities and https://www.gov.uk/government/publications/clean-maritime-demonstration-competition-cmdc
 
-### 2. Horizon Europe — €184 million clean-transport package opens today (EU) — Medium relevance
+### 2. Horizon Europe — €184 million clean-transport package opens today (EU) — Tier 2
 - **Opened:** 15 December 2026; deadline 14 April 2027. CINEA announced the package today: HORIZON-CL5-2027-03 (€131 million, including the ZEWT waterborne topics reported 12–14 December — onboard renewables cutting ship fuel use by at least 55%, electric operation and battery durability, environmental impact, autonomous vessels) plus a two-stage call (€53 million).
 - **Focus area:** Shipbuilding and maritime decarbonisation; autonomy.
 - **Direction signalled:** Confirmation, not new scope: the previously reported ZEWT topics are now open, so consortium formation is the live activity. No repetition of topic detail here.
 - **Link:** https://cinea.ec.europa.eu/news-events/news/horizon-europe-eur184-million-available-new-clean-transport-mobility-and-battery-research-projects-2026-12-15_en
 
-### 3. Sif (Netherlands) — €70 million financing package to mid-2027 (Netherlands/Europe) — Low relevance
+### 3. Sif (Netherlands) — €70 million financing package to mid-2027 (Netherlands/Europe) — Tier 3
 - **Announced:** 11 December 2026. Dutch offshore-wind foundation manufacturer Sif secured €35 million in customer contributions, €20 million in deferred term-loan repayments to 30 June 2027, and €15 million from its revolving credit facility (remainder cancelled); covenant testing postponed to at least 30 June 2027 and the 22 December EGM cancelled.
 - **What:** Bridge financing to complete its monopile/transition-piece backlog while pursuing longer-term options; a 190-kilotonne exclusive project is planned to start production in summer 2027 but is not yet finally approved; Sif expects foundation demand to recover only from 2029.
 - **Focus area:** Marine renewables (offshore-wind supply chain).
 - **Direction signalled:** A counterpoint to the UK supply-chain funds reported yesterday: even established European foundation capacity is being kept alive by customers and lenders through a demand trough, so supply-chain funding is partly defensive — preserving capacity for a post-2028/29 recovery rather than expanding into current demand.
 - **Link:** https://www.offshorewind.biz/2026/12/14/sif-secures-eur-70-million-financing-package-to-fund-operations-through-mid-2027
 
-### 4. Offshore Wind Growth Partnership — first Industrial Growth Fund awards, £3.3 million (UK) — Low relevance
+### 4. Offshore Wind Growth Partnership — first Industrial Growth Fund awards, £3.3 million (UK) — Tier 3
 - **Announced:** 1 December 2026 (first awards; not previously reported here). Enshore Subsea (£1.7 million, subsea trencher launch and recovery), VOE Marine Engineering (£0.95 million of a £1.9 million steelwork/cable-handling expansion) and OES Group (£0.64 million of £1.3 million, cathodic-protection manufacturing) share £3.3 million in matched funding for projects totalling almost £7 million.
 - **What:** The Industrial Growth Fund, launched October 2025 and funded by developer members of the Offshore Wind Industry Council, drew 73 applications seeking almost £300 million for £2.2 billion of potential supply-chain investment; these are the first awards, with more in due diligence.
 - **Focus area:** Marine renewables (offshore-wind manufacturing).
 - **Direction signalled:** Industry co-funding is rationed against far larger demand (£300 million sought), reinforcing that manufacturing capacity — not research — is where UK offshore-wind money is contested.
 - **Link:** https://owgp.org.uk/insights/news/three-northeast-suppliers-secure-backing-for-66-million-offshore-wind-manufacturing-expansion
 
-### 5. United States — nine states sue over $1.22 billion RWE offshore-wind lease buyout (US) — Low relevance
+### 5. United States — nine states sue over $1.22 billion RWE offshore-wind lease buyout (US) — Tier 3
 - **Filed:** 14 December 2026. Eight East Coast states led by New York, and California separately, sued to vacate the Interior Department's August 2026 agreement paying RWE $1.22 billion from the federal Judgment Fund to relinquish three offshore-wind leases (New York Bight 2.8 GW, Humboldt County floating 1.6 GW, Louisiana 1.24 GW), with RWE redirecting investment to gas/LNG projects. The complaints state federal Judgment Fund commitments to end offshore-wind leases exceed $4 billion in total.
 - **Focus area:** Marine renewables (offshore wind, including floating).
 - **Direction signalled:** The US federal funding direction for offshore wind remains contractionary and now legally contested; near-term US ocean-engineering funding momentum sits with defence/autonomy (see ONR below) and state-level action rather than federal renewables deployment.

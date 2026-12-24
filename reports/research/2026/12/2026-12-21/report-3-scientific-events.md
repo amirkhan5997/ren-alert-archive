@@ -4,7 +4,7 @@ Six new events today. The most time-sensitive tracked item is in the reminders b
 
 ## 1. WAC CFD Semester 2027 R1 — CFD Training Programme — World-Academies (WAC), Dresden, Germany
 - Official page and registration: [world-academies.com/cfd-education-semester](https://www.world-academies.com/cfd-education-semester/)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: January–June 2027, live-online from Dresden (Berlin time; individual course times are listed on the official page — e.g. Tuesday sessions at 16:00–17:30 Berlin time = 10:00–11:30 EST in January–February; recordings available to registered participants for over a year)
 - Location and format: online (hybrid delivery with live-online sessions and recordings; no travel required)
 - Speakers/topics: four courses plus a supervised CFD simulation project — basic CFD, fluid dynamics/heat and mass transport, applied CFD in Ansys Fluent and OpenFOAM, and an advanced elective such as multiphase flow, turbulence modelling, advanced OpenFOAM or surface phenomena
@@ -16,7 +16,7 @@ Six new events today. The most time-sensitive tracked item is in the reminders b
 
 ## 2. NY Area Joint Marine Societies — January 2027 Technical Meeting — SNAME New York Metro Section
 - Official source: [SNAME October 2026 newsletter (PDF)](https://sname.org/sites/default/files/2026-10/SNAME_October2026Newsletter_Final2%20%281%29.pdf) — no dedicated event page was found
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 13 January 2027 (time not stated in the source checked; Eastern Time, New York)
 - Location and format: New York Metro area, hybrid (in-person/virtual) per the SNAME newsletter; venue not stated
 - Speakers/topics: not stated in the source checked
@@ -28,7 +28,7 @@ Six new events today. The most time-sensitive tracked item is in the reminders b
 
 ## 3. TFEC2027 — 12th Thermal and Fluids Engineering Conference — American Society of Thermal and Fluids Engineers (ASTFE)
 - Official pages: [astfe.org/tfec2027](https://www.astfe.org/tfec2027/) · [registration](https://www.astfe.org/tfec2027/conference_registration/)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 14–17 March 2027, Southern Methodist University, Dallas, TX (local dates; session times not published, so no Eastern Time conversion is available yet — Dallas is Central Time, one hour behind Eastern)
 - Location and format: hybrid — in person in Dallas and partially online via Zoom/Whova, with live-streamed keynotes and recordings for online attendees
 - Speakers/topics: fluid-dynamics track includes multiphase flows, turbulent flows, flow instability and environmental flows; interdisciplinary track includes computational methods, machine learning and neural operators for thermal-fluid systems; student poster session and 3-minute research pitch
@@ -40,7 +40,7 @@ Six new events today. The most time-sensitive tracked item is in the reminders b
 
 ## 4. WESC 2027 — Wind Energy Science Conference — European Academy of Wind Energy / DTU Wind and Energy Systems
 - Official page: [wesc2027.eu](https://www.wesc2027.eu/) (abstract portal open; deadline and themes per the organisers' EAWE/WESC announcements)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 29 June–2 July 2027, DTU Campus Lyngby, Copenhagen, Denmark (local dates; session times not published)
 - Location and format: in person in Copenhagen (no hybrid format verified)
 - Speakers/topics: ten themes including Theme 1 (wind resource, metocean and extreme conditions), Theme 3 (aerodynamics, aeroelasticity, hydrodynamics and acoustics) and a Theme 2 mini-symposium on floating wind turbine wakes; acceptance notifications in March 2027
@@ -52,7 +52,7 @@ Six new events today. The most time-sensitive tracked item is in the reminders b
 
 ## 5. International Workshop on Water Wave Phenomena: Mathematical Approaches to Offshore and Coastal Structures — Workshop — Vellore Institute of Technology (VIT), India
 - Official page: [vit.ac.in event page](https://vit.ac.in/event/a-three-days-international-workshop-on-water-wave-phenomena-mathematicalapproaches-to-offshore-and-coastal-structures)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 27–29 January 2027; the official listing gives 09:59 on 27 January to 18:00 on 29 January local time (India Standard Time = 23:29 EST on 26 January to 07:30 EST on 29 January)
 - Location and format: VIT, India; format (in-person/online/hybrid) not stated on the official page checked
 - Speakers/topics: wave generation, propagation and interaction with structures; surface, internal and nonlinear waves; numerical methods including finite-difference, boundary-element, SPH and CFD, plus analytical/semi-analytical approaches; expert lectures
@@ -64,7 +64,7 @@ Six new events today. The most time-sensitive tracked item is in the reminders b
 
 ## 6. EUROMECH Colloquium 671 — Open Challenges in Immersed Boundary Methods — EUROMECH / Gran Sasso Science Institute / TU Wien
 - Official pages: [671.euromech.org](https://671.euromech.org) · [EUROMECH listing](https://euromech.org/colloquia/all-events/671/)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 23–25 June 2027, Gran Sasso Science Institute, L'Aquila, Italy (local dates; session times not published)
 - Location and format: in person in L'Aquila (no hybrid format verified)
 - Speakers/topics: immersed boundary methods for complex geometries and fluid–structure interaction; programme of invited talks designed for open discussion, chaired by Francesco Viola (GSSI) and Manuel García-Villalba (TU Wien)

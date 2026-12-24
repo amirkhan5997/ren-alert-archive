@@ -29,7 +29,7 @@
 ### 5. Partial cavity drag reduction at high Reynolds numbers — Lay, Yakushiji, Mäkiharju, Perlin & Ceccio (2010) — **Medium**
 - **Source:** *Journal of Ship Research* 54(2), 109–119 (bibliographic record verified in multiple citing sources; full text not retrieved).
 - **Verified findings (as cited):** Established the single-wave partial-cavity regime at high Reynolds number that later scaling work (Mäkiharju et al. 2013, already reported) built on; cavity closure behaviour and air-entrainment mechanisms (gas-pocket pinch-off, re-entrant jet) characterised.
-- **Relevance:** High-Re cavity-closure physics is the piece most model-scale ventilation experiments cannot reach; Lay et al. is the bridge between towing-tank scale and full-scale foil cavities.
+- **Relevance:** Tier 1-Re cavity-closure physics is the piece most model-scale ventilation experiments cannot reach; Lay et al. is the bridge between towing-tank scale and full-scale foil cavities.
 - **Gap / idea (interpretation):** Whether foil ventilated cavities show the same single-wave-to-multi-wave transition with Re as hull partial cavities remains, to our knowledge, untested.
 
 ### 6. Investigation on the internal flow of ventilated partial cavity — Qin et al. (2021) — **Medium**
@@ -79,7 +79,7 @@
 - **Objectives:** Small, Flexible, Automated Zero-Emission (SFAZ) vessels for inland/coastal freight, with living labs in Ghent and Caen and a virtual lab for the Danube Delta. No hydrofoil component verified — included as adjacent zero-emission small-vessel context only.
 - **Dates/status:** 1 January 2024 – 31 December 2026 (ending this month). Amount not verified in sources retrieved.
 - **Source:** https://alice-logistics.eu/activities/alice-projects/foremast/
-- **Relevance:** Low for ventilation physics; relevant as a signal of where EU waterborne funding is going (autonomous small vessels) and a potential application context for foiling cargo craft.
+- **Relevance:** Tier 3 for ventilation physics; relevant as a signal of where EU waterborne funding is going (autonomous small vessels) and a potential application context for foiling cargo craft.
 
 ## Notes
 - No deadline within the next 7 days arises from this report. FOREMAST ends 31 December 2026.

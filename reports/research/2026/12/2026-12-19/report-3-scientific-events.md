@@ -4,7 +4,7 @@ Four new events found today, plus one material update (preCICE Workshop poster d
 
 ## 1. STAB&S 2027 — 16th International Conference on the Stability and Safety of Ships and Ocean Vehicles — STAB&S series, listed by SNAME
 - Official page: [SNAME Conferences and Events](https://sname.org/conferences-and-events) (no dedicated STAB&S 2027 site or registration page found yet)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 27 June–2 July 2027, Annapolis, MD, USA (local dates, Eastern Time; session times not published yet)
 - Location and format: Annapolis, MD, in person (venue and any hybrid option not stated on the page checked); the series returns to the United States for the first time since ISSW 2011
 - Speakers/topics: static and dynamic ship stability, hydrodynamics and vessel survivability, bridging academic research with international regulatory frameworks including IMO criteria; named speakers not yet published
@@ -16,7 +16,7 @@ Four new events found today, plus one material update (preCICE Workshop poster d
 
 ## 2. Update — 7th preCICE Workshop 2027 — TU Delft / preCICE community
 - Official page: [preCICE workshop 2027](https://precice.org/precice-workshop-2027.html)
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - What changed: the official page now states poster contributions are being received **until 31 January 2027** and registration is open until 31 January 2027. This corrects the 31 December 2026 poster date tracked in earlier reports, so there is no year-end poster rush. Talk contributions closed on 22 November 2026. Academic ticket prices are now published: €450 full ticket including the training course, €300 main workshop only (standard €900/€600)
 - Date: 1–5 March 2027, TU Delft Aula, Delft, Netherlands, in person (training course 1–2 March, main workshop 3–5 March)
 - Programme note: the preliminary programme includes “A fluid–structure interaction framework for multiphase flow using OpenFOAM, G+Smo and preCICE” (Ning, Li, Wang, Guedes Soares), on hydroelastic FSI involving complex free-surface flows, plus a Deltares talk on moving Delft3D coupling to preCICE
@@ -26,7 +26,7 @@ Four new events found today, plus one material update (preCICE Workshop poster d
 
 ## 3. Fireside Chat: Career Routes in Maritime & Naval Architecture — RINA (Early Careers series)
 - Official page: [RINA event page](https://www.rina.org.uk/Fireside-Chat-Career-Routes-in-Maritime-Naval-Architecture) (booking via the link on that page)
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date and time: 27 January 2027, 17:30–19:30 GMT (12:30–14:30 EST); registration 17:30, discussion 18:00, networking 18:30 GMT
 - Location and format: ABL Group, 10 Lower Thames Street, London, UK, in person (no online option stated on the page checked)
 - Speakers/topics: Dani Prieto (RINA Early Careers Partnerships), Oliver Tattersall (Naval Architect, ABL) and Calum Campbell (Senior Consultant, Houlder) on maritime career pathways and future skills; aimed at students and early-career professionals
@@ -38,7 +38,7 @@ Four new events found today, plus one material update (preCICE Workshop poster d
 
 ## 4. FLOW-3D HYDRO Hands-on Workshop — Flow Science India / FLOW-3D
 - Official page: [FLOW-3D event page](https://www.flow3d.com/event/flow-3d-hydro-hands-on-workshop/)
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date and time: 24–26 March 2027, 10:00–13:00 IST each day (00:30–03:30 EDT — overnight in New Jersey)
 - Location and format: online
 - Speakers/topics: hands-on free-surface CFD for civil/environmental hydraulics — open-channel and hydraulic structures, hybrid 2D/3D modelling, sediment scour, air entrainment and moving objects such as gates, with live Q&A; named instructors not listed on the page checked
@@ -50,7 +50,7 @@ Four new events found today, plus one material update (preCICE Workshop poster d
 
 ## 5. Marine Log FERRIES 2027 — 40th annual FERRIES Conference — Marine Log / Simmons-Boardman
 - Official pages: [Simmons-Boardman conferences](https://events.simmonsboardman.com/conference-type/in-person/) · [SNAME listing](https://sname.org/conferences-and-events)
-- Relevance: **Low**
+- Relevance: **Tier 3**
 - Date: 1–3 November 2027, Hyatt Regency Jersey City on the Hudson, Jersey City, NJ, USA (local dates, Eastern Time; session times not published yet)
 - Location and format: Jersey City, NJ, in person — effectively local to Hoboken, no flight or hotel needed
 - Speakers/topics: industry forum for ferry owners, operators and supporting companies; agenda and speakers not yet published on the pages checked

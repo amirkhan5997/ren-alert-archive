@@ -6,7 +6,7 @@ Four new events found today, three of them training programmes. The most directl
 
 - **Organising institution / location:** Royal Institution of Naval Architects (RINA) London Branch with the SNAME Western Europe Section; in-person in London, United Kingdom, and virtual via MS Teams
 - **Official source URL:** https://www.rina.org.uk/iqs/dbitemid.114/sfa.view/UK-London (event details and virtual-registration link); date corroborated by the SNAME October 2026 newsletter listing "13 January 2027 — Response-Based Structural Assessment of Ships — Western Europe Section Hybrid Event"
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Date and time:** 13 January 2027; start time not stated on the official page checked, so no Eastern Time conversion is available (London is 5 hours ahead of America/New_York in January)
 - **Location and format:** Hybrid — London in person, MS Teams virtual; all welcome, CPD certificates on request
 - **Speakers and topics:** Dr Lei Yu (Team Lead, Structural Research and Procedures, Technical Directorate, Lloyd's Register). Lloyd's Register's Response-Based Analysis (RBA) / Direct Loading Analysis Procedure: hydrodynamic analysis, statistical response prediction, Extreme Design Wave selection, structural load generation, finite element analysis, and yield/buckling verification, with case studies across vessel types
@@ -20,7 +20,7 @@ Four new events found today, three of them training programmes. The most directl
 
 - **Organising institution / location:** ETH Zurich, Laboratory of Nuclear Systems and Multiphase Flows (NS-ECMFL), Sonneggstrasse 3, 8092 Zurich, Switzerland (room ML K 13)
 - **Official source URL:** https://ns-ecmfl.ethz.ch/education/short-course-mpf.html (registration via the external form linked there; fees page: https://ns-ecmfl.ethz.ch/education/short-course-mpf/registration.html)
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Date and time:** 15–19 February 2027, Zurich local time (CET, UTC+1); daily session times not stated on the pages checked (America/New_York is 6 hours behind Zurich in February)
 - **Location and format:** In-person, ETH Zurich; online option not stated. Modular intensive course in English, limited enrolment, 20 lectures, with tutorial texts beforehand and lecture materials provided
 - **Speakers and topics:** Lecturers listed: S. Banerjee, D. Bestion, M. Bucci, J. Buongiorno, M. L. Corradini, D. Lakehal, J.-M. LeCorre, A. Manera, S. Mimouni, G. Tryggvason and S. Zaleski. Emphasis: multiphase flows and heat transfer with phase change, modelling trends, CFD/CMFD methods and experimentation, and the availability and limitations of modern modelling techniques and codes. Parts IIA and IIB run as parallel sessions
@@ -34,7 +34,7 @@ Four new events found today, three of them training programmes. The most directl
 
 - **Organising institution / location:** Technische Universität Berlin, with Gdansk Tech, Politecnico di Milano and Technische Universiteit Delft, under the ENHANCE alliance; online (Zoom) plus TU Berlin, Germany
 - **Official source URL:** https://ilc.enhanceuniversity.eu/opportunities/413
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Date and time:** Live online teaching 1 March – 7 May 2027 (40 hours of lectures, exercises and discussions with Jupyter notebooks), then a five-day in-person research week at TU Berlin 10–14 May 2027; session clock times not stated on the page checked, so no Eastern Time conversion is available (Berlin is 6 hours ahead of America/New_York in March–May, 5 hours during the late-March DST mismatch)
 - **Location and format:** Blended — online phase then in-person research week in Berlin; ENHANCE micro-credential; offered to MSc students and PhD candidates/researchers
 - **Speakers and topics:** Teaching team not fully listed on the page checked (contact: Simon Demange, TU Berlin). Linear stability, bifurcation and symmetry, transient growth, resolvent analysis, sensitivity and adjoint methods, receptivity and flow control; theoretical, numerical, experimental and data-driven approaches, with group research projects in the Berlin week
@@ -48,7 +48,7 @@ Four new events found today, three of them training programmes. The most directl
 
 - **Organising institution / location:** American Institute of Aeronautics and Astronautics (AIAA); fully online
 - **Official source URL:** https://aiaa.org/courses/multiphase-flows-for-aerospace-applications/
-- **Relevance rating:** Medium
+- **Relevance:** Tier 2
 - **Date and time:** 3–26 May 2027, four weeks, eight classes, 16 hours total; every Monday and Wednesday 13:00–15:00 Eastern Time (America/New_York, as stated by AIAA); all sessions recorded for replay and course notes downloadable
 - **Location and format:** Online; AIAA Certificate of Completion; 1.6 CEU/PDH
 - **Speakers and topics:** Instructors named on the official page include Suhas S. Jain (fundamentals; diffuse-interface methods), Olivier Desjardins (Volume-of-Fluid methods; primary atomization and sprays), Jacob McFarland (experimental diagnostics; low-speed interactive session) and Christoph Brehm (high-speed droplet breakup and impingement). Coverage: interfacial forces and nondimensional parameters, breakup/coalescence, diffuse-interface and VOF interface capturing, surface-tension modelling, curvature and spurious currents, PDPA/shadowgraphy/LIF diagnostics, and simulation–experiment validation

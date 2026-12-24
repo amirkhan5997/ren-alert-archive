@@ -1,9 +1,9 @@
 # **Report 5 — Hydrofoil Research News** — 17 December 2026
 
-No new hydrofoil-ventilation (Highest-tier) development was found for 16–17 December; the Candela P-12 Mumbai deployment and Vessev VS-12 unveil remain as previously reported. Five new items follow, highest relevance first.
+No new hydrofoil-ventilation (Highest-tier) development was found for 16–17 December; the Candela P-12 Mumbai deployment and Vessev VS-12 unveil remain as previously reported. Five new items follow, Tier 1 first.
 
 ## 1. Mitigating cavitation and improving flow stability on rotating NACA0015 airfoils using surface obstacles
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 15 December 2026, *Scientific Reports* (open access)
 - **Authors:** Zakir Khan, Zhao Weiguo and Bao Jianhui
 - **Summary:** Surface obstacles on a rotating NACA0015 foil are reported to mitigate cavitation and improve flow stability, in a turbomachinery (pump/turbine) context where vapour dynamics interact with unsteady flow structures. Only the bibliographic record and abstract opening were retrieved; no quantitative suppression figures are reported here.
@@ -14,7 +14,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 16–17 De
 - **Source type:** peer-reviewed (bibliographic record only)
 
 ## 2. On the viscous flow around an asymmetric deformable hydrofoil
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 14 December 2026, *AIP Advances* 16(12), 125020; DOI 10.1063/5.0359371
 - **Authors:** Not retrieved from the publisher page extract
 - **Summary:** A family of two-dimensional self-propelled foils based on a symmetric Joukowsky section with a time-oscillating asymmetric component was simulated with a GPU lattice-Boltzmann method. Varying the deformation parameter produces four regimes, from constant backward velocity to two families swimming straight at constant cruising speeds; below a threshold the foil behaves like a rigid flapping foil, above it body and tail move in opposition (anguilliform-like).
@@ -25,7 +25,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 16–17 De
 - **Source type:** peer-reviewed
 
 ## 3. Candela raises another €25 million to scale P-12 production
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 17 December 2026
 - **Organisations:** Candela (Stockholm); new investors ReOcean Fund and Hubbadu Capital, joining EQT Ventures, SEB Private Equity, Ocean Zero LLC and KanDela
 - **Summary:** Candela has raised a further €25 million, bringing total capital raised to €155 million, primarily to expand production of the 30-passenger P-12 electric hydrofoil ferry. It follows a €30 million raise in March 2026 (including a second plant in Poland, with over 65 vessels then on order) and the Mumbai Devyaan launch reported earlier this month. A second-generation P-12 is in preparation for 2027.
@@ -36,7 +36,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 16–17 De
 - **Source type:** announcement (trade-press reporting)
 
 ## 4. Hydrofoil *Rigel* strikes rock and grounds off Ponza
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 16 December 2026, about 19:30 local time
 - **Organisations:** Laziomar (operator); Italian Coast Guard (investigation)
 - **Summary:** The hydrofoil *Rigel*, on a positioning trip to Ponza with seven crew and no passengers, struck the Scoglio Rosso about 200 metres from the harbour entrance at a reported speed of about 20 knots, holed its hull and took on water. Four crew were injured, two seriously and airlifted to hospital in Latina; reports differ on how far the vessel sank, and the cause is under investigation. No foil or ventilation failure has been reported.
@@ -47,7 +47,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 16–17 De
 - **Source type:** announcement (news reporting; details still varying between reports)
 
 ## 5. America's Cup recon, 16 December: light-air foiling in Naples and Cagliari
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 16 December 2026
 - **Organisations:** GB1 (AC75 Day 6, Naples); Luna Rossa (Day 32, Cagliari)
 - **Summary:** GB1 waited out a windless morning, was towed on its foils around the headland with touchdowns on the first manoeuvre, then flew for an hour in a 6–8 knot sea breeze, completing 17 foiling tacks and 9 foiling gybes. Luna Rossa foiled in a fading 3–8 knot Maestrale, lining up with its AC40 and swapping J2 for J1 as the breeze dropped to 3–4 knots. No ventilation event was reported in either session.

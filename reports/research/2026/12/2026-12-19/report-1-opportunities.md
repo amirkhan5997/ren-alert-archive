@@ -7,7 +7,7 @@ Three new opportunities today. The best fit is the RINA Peter Contraros Award (�
 
 ### 1. Peter Contraros Award 2027 — Royal Institution of Naval Architects (RINA)
 - Official page: https://www.rina.org.uk/Peter-Contraros-Award
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Award value: **£500**, a commemorative certificate, and presentation at the RINA AGM or Annual Dinner
 - Nomination deadline: **29 January 2027** — note that this date comes from RINA's own LinkedIn announcement of the 2027 call; the official award page itself does not state a deadline, so confirm it via the nomination form or awards@rina.org.uk before relying on it
 - Eligibility: **Eligible, with a nomination condition.** The award recognises outstanding student research and is presented annually to the author of the best nominated paper; RINA membership is not required and no citizenship restriction is stated. Topics of interest now include naval architecture and marine engineering, emerging technologies in ship design and operation, and sustainability in naval engineering (the award's original scope was strength, safety and reliability of marine structures, so a hydrodynamics paper should be framed towards vessel performance/efficiency). The current page does not say whether self-nomination is permitted — earlier editions required nomination by someone else — so plan on asking your adviser or a senior co-author to nominate.
@@ -16,7 +16,7 @@ Three new opportunities today. The best fit is the RINA Peter Contraros Award (�
 
 ### 2. Student Paper Competition 2027 — Association of State Dam Safety Officials (ASDSO)
 - Official page: https://damsafety.org/studentpaper
-- Relevance: **Low** (adjacent hydraulics, not marine)
+- Relevance: **Tier 3** (adjacent hydraulics, not marine)
 - Award value: **Up to $3,000** prize plus a travel stipend of **up to $1,500** to attend the Dam Safety conference; winning papers are published in the conference proceedings and may appear in the *Journal of Dam Safety*
 - Submission deadline: **5 February 2027** (2,000–3,000 word paper, submitted by email)
 - Eligibility: **Eligible.** Open to undergraduate and graduate students pursuing degrees at US universities or colleges; no citizenship restriction is stated. Topics include hydraulics, hydrology, hazard mitigation, and emerging/innovative technologies.
@@ -25,7 +25,7 @@ Three new opportunities today. The best fit is the RINA Peter Contraros Award (�
 
 ### 3. Admiral Castex Prize 2027 — French Institute of International Relations (Ifri) and the Chief of the French Navy
 - Official call (flyer): https://www.ifri.org/sites/default/files/2026-11/flyer_admiral_castex_prize_2027_en.pdf
-- Relevance: **Low** (naval strategy, not hydrodynamics) — **deadline within 30 days: 21 December 2026**
+- Relevance: **Tier 3** (naval strategy, not hydrodynamics) — **deadline within 30 days: 21 December 2026**
 - Award value: **€1,500** for the International Expert category; prizes presented at the Paris Naval Conference closing reception on 9 February 2027, with possible publication by Ifri
 - Submission deadline: **21 December 2026** (two days away)
 - Eligibility: **Eligible.** The International Expert category is for foreign nationals with no age restriction; doctoral students are particularly encouraged and no specific degree is required. The 2027 theme is "Fighting tomorrow: finding the balance between crewed and uncrewed systems". Entries are original, previously unpublished articles of 15,000–25,000 characters in French or English; adapting part of a doctoral dissertation is accepted. Note that the call prohibits the use of artificial intelligence and states that checks will be carried out.

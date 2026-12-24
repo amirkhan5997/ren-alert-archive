@@ -8,7 +8,7 @@ Three new opportunities today. The standout is the Woods Hole Oceanographic Inst
 - **Organisation and location:** Woods Hole Oceanographic Institution (WHOI), Woods Hole, Massachusetts, United States
 - **Official source URL:** https://gfd.whoi.edu/gfd-fellowships/application-materials/ (2027 flyer: https://gfd.whoi.edu/wp-content/uploads/sites/18/2026/11/flyer_gfd_27.pdf)
 - **Publication or announcement date:** not stated; summer 2027 application now open
-- **Relevance rating:** High
+- **Relevance:** Tier 1
 - **Award value:** $9,500 stipend plus an allowance for travel expenses within the United States; up to twelve competitive fellowships
 - **Application deadline:** **5 February 2027, 11:59 p.m. ET** — completed applications and at least three written recommendations; awards announced in March 2027 (flyer) / by 1 April (reference-letter page)
 - **Eligibility:** Graduate students in any field sharing an interest in the nonlinear dynamics of rotating, stratified fluids, explicitly including classical fluid dynamics, physical oceanography, physics and applied mathematics. **International students may apply** (subject to applicable research-security/funder requirements). Fellows must attend the full eight weeks, 21 June–13 August 2027, complete a supervised research project, present a lecture and written report, and write up opening-lecture notes. Selection favours a mix of theory/simulation/experiment/observation and at least 50% of fellows from US institutions — studying at Stevens helps on that criterion.
@@ -20,7 +20,7 @@ Three new opportunities today. The standout is the Woods Hole Oceanographic Inst
 - **Organisation and location:** MDPI *Biomimetics* journal (Switzerland)
 - **Official source URL:** https://www.mdpi.com/journal/Biomimetics/awards/4005
 - **Publication or announcement date:** not stated; deadline extended
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Award value:** CHF 800, a certificate, and a voucher waiving article processing charges for one *Biomimetics* submission (valid one year); one winner
 - **Application deadline:** **31 December 2026 — within 30 days (9 days away)**
 - **Eligibility:** PhD students or postdoctoral fellows planning to attend an international conference in 2027 (oral presentation or poster), in materials science, mechanical engineering, nanotechnology or biomedicine. No citizenship restriction stated; applications welcomed "from all over the world". Requires conference information and abstract, CV and publication list, justification letter (max. 800 words), and a supervisor/department-head recommendation confirming status.
@@ -32,7 +32,7 @@ Three new opportunities today. The standout is the Woods Hole Oceanographic Inst
 - **Organisation and location:** International Association for Hydro-Environment Engineering and Research (IAHR)
 - **Official source URL:** https://www.iahr.org/index/dawards/3
 - **Publication or announcement date:** not stated; 2027 nominations open
-- **Relevance rating:** Low
+- **Relevance:** Tier 3
 - **Award value:** USD 1,500 monetary honorarium plus certificate; recipient delivers the Ippen lecture at the IAHR World Congress, published in the proceedings
 - **Application deadline:** **31 January 2027** — nomination form sent to awards@iahr.org
 - **Eligibility:** IAHR members under 45 years of age on 31 December of the award year, with a conspicuously outstanding record in basic hydraulic research and/or applied hydraulic engineering. No citizenship restriction stated. Past recipients are established researchers (professors), so competitiveness as a current PhD student is low; IAHR membership would be required.

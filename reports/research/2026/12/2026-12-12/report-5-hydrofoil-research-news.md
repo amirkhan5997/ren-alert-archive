@@ -4,7 +4,7 @@ No new ventilation-specific paper or announcement dated 11–12 December 2026 wa
 
 
 ## 1. America's Cup teams now instrument foils specifically to watch ventilation and cavitation
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** November 2026 (America's Cup feature; recon observations October 2026)
 - **Organisations:** Louis Vuitton 38th America's Cup; Emirates Team New Zealand, Luna Rossa, La Roche-Posay Racing Team
 - **Summary:** AC75 teams are fitting foil-arm cameras that can reveal flap movement, vibration, twisting, ventilation and, in suitable conditions, cavitation, alongside fibre-optic strain sensing, Pitot tubes on foil bulbs, ride-height sensors and IMUs. Emirates Team New Zealand runs a camera and telltales at the port foil T-junction and a dual-sensor setup (T-section plus tip) to starboard; Luna Rossa has GoPros mid-span pointing at the bulb; La Roche-Posay uses bulb-shaped leading-edge cameras and painted deflection marks. Class rules restrict how sensor data may feed control systems, so most gains come from post-sailing correlation against simulation.
@@ -15,7 +15,7 @@ No new ventilation-specific paper or announcement dated 11–12 December 2026 wa
 - **Source type:** announcement / technical feature
 
 ## 2. Porous trailing edge delays stall and suppresses separation on a NACA0018 hydrofoil
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 9 December 2026, *Physics of Fluids* 38, 125136
 - **Authors / organisations:** Yu Sun, Jiangtao Cui, Xiangxi Bu, Yuting Mao and Huan Ping (Shanghai Maritime University)
 - **Summary:** Three-dimensional unsteady LES (Smagorinsky–Lilly, Re = 5.9×10⁵, 0–12°) of a symmetric NACA0018 with the last 20% of chord replaced by metal-foam porous material. At 0° peak wake vorticity fell by up to 53.84% and the dominant suction-surface pressure spectral peak by 72–80% (still 29–30% at 12°). At 9° the separation point moved from X/C = 0.31 to 0.55 with a sharply smaller separation region; near 12° stall was significantly delayed. The trade-off is lower lift-to-drag at low-to-medium angles for a wider stable range near stall.
@@ -26,7 +26,7 @@ No new ventilation-specific paper or announcement dated 11–12 December 2026 wa
 - **Source type:** peer-reviewed
 
 ## 3. A one-constant universal law for flapping-foil thrust, from 1,776 data points
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** submitted 5 December 2026 (arXiv:2612.09171)
 - **Authors / organisations:** Khemraj Shukla and George Em Karniadakis
 - **Summary:** Symbolic regression proposes law ingredients, a quantum-inspired evolutionary algorithm selects terms under cross-laboratory scoring and physical constraints, and QUBO fixes constants exactly. Using 1,776 mean-thrust values from eleven studies (Re = 500–4×10⁴), starting from Garrick's potential-flow thrust, the most robust one-constant law is C_T = s·C_T^G − C_D0 − 2⟨sin²θ⟩ with s = 0.75, holding on three blind datasets. Nektar++ 2D Navier–Stokes checks give s = 0.72 ± 0.03 (R² rising 0.81 → 0.91 → 0.975 as terms are added); s grows with Re (0.44 at Re = 500 to 0.83 at 32,000), and 3D runs at Re = 32,000 differ from 2D by <0.4% for spans of one and four chords.
@@ -37,7 +37,7 @@ No new ventilation-specific paper or announcement dated 11–12 December 2026 wa
 - **Source type:** preprint
 
 ## 4. Canada funds a two-metre, 25-knot hydrofoiling micro-USV
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 1 December 2026
 - **Organisations:** Canada's Ocean Supercluster; ENVGO (Kitchener, Ontario) with Pegasus Aeronautics and Mostar Labs
 - **Summary:** A $2.1 million project (Ocean Supercluster investing $864,751, balance from partners) to develop and demonstrate a two-metre, single-person-launchable hydrofoiling uncrewed surface vehicle reaching 25 knots, in electric and hybrid-electric versions for defence, maritime security, environmental monitoring and offshore work. Operational demonstrations with maritime, port and defence stakeholders are planned; the project is expected to support four new commercial products.

@@ -7,7 +7,7 @@ Three new opportunities today. The highest-value is the Tau Beta Pi Fellowship (
 
 ### 1. Tau Beta Pi Fellowship 2027 — Tau Beta Pi Association
 - Official page: https://www.tbp.org/fellowships.cfm (December 2026 notice: https://www.tbp.org/eNotes/december-26.cfm)
-- Relevance: **Medium** (high value, but membership-conditional)
+- Relevance: **Tier 2** (high value, but membership-conditional)
 - Award value: **$10,000** for a year of graduate study
 - Application deadline: **1 February 2027** (11:59 p.m. ET as stated on the official FAQ); recommendation letters by **8 February 2027**
 - Eligibility: **Conditional.** Restricted to initiated members of Tau Beta Pi on the date the fellowship is awarded, pursuing full-time graduate study for a complete collegiate year in a field that advances the engineering profession. The official FAQ explicitly states that international students (non-US citizens) are eligible to apply, so citizenship is not a barrier — membership is the deciding condition. Note also that fellows with financial aid in excess of tuition may receive the fellowship without the cash award.
@@ -16,7 +16,7 @@ Three new opportunities today. The highest-value is the Tau Beta Pi Fellowship (
 
 ### 2. Vibration Travel Award 2027 — MDPI *Vibration*
 - Official page: https://www.mdpi.com/journal/vibration/awards/4277
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Award value: **CHF 800**, a certificate, and a voucher waiving the article processing charges for one submission to the journal (subject to peer review, valid for one year); one winner
 - Application deadline: **31 January 2027** (extended deadline; the required supervisor letter means it should not be left late)
 - Eligibility: **Eligible.** Open to PhD students and postdoctoral fellows worldwide ("applications from all over the world"); no citizenship restriction is stated. Requires a plan to attend an international conference in 2027 with an oral presentation or poster, plus a supervisor/department-head letter confirming status.
@@ -25,7 +25,7 @@ Three new opportunities today. The highest-value is the Tau Beta Pi Fellowship (
 
 ### 3. SIAM Student Paper Prize 2027 — Society for Industrial and Applied Mathematics (SIAM)
 - Official page: https://www.siam.org/programs-initiatives/prizes-awards/student-prizes/siam-student-paper-prize/ (nomination portal: https://siam.smapply.org/prog/2027_siam_prize_program/)
-- Relevance: **Low** (strong prize, narrow eligibility window)
+- Relevance: **Tier 3** (strong prize, narrow eligibility window)
 - Award value: **$1,000** and a certificate, plus reimbursement of the SIAM Travel Award value ($650 domestic / $800 intercontinental) to present at the SIAM Annual Meeting; up to three awards annually
 - Nomination deadline: **15 February 2027**, 11:59 p.m. EST
 - Eligibility: **Conditional.** The candidate must have been a student in good standing when the paper was submitted, and the paper must have been accepted for publication in a SIAM journal between 15 February 2024 and 14 February 2027. No citizenship restriction is stated. The nominator is typically the adviser or a senior co-author, so this is not a self-application.

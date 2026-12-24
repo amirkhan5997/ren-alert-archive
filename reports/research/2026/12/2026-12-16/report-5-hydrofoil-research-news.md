@@ -1,9 +1,9 @@
 # **Report 5 — Hydrofoil Research News** — 16 December 2026
 
-No new hydrofoil-ventilation (Highest-tier) development was found for 15–16 December; the Candela P-12 Mumbai deployment remains as previously reported. Seven new items follow, highest relevance first.
+No new hydrofoil-ventilation (Highest-tier) development was found for 15–16 December; the Candela P-12 Mumbai deployment remains as previously reported. Seven new items follow, Tier 1 first.
 
 ## 1. Flexible fins could extend range of surface sea drones
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** 15 December 2026 (announcement; study in *Journal of Fluids Engineering*)
 - **Organisations:** University of Michigan Engineering; corresponding author Anchal Sareen; funded by the Office of Naval Research through Michigan's Center for Naval Research and Education
 - **Summary:** In wave-tank tests at the Aaron Friedman Marine Hydrodynamics Laboratory, flexible dolphin-like flapping fins were up to 164% more energy efficient than rigid paddles in waters with no current, because their vortices are spaced farther apart and less likely to collide and cancel. In rougher water a semi-rigid fin (half rigid) gave up to 66% more thrust than the rigid paddle and 32% more than the fully flexible fin, while remaining up to 68% more efficient than the paddle. Testing in currents is under way.
@@ -14,7 +14,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 15–16 De
 - **Source type:** announcement (peer-reviewed study reported by the university)
 
 ## 2. High-efficiency wave-propulsion of a hydrofoil with bistable restoring stiffness
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** December 2026 issue, *Journal of Ocean Engineering and Science* 11, 2212–2219
 - **Authors:** Yuhang Kang, Haicheng Zhang, Jiarui Liu, Yuheng Chen, Yiming Lu, Jun Ding and Daolin Xu
 - **Summary:** A passive flapping-hydrofoil propulsion model with nonlinear (bistable) pitch stiffness, built on Theodorsen unsteady theory in a surge–heave–pitch formulation, is compared with linear stiffness. Nonlinear stiffness significantly enhances thrust, forward speed and energy-conversion efficiency under low-frequency wave excitation, via larger pitch amplitude and a phase difference closer to the optimal π/2.
@@ -25,7 +25,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 15–16 De
 - **Source type:** peer-reviewed
 
 ## 3. Wave-Assisted Propulsion in Bimodal Sea States: Hydrodynamic Performance and Hydroelastic Tuning
-- **Relevance tier:** High
+- **Relevance:** Tier 2
 - **Date:** 12 August 2026 (arXiv:2608.12488; not previously reported)
 - **Authors:** Avinash Kumar Pandey, Jung-Hee Seo and Rajat Mittal (Johns Hopkins University)
 - **Summary:** High-fidelity fluid–structure interaction simulations of a submerged flapping hydrofoil with passive torsional-spring pitching in bimodal seas (coexisting swell and wind-sea), across calm, transitional and storm conditions. Despite the added forcing complexity, propulsion performance follows the same effective peak-frequency scaling established for monochromatic and unimodal waves; the optimal normalised tuning ratio stays in a narrow range, but the dimensional spring stiffness required varies with sea state.
@@ -36,7 +36,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 15–16 De
 - **Source type:** preprint
 
 ## 4. Vessev unveils the VS-12, a 42-passenger electric hydrofoiling ferry
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 15 December 2026
 - **Organisations:** Vessev (Auckland); first customers Fullers360 and Fly Derwent (Hobart, first order), plus an agreement for multiple vessels in Sydney
 - **Summary:** The 12-metre VS-12 carries 42 passengers (about four times the 10-passenger VS-9), cruises at 25 knots, ranges over 40 nautical miles, charges from 10% to 90% in under 60 minutes, and is designed to foil in waves over 1.0 m. First deliveries are expected from 2029, with on-water testing targeted for 2028; the vessel currently exists as renders, specifications and signed agreements. It follows the VS-9's Bureau Veritas Approval in Principle reported last week.
@@ -47,7 +47,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 15–16 De
 - **Source type:** announcement / commercial claim (specifications are the manufacturer's)
 
 ## 5. FlyTahoe secures lease terms for its first electric hydrofoil
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 15 December 2026
 - **Organisations:** FlyTahoe (operator), MONTE (London clean-transport lessor), Vessev (manufacturer)
 - **Summary:** FlyTahoe signed a fully underwritten operating-lease term sheet with MONTE for its first Vessev VS-9 for a proposed Lake Tahoe passenger network — described as one of the first such leases for an electric passenger hydrofoil in the US. The service is in the Lake Tahoe Regional Transportation Plan but still needs Tahoe Regional Planning Agency permits; no launch date has been announced. The VS-9 is intended to complement a larger Candela P-12 in the planned fleet.
@@ -58,7 +58,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 15–16 De
 - **Source type:** announcement
 
 ## 6. Multi-segment NACA0020 hydrofoil for flapping-foil energy harvesting in low-speed hydrokinetic flows
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 15 November 2026 issue (in progress), *Ocean Engineering* 368, article 128690
 - **Authors:** Chongjie Huang and Xiaojing Sun
 - **Summary:** A multi-segment NACA0020 configuration is investigated for flapping-foil energy harvesting in low-speed hydrokinetic flows. Only the bibliographic record and title were retrieved; the abstract was not accessible, so no performance figures are reported here.
@@ -69,7 +69,7 @@ No new hydrofoil-ventilation (Highest-tier) development was found for 15–16 De
 - **Source type:** peer-reviewed (bibliographic record only)
 
 ## 7. America's Cup recon, 15 December: dual-board prestart modes in Auckland; Luna Rossa full circles in Cagliari
-- **Relevance tier:** General
+- **Relevance:** Tier 3
 - **Date:** 15 December 2026
 - **Organisations:** Emirates Team New Zealand (AC75 Day 40, Auckland); Luna Rossa (Day 31, Cagliari)
 - **Summary:** Emirates Team New Zealand ran eight formal prestart drills in 6–15 knot northerlies, repeatedly deploying both foil arms simultaneously to hold a high, slow mode and kill time, or dropping the windward board for stability in low dives; aggressive low/slow manoeuvres caused touchdowns in three prestarts. Luna Rossa sailed windward–leeward laps, full circles and prestarts in a 7–12 knot Maestrale on flat water, alongside its AC40.

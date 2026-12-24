@@ -4,7 +4,7 @@ Five new events found today. Two abstract deadlines fall tomorrow (15 December) 
 
 ## 1. ISOPE-2027 — International Ocean and Polar Engineering Conference — ISOPE
 - Official page: https://www.isope.org/ (registration page not yet published on the pages checked)
-- Relevance: **High**
+- Relevance: **Tier 1**
 - Date: 15–19 June 2027, Osaka local dates (same calendar dates in Eastern Time; no daily times published)
 - Location and format: Osaka, Japan; in-person (hybrid/online options not stated)
 - Speakers/topics: hydrodynamics & CFD, intelligent hydrodynamics, advanced ship technology, ocean/offshore engineering, sloshing, vortex-induced vibrations; peer-reviewed proceedings indexed in Web of Science/Scopus/EI
@@ -16,7 +16,7 @@ Five new events found today. Two abstract deadlines fall tomorrow (15 December) 
 
 ## 2. CSME-CCToMM-CFDSC 2027 International Congress — Canadian Society for Mechanical Engineering / University of New Brunswick
 - Official page: https://www.csmecongress.org/call-for-papers-2027 ; symposia: https://www.csmecongress.org/symposia
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 30 May–2 June 2027, Fredericton local dates (Atlantic Time, one hour ahead of Eastern; same calendar dates in ET)
 - Location and format: UNB Faculty of Engineering, Fredericton, New Brunswick, Canada; in-person (online options not stated)
 - Speakers/topics: Fluid Mechanics Engineering symposium (cavitation, interfacial flows, bubbles/droplets, flow instability), CFDSC Symposium (multiphase and marine CFD), Fluid-Structure Interactions, and Hydraulic Machinery and Systems symposia
@@ -28,7 +28,7 @@ Five new events found today. Two abstract deadlines fall tomorrow (15 December) 
 
 ## 3. IFAC CAMS 2027 — 17th Conference on Control Applications in Marine Systems, Robotics and Vehicles — IFAC TC 7.2 / University of Zagreb (LABUST)
 - Official page: https://conferences.ifac-control.org/cams2027/call-for-papers/ ; deadlines: https://conferences.ifac-control.org/cams2027/participate/
-- Relevance: **Medium**
+- Relevance: **Tier 2**
 - Date: 4–7 October 2027, Šibenik local dates (same calendar dates in Eastern Time)
 - Location and format: Šibenik, Croatia; in-person (online options not stated)
 - Speakers/topics: marine vehicle modelling and control, hydrodynamic modelling and energy-efficient route planning, autonomous surface/underwater vehicles, marine renewable energy systems
@@ -40,7 +40,7 @@ Five new events found today. Two abstract deadlines fall tomorrow (15 December) 
 
 ## 4. SALT'27 — 2nd International Symposium on Air Lubrication Technologies — organiser to be confirmed (Delft)
 - Announcement: https://www.linkedin.com/posts/kourosh-koushan-46450a56_salt27-flyer-activity-7534634329289682945-q3fK (no official event page found yet; the 2025 edition's proceedings are at airlubrication.org)
-- Relevance: **High**
+- Relevance: **Tier 1**
 - Date: 23–24 June 2027, Delft local dates (same calendar dates in Eastern Time)
 - Location and format: Delft, Netherlands; format beyond in-person not stated
 - Speakers/topics: air lubrication for ship drag reduction — air cavities, bubble/layer regimes, cavitation-tunnel studies; announced 4 December 2026 by Kourosh Koushan (NTNU/SINTEF Ocean)
@@ -52,7 +52,7 @@ Five new events found today. Two abstract deadlines fall tomorrow (15 December) 
 
 ## 5. CAV2027 — 13th International Symposium on Cavitation — University of Texas at Austin
 - Official page: https://sites.utexas.edu/cav2027/ ; important dates: https://sites.utexas.edu/cav2027/important-dates/
-- Relevance: **High**
+- Relevance: **Tier 1**
 - Date: 6–9 June 2027, Austin local dates (Central Time; same calendar dates in Eastern Time)
 - Location and format: AT&T Hotel and Conference Center, University of Texas at Austin, Texas, USA; in-person (online options not stated)
 - Speakers/topics: premier triennial cavitation symposium, co-chaired by Prof. Spyros A. Kinnas (UT Austin) and Prof. Krishnan Mahesh (University of Michigan); keynote lectures plus theoretical, numerical and experimental cavitation research, with naval origins
