@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="./favicon.svg"><title>Ren • Hydrodynamics</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="./favicon.svg"><title>Ren • Hydrodynamics</title><meta name=color-scheme content="light dark"><script>try{document.documentElement.dataset.theme=localStorage.getItem("ren-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:#163441;font:15px/1.5 'Segoe UI',sans-serif}button,input,select{font:inherit;color:inherit;border:1px solid #d6e0df;background:white;border-radius:7px;padding:8px 12px;cursor:pointer}input{cursor:text;min-width:0;flex:1}button:hover,select:hover{border-color:#009680;color:#007262}a{color:#007563;overflow-wrap:anywhere}
 aside{position:fixed;inset:0 auto 0 0;width:225px;background:#102d3a;color:#e0ecee;padding:26px 16px;overflow:auto}header{font-size:23px;font-weight:650;letter-spacing:-.7px;margin:0 8px 32px}header span{color:#68debf}nav button{display:flex;width:100%;justify-content:space-between;background:none;border:0;color:#d3e1e4;margin:2px 0;text-align:left;font-size:14px}nav button:hover,nav .on{background:#20505a;color:#84f2cf}nav small{opacity:.78}label,.tag{font-size:11px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#087763}label{display:block;margin:24px 12px 7px;color:#8fadb7}
@@ -6,15 +6,41 @@ main{margin-left:225px;padding:32px 4vw;max-width:1580px}h1,h2,h3,p{margin:0}h1{
 @media(max-width:950px){.grid{grid-template-columns:1fr}aside{position:static;width:auto;padding:12px}header{margin:0 6px 8px}nav{display:flex;overflow:auto}nav button{width:auto;white-space:nowrap;gap:8px}label{display:none}main{margin:0;padding:18px}.entry{padding:0 5px}.save{padding:6px}}
 #mobile{display:none}#query{flex-basis:100%;padding:13px 15px;font-size:16px}#count{font-size:16px;color:#52686e;font-weight:500}#reset{border:none;background:none;color:#007563}.bar:has(#count){min-height:40px}.tools{margin:14px 0 0}#list{margin-top:6px}.row{padding:18px 12px}nav button{gap:4px}nav button.on{font-weight:600}nav small{align-self:center}
 @media(max-width:950px){nav{display:none}aside{display:flex;align-items:center;justify-content:space-between;gap:8px}header{font-size:17px;margin:0}#mobile{display:block;background:#20505a;color:white;border:none;max-width:54%}.tools select{max-width:100%;flex:auto}.row{padding:14px 6px}.entry{flex-wrap:wrap}.entry .row{min-width:60%}.entry small{font-size:12px}}
+
+html[data-theme=dark] body{background:#0c1a21;color:#dcebee}
+html[data-theme=dark] button,html[data-theme=dark] input,html[data-theme=dark] select{background:#132830;border-color:#27434f;color:#dcebee}
+html[data-theme=dark] button:hover,html[data-theme=dark] select:hover{border-color:#2fbf9b;color:#84f2cf}
+html[data-theme=dark] a{color:#5fe3c0}
+html[data-theme=dark] .muted,html[data-theme=dark] small{color:#93a8ae}
+html[data-theme=dark] nav small{color:inherit}
+html[data-theme=dark] #count{color:#a9bfc5}
+html[data-theme=dark] #reset{color:#5fe3c0;background:none}
+html[data-theme=dark] .box{background:#10242e;border-color:#223d49}
+html[data-theme=dark] .entry{border-bottom-color:#223d49}
+html[data-theme=dark] .entry:hover{background:#14303c}
+html[data-theme=dark] .row{background:none;border:0}
+html[data-theme=dark] .pill{background:#173b3a;color:#84f2cf}
+html[data-theme=dark] .note{background:#14303c}
+html[data-theme=dark] .tag{color:#5fe3c0}
+html[data-theme=dark] .primary{background:#88ebcc;color:#103b39}
+html[data-theme=dark] dialog{background:#10242e;color:#dcebee}
+html[data-theme=dark] dialog .bar{background:#10242e;border-bottom-color:#223d49}
+html[data-theme=dark] aside{background:#08141a}
+#theme{font-size:13px;padding:6px 11px}
 </style>
 <aside><header><span>≈</span> Ren / Research</header><select id=mobile aria-label="Browse sections"></select><nav id=nav></nav></aside>
-<main><div class=bar><h1 id=heading>All entries</h1><span id=stamp class=muted></span></div><div id=intro></div>
+<main><div class=bar><h1 id=heading>All entries</h1><span id=stamp class=muted></span><button id=theme aria-label="Toggle dark mode"></button></div><div id=intro></div>
 <div class=tools><input type=search id=query placeholder="Search a role, lab, method or phrase…" aria-label="Search"><select id=topic aria-label="Topic"></select><select id=kind aria-label="Type"></select><select id=relevance aria-label="Relevance"></select><select id=period aria-label="Brief date"><option>All dates</option><option>Latest day</option><option>Last 7 days</option><option>Last 30 days</option></select><span id=quick></span></div>
 <div class=bar><h2 id=count></h2><button id=reset>Clear filters</button></div><section id=list class=box></section><div id=pager></div><footer class=muted>Entries are extracted from dated reports. Check original listings for current deadlines and eligibility. Saves and follows stay in this browser.</footer></main>
 <dialog id=detail><div class=bar id=actions></div><article id=body></article></dialog>
 <script>
 
-const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),clean=s=>s.replace(/[*_]/g,'').trim()
+const $=id=>document.getElementById(id),
+esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),clean=s=>s.replace(/[*_]/g,'').trim()
+const themeBtn=$('theme')
+function paintTheme(){themeBtn.textContent=document.documentElement.dataset.theme=='dark'?'☀ Light':'☾ Dark'}
+themeBtn.onclick=()=>{let t=document.documentElement.dataset.theme=='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('ren-theme',t)}catch(e){}paintTheme()}
+paintTheme()
 const topics={'Hydrofoils':/hydrofoil|flapping.foil|oscillating.foil|lifting.foil/i,'Ventilation':/ventilat|air.draw|air entrain/i,'Free surface':/free.surface|near.surface|surface.pierc|surface effect|submergence/i,'CFD':/\b(CFD|URANS|RANS|VOF|LES|DNS|OpenFOAM|SPH)\b|computational fluid|volume.of.fluid/i,'Marine energy':/marine (renewable )?energy|ocean (renewable )?energy|wave (energy|power)|tidal|hydrokinetic|current energy|energy harvest|ocean thermal|blue energy/i,'Turbulence':/turbulen|large.eddy/i,'Cavitation':/cavitat/i}
 const pages={'All entries':[], 'Jobs & fellowships':['Industry','Academia','Fellowship','Internship / graduate'],'Grants & awards':['Opportunity'],'Events & courses':['Event','Workshop / course'],'Employers & labs':['Employer','Research group'],'Papers':['Paper'],'Field news':['News'],'Funding':['Funded project','Funding signal'],'Following':[],'Saved':[],'Original briefs':['Original']}
 let items=[],page='All entries',limit=18,latest,profile={saved:{},watch:[]},active
