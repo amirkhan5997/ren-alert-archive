@@ -4,6 +4,7 @@ Newest first. Email files contain the exact sent text; report files contain the 
 
 ## Research morning brief emails
 
+- [Morning brief — Sunday 27 December 2026](emails/research-morning-brief/2026/12/2026-12-27.md)
 - [Morning brief — Saturday 26 December 2026](emails/research-morning-brief/2026/12/2026-12-26.md)
 - [Morning brief — Friday 25 December 2026](emails/research-morning-brief/2026/12/2026-12-25.md)
 - [Morning brief — Thursday 24 December 2026](emails/research-morning-brief/2026/12/2026-12-24.md)
@@ -24,6 +25,7 @@ Newest first. Email files contain the exact sent text; report files contain the 
 
 ## Career Intelligence daily emails
 
+- [Career Intelligence Brief — Academia & Industry — Sunday 27 December 2026](emails/career-daily/2026/12/2026-12-27.md)
 - [Career Intelligence Brief — Academia & Industry — Saturday 26 December 2026](emails/career-daily/2026/12/2026-12-26.md)
 - [Career Intelligence Brief — Academia & Industry — Friday 25 December 2026](emails/career-daily/2026/12/2026-12-25.md)
 - [Career Intelligence Brief — Academia & Industry — Thursday 24 December 2026](emails/career-daily/2026/12/2026-12-24.md)
@@ -41,6 +43,7 @@ Newest first. Email files contain the exact sent text; report files contain the 
 
 ## Weekly Career Intelligence Review emails
 
+- [Weekly Career Intelligence Review — Sunday 27 December 2026](emails/career-weekly/2026/12/2026-12-27.md)
 - [Weekly Career Intelligence Review — Sunday 20 December 2026](emails/career-weekly/2026/12/2026-12-20.md)
 - [Weekly Career Intelligence Review — Sunday 13 December 2026](emails/career-weekly/2026/12/2026-12-13.md)
 
@@ -50,6 +53,7 @@ Newest first. Email files contain the exact sent text; report files contain the 
 
 ## Career Intelligence full daily reports
 
+- [Career Intelligence Brief — Academia & Industry — 27 December 2026](reports/career-daily/2026/12/2026-12-27.md)
 - [Career Intelligence Brief — Academia & Industry — 26 December 2026](reports/career-daily/2026/12/2026-12-26.md)
 - [Career Intelligence Brief — Academia & Industry — 25 December 2026](reports/career-daily/2026/12/2026-12-25.md)
 - [Career Intelligence Brief — Academia & Industry — 24 December 2026](reports/career-daily/2026/12/2026-12-24.md)
@@ -67,6 +71,7 @@ Newest first. Email files contain the exact sent text; report files contain the 
 
 ## Career Intelligence weekly review copies
 
+- [2026-12-27](reports/career-weekly/2026/12/2026-12-27.md)
 - [2026-12-20](reports/career-weekly/2026/12/2026-12-20.md)
 - [2026-12-13](reports/career-weekly/2026/12/2026-12-13.md)
 
@@ -75,6 +80,15 @@ Newest first. Email files contain the exact sent text; report files contain the 
 - None archived yet.
 
 ## Full research reports
+
+### 2026-12-27
+
+- [Report 1 — Academic and Professional Opportunities — 27 December 2026](reports/research/2026/12/2026-12-27/report-1-opportunities.md)
+- [**Report 2 — Research Intelligence** — 2026-12-27](reports/research/2026/12/2026-12-27/report-2-research-intelligence.md)
+- [Report 3 — Scientific Events — 27 December 2026](reports/research/2026/12/2026-12-27/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 27 December 2026](reports/research/2026/12/2026-12-27/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 27 December 2026](reports/research/2026/12/2026-12-27/report-6-funding-and-research-directions.md)
+- [Report 7 — Industrial Leaders and Strategic Industry Entry Opportunities — 2026-12-27](reports/research/2026/12/2026-12-27/report-7-industrial-leaders.md)
 
 ### 2026-12-26
 
