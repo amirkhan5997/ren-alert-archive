@@ -1,0 +1,13 @@
+# Report 1 — Academic and Professional Opportunities — 30 December 2026
+
+No new opportunities were found today that are verified on an organiser's official page and eligible for an international PhD student in the US. Deadline reminders fall due today for six items closing tomorrow (**31 December 2026**) and for three RINA awards closing in 30 days (**29 January 2027**) — see Deadline reminders below.
+
+## Deadline reminders
+- **Deadline reminder (1 day):** Closing tomorrow, **31 December 2026** — PRFluids–DFD Breakthrough Award (requires a DFD presentation and a *Physical Review Fluids* paper within the prior two years); MDPI *Designs*, *Biomimetics* and *Sustainability* Travel Awards 2027 (PhD students/postdocs presenting at a 2027 international conference, supervisor recommendation required); ASME FED Robert T. Knapp and Lewis F. Moody Awards (only if a qualifying FED-presented paper exists; Moody additionally requires ASME membership).
+- **Deadline reminder (30 days):** Closing **29 January 2027** — RINA Maritime Innovation Award 2027, RINA Peter Contraros Award 2027 (£500 student paper prize, no RINA membership required), and RINA Maritime Safety Award 2027.
+- Closing in 2 days (**1 January 2027**, 7-day reminder already sent): Stevens Graduate Conference Fund apply-by date for March 2027 conferences.
+
+## Watch notes
+- Link Foundation Ocean Engineering and Instrumentation Ph.D. Fellowship: rechecked on the official site today — it still shows the 31 March 2026 deadline, so no 2027 cycle has been announced there. Aggregator forecasts of February/March 2027 remain unverified and are not reported as a deadline. It remains the best-fitting fellowship to watch ($35,000 for one year, no limitations placed on citizenship).
+- Marine Technology Society scholarships: 2027 dates are still not posted on the official MTS pages; IEEE Oceanic Engineering Society student scholarship: still no verifiable current-cycle deadline. Both remain on periodic recheck, with January the expected window for MTS information.
+- Screened out today: new-PhD-entry studentships and degree scholarships (for students starting a new PhD, not a current PhD student); APS Fluid Dynamics Prize, William C. Reynolds Early-career Award and Stanley Corrsin Award, and the ASTFE Early Career Researcher Award (all post-PhD / permanent-position stage); MDPI *Atmosphere*, *Colloids and Interfaces*, *Coatings* and *Journal of Manufacturing and Materials Processing* Travel Awards closing 31 December 2026 (journal fields — atmosphere, colloid/interface chemistry, coatings, manufacturing — do not fit hydrofoil ventilation / free-surface hydrodynamics, unlike the already-reported *Biomimetics*, *Designs* and *Sustainability* awards closing the same day).
