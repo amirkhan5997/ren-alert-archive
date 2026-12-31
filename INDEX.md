@@ -4,6 +4,7 @@ Newest first. Email files contain the exact sent text; report files contain the 
 
 ## Research morning brief emails
 
+- [Morning brief — Thursday 31 December 2026](emails/research-morning-brief/2026/12/2026-12-31.md)
 - [Morning brief — Wednesday 30 December 2026](emails/research-morning-brief/2026/12/2026-12-30.md)
 - [Morning brief — Tuesday 29 December 2026](emails/research-morning-brief/2026/12/2026-12-29.md)
 - [Morning brief — Monday 28 December 2026](emails/research-morning-brief/2026/12/2026-12-28.md)
@@ -28,6 +29,7 @@ Newest first. Email files contain the exact sent text; report files contain the 
 
 ## Career Intelligence daily emails
 
+- [Career Intelligence Brief — Academia & Industry — Thursday 31 December 2026](emails/career-daily/2026/12/2026-12-31.md)
 - [Career Intelligence Brief — Academia & Industry — Wednesday 30 December 2026](emails/career-daily/2026/12/2026-12-30.md)
 - [Career Intelligence Brief — Academia & Industry — Tuesday 29 December 2026](emails/career-daily/2026/12/2026-12-29.md)
 - [Career Intelligence Brief — Academia & Industry — Monday 28 December 2026](emails/career-daily/2026/12/2026-12-28.md)
@@ -59,6 +61,7 @@ Newest first. Email files contain the exact sent text; report files contain the 
 
 ## Career Intelligence full daily reports
 
+- [Career Intelligence Brief — Academia & Industry — 31 December 2026](reports/career-daily/2026/12/2026-12-31.md)
 - [Career Intelligence Brief — Academia & Industry — 30 December 2026](reports/career-daily/2026/12/2026-12-30.md)
 - [Career Intelligence Brief — Academia & Industry — 29 December 2026](reports/career-daily/2026/12/2026-12-29.md)
 - [Career Intelligence Brief — Academia & Industry — 28 December 2026](reports/career-daily/2026/12/2026-12-28.md)
@@ -89,6 +92,15 @@ Newest first. Email files contain the exact sent text; report files contain the 
 - None archived yet.
 
 ## Full research reports
+
+### 2026-12-31
+
+- [Report 1 — Academic and Professional Opportunities — 31 December 2026](reports/research/2026/12/2026-12-31/report-1-opportunities.md)
+- [Report 2 — Research Intelligence — 2026-12-31](reports/research/2026/12/2026-12-31/report-2-research-intelligence.md)
+- [Report 3 — Scientific Events — 31 December 2026](reports/research/2026/12/2026-12-31/report-3-scientific-events.md)
+- [Report 5 — Hydrofoil Research News — 31 December 2026](reports/research/2026/12/2026-12-31/report-5-hydrofoil-research-news.md)
+- [Report 6 — Funding and Research Directions — 31 December 2026](reports/research/2026/12/2026-12-31/report-6-funding-and-research-directions.md)
+- [Report 7 — Industrial Leaders and Strategic Industry Entry Opportunities — 2026-12-31](reports/research/2026/12/2026-12-31/report-7-industrial-leaders.md)
 
 ### 2026-12-30
 
